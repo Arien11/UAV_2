@@ -1,0 +1,39 @@
+<sdf version="1.6">
+  <world name="maze_world">
+    <!-- 加载地面 -->
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    <!-- 加载光照 -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <!-- 这里添加你的迷宫模型（如之前的maze_block） -->
+    <model name="maze_block_0">
+      <static>true</static>
+      <link name="base_link">
+        <pose>0 0 2.5 0 0 0</pose>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>1 1 5</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <name>Gazebo/Blue</name>
+            </script>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1 1 5</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <!-- 重复添加其他迷宫方块... -->
+  </world>
+</sdf>

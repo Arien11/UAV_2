@@ -1,2 +1,2 @@
-
+maze_sim
 -DCATKIN_DEVEL_PREFIX=/home/arie/map_generator/devel -DCMAKE_INSTALL_PREFIX=/home/arie/map_generator/install -G Unix Makefiles
