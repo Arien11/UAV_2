@@ -1,0 +1,20 @@
+<sdf version="1.6">
+  <world name="maze_world">
+    <include>
+      <uri>model://ground_plane</uri> <!-- 地面 -->
+    </include>
+    <include>
+      <uri>model://sun</uri> <!-- 光照 -->
+    </include>
+    <!-- 添加迷宫方块，通过pose调整位置 -->
+    <include>
+      <uri>model://maze_block</uri>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://maze_block</uri>
+      <pose>2 0 0 0 0 0</pose>
+    </include>
+    <!-- 重复添加方块，构建类似图中的迷宫结构 -->
+  </world>
+</sdf>
