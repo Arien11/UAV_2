@@ -1,0 +1,42 @@
+random_seed: 0    # 可复线
+map:
+  generate_map: True
+  save_directory: "default" # same as the world: worlds/generated_env
+  # save_directory: "/home/arie/NavRL_ws/Map_Test"
+
+even_distribution: True
+
+# 现配置
+static_objects:
+  cylinder: # 2D
+    num: 10
+    range_x: [-10, 10]
+    range_y: [-10, 10]
+    radius: [0.2, 0.5] 
+    height: [3.0, 4.0] 
+  box: # 3D
+    num: 10
+    range_x: [-10, 10]
+    range_y: [-10, 10]
+    range_z: [0.0, 0.0]
+    width_x: [0.2, 0.5]
+    width_y: [0.2, 0.5]
+    height: [2.0, 4.0]
+
+dynamic_objects:
+  cylinder: # 2D
+    num: 10
+    range_x: [-10, 10]
+    range_y: [-10, 10]
+    radius: [0.2, 0.5] 
+    height: [3.0, 4.0] 
+    velocity: [0.0, 1.0] 
+  box: # 3D
+    num: 10
+    range_x: [-10, 10]
+    range_y: [-10, 10]
+    range_z: [0, 2]
+    width_x: [0.2, 0.5]
+    width_y: [0.2, 0.5]
+    height: [0.5, 1.5]
+    velocity: [0.5, 1.0]
