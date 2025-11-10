@@ -306,27 +306,3 @@ class ObstacleFactory:
         return cls._obstacle_classes[obstacle_type](obstacle_info, cfg, prev_pos_list)
     
 
-
-def load_static_obstacles(self):
-    static_obstacles = self.cfg["static_objects"]
-    static_models = []
-    prev_pos_list = []  # 2D位置列表（用于有效性检查）
-    all_points = []
-
-    # 遍历所有障碍物类型，通过工厂创建实例并生成数据
-    for obstacle_type, obstacle_info in static_obstacles.items():
-        # 工厂模式创建障碍物实例
-        obstacle = ObstacleFactory.create_obstacle(
-            obstacle_type=obstacle_type,
-            obstacle_info=obstacle_info,
-            cfg=self.cfg,
-            prev_pos_list=prev_pos_list
-        )
-        # 统一调用生成接口，收集结果
-        obstacle_sdfs, obstacle_points = obstacle.generate_all()
-        static_models.extend(obstacle_sdfs)
-        all_points.extend(obstacle_points)
-
-    # 重置障碍物间距配置
-    self.curr_obstacle_dist = self.obstacle_dist
-    return static_models, np.array(all_points)

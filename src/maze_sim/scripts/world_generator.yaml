@@ -1,5 +1,5 @@
 random_seed: 0    # 可复线
-obstacle_dist: 2
+initial_obstacle_dist: 2
 map:
   generate_map: True
   save_directory: "default" # same as the world: worlds/generated_env
