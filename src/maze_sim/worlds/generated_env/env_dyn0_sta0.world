@@ -1,0 +1,325 @@
+
+            <sdf version='1.7'>
+            <world name='default'>
+                <light name='sun' type='directional'>
+                <cast_shadows>1</cast_shadows>
+                <pose>0 0 10 0 -0 0</pose>
+                <diffuse>0.8 0.8 0.8 1</diffuse>
+                <specular>0.2 0.2 0.2 1</specular>
+                <attenuation>
+                    <range>1000</range>
+                    <constant>0.9</constant>
+                    <linear>0.01</linear>
+                    <quadratic>0.001</quadratic>
+                </attenuation>
+                <direction>-0.5 0.1 -0.9</direction>
+                <spot>
+                    <inner_angle>0</inner_angle>
+                    <outer_angle>0</outer_angle>
+                    <falloff>0</falloff>
+                </spot>
+                </light>    
+                <model name='ground_plane'>
+                <static>1</static>
+                <link name='link'>
+                    <collision name='collision'>
+                    <geometry>
+                        <plane>
+                        <normal>0 0 1</normal>
+                        <size>100 100</size>
+                        </plane>
+                    </geometry>
+                    <surface>
+                        <contact>
+                        <collide_bitmask>65535</collide_bitmask>
+                        <ode/>
+                        </contact>
+                        <friction>
+                        <ode>
+                            <mu>100</mu>
+                            <mu2>50</mu2>
+                        </ode>
+                        <torsional>
+                            <ode/>
+                        </torsional>
+                        </friction>
+                        <bounce/>
+                    </surface>
+                    <max_contacts>10</max_contacts>
+                    </collision>
+                    <visual name='visual'>
+                    <cast_shadows>0</cast_shadows>
+                    <geometry>
+                        <plane>
+                        <normal>0 0 1</normal>
+                        <size>100 100</size>
+                        </plane>
+                    </geometry>
+                    <material>
+                        <script>
+                        <uri>file://media/materials/scripts/gazebo.material</uri>
+                        <name>Gazebo/Grey</name>
+                        </script>
+                    </material>
+                    </visual>
+                    <self_collide>0</self_collide>
+                    <enable_wind>0</enable_wind>
+                    <kinematic>0</kinematic>
+                </link>
+                </model>
+                <gravity>0 0 -9.8</gravity>
+                <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+                <atmosphere type='adiabatic'/>
+                <physics type='ode'>
+                <max_step_size>0.001</max_step_size>
+                <real_time_factor>1</real_time_factor>
+                <real_time_update_rate>1000</real_time_update_rate>
+                </physics>
+                <scene>
+                <ambient>0.4 0.4 0.4 1</ambient>
+                <background>0.7 0.7 0.7 1</background>
+                <shadows>1</shadows>
+                </scene>
+                <wind/>
+                <spherical_coordinates>
+                <surface_model>EARTH_WGS84</surface_model>
+                <latitude_deg>0</latitude_deg>
+                <longitude_deg>0</longitude_deg>
+                <elevation>0</elevation>
+                <heading_deg>0</heading_deg>
+                </spherical_coordinates>
+                
+        <model name='box_0_0.3_0.4_3.1'>
+          <static>true</static>
+          <pose>0.9762700785464951 4.30378732744839 1.5448831829968968 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.3 0.4 3.1</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.3 0.4 3.1</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_1_0.4_0.5_3.1'>
+          <static>true</static>
+          <pose>9.273255210020587 -2.3311696234844455 1.5288949197529045 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.5 3.1</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.5 3.1</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_2_0.5_0.4_3.7'>
+          <static>true</static>
+          <pose>-9.595632051193485 6.65239691095876 1.8700121482468193 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.5 0.4 3.7</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.5 0.4 3.7</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_3_0.4_0.3_3.9'>
+          <static>true</static>
+          <pose>-7.634511482621336 2.798420426550477 1.944668917049584 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.3 3.9</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.3 3.9</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_4_0.4_0.4_3.2'>
+          <static>true</static>
+          <pose>-0.876993355669029 1.3686789773729693 1.617635497075877 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.4 3.2</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.4 3.2</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_5_0.4_0.4_2.1'>
+          <static>true</static>
+          <pose>-2.80984198852428 -1.259360924013171 1.0602254716292698 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_7_0.4_0.3_2.3'>
+          <static>true</static>
+          <pose>9.767476761184525 -7.959103785039439 1.1613095178849964 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.3 2.3</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.3 2.3</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_8_0.3_0.3_2.3'>
+          <static>true</static>
+          <pose>-6.820608327089605 -7.792497176713898 1.1381829513486137 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.3 0.3 2.3</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.3 0.3 2.3</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_9_0.5_0.4_2.9'>
+          <static>true</static>
+          <pose>6.758898149976076 -8.078031842120739 1.4686512016477016 0 0 0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.5 0.4 2.9</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.5 0.4 2.9</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name="block_0">
+          <pose>-4.343860748471808 -7.596068775736622 4.3691215801771595 0 0 1.5708</pose>
+          <static>true</static>
+          <!-- 右侧垂直边 -->
+          <link name="right_vertical_edge">
+            <pose>0.9 0 0 0 0 0</pose>
+            <visual><geometry><box><size>0.2 0.2 1.5</size></box></geometry>
+            <collision><geometry><box><size>0.2 0.2 1.5</size></box></geometry></collision>
+          </link>
+          <!-- 左侧垂直边 -->
+          <link name="left_vertical_edge">
+            <pose>-0.9 0 0 0 0 0</pose>
+            <visual><geometry><box><size>0.2 0.2 1.5</size></box></geometry>
+            <collision><geometry><box><size>0.2 0.2 1.5</size></box></geometry></collision>
+          </link>
+          <!-- 上侧水平边 -->
+          <link name="top_horizontal_edge">
+            <pose>0 0 0.65 0 0 0</pose>
+            <visual><geometry><box><size>1.8 0.2 0.2</size></box></geometry>
+            <collision><geometry><box><size>1.8 0.2 0.2</size></box></geometry></collision>
+          </link>
+          <!-- 下侧水平边 -->
+          <link name="bottom_horizontal_edge">
+            <pose>0 0 -0.65 0 0 0</pose>
+            <visual><geometry><box><size>1.8 0.2 0.2</size></box></geometry>
+            <collision><geometry><box><size>1.8 0.2 0.2</size></box></geometry></collision>
+          </link>
+          <!-- 固定关节 -->
+          <joint name="right-top_joint" type="fixed"><parent>right_vertical_edge</parent><child>top_horizontal_edge</child>
+            <origin xyz="-0.9 0 0 0 0 0"/></joint>
+          <joint name="left-top_joint" type="fixed"><parent>left_vertical_edge</parent><child>top_horizontal_edge</child>
+            <origin xyz="0.9 0 0 0 0 0"/></joint>
+          <joint name="right-bottom_joint" type="fixed"><parent>right_vertical_edge</parent><child>bottom_horizontal_edge</child>
+            <origin xyz="-0.9 0 0 0 0 0"/></joint>
+          <joint name="left-bottom_joint" type="fixed"><parent>left_vertical_edge</parent><child>bottom_horizontal_edge</child>
+            <origin xyz="0.9 0 0 0 0 0"/></joint>
+        </model>
+        
+        <model name="block_1">
+          <pose>-7.625445620915119 -3.6403364121204795 5.31410395611736 0 0 1.5708</pose>
+          <static>true</static>
+          <!-- 右侧垂直边 -->
+          <link name="right_vertical_edge">
+            <pose>0.9 0 0 0 0 0</pose>
+            <visual><geometry><box><size>0.2 0.2 1.5</size></box></geometry>
+            <collision><geometry><box><size>0.2 0.2 1.5</size></box></geometry></collision>
+          </link>
+          <!-- 左侧垂直边 -->
+          <link name="left_vertical_edge">
+            <pose>-0.9 0 0 0 0 0</pose>
+            <visual><geometry><box><size>0.2 0.2 1.5</size></box></geometry>
+            <collision><geometry><box><size>0.2 0.2 1.5</size></box></geometry></collision>
+          </link>
+          <!-- 上侧水平边 -->
+          <link name="top_horizontal_edge">
+            <pose>0 0 0.65 0 0 0</pose>
+            <visual><geometry><box><size>1.8 0.2 0.2</size></box></geometry>
+            <collision><geometry><box><size>1.8 0.2 0.2</size></box></geometry></collision>
+          </link>
+          <!-- 下侧水平边 -->
+          <link name="bottom_horizontal_edge">
+            <pose>0 0 -0.65 0 0 0</pose>
+            <visual><geometry><box><size>1.8 0.2 0.2</size></box></geometry>
+            <collision><geometry><box><size>1.8 0.2 0.2</size></box></geometry></collision>
+          </link>
+          <!-- 固定关节 -->
+          <joint name="right-top_joint" type="fixed"><parent>right_vertical_edge</parent><child>top_horizontal_edge</child>
+            <origin xyz="-0.9 0 0 0 0 0"/></joint>
+          <joint name="left-top_joint" type="fixed"><parent>left_vertical_edge</parent><child>top_horizontal_edge</child>
+            <origin xyz="0.9 0 0 0 0 0"/></joint>
+          <joint name="right-bottom_joint" type="fixed"><parent>right_vertical_edge</parent><child>bottom_horizontal_edge</child>
+            <origin xyz="-0.9 0 0 0 0 0"/></joint>
+          <joint name="left-bottom_joint" type="fixed"><parent>left_vertical_edge</parent><child>bottom_horizontal_edge</child>
+            <origin xyz="0.9 0 0 0 0 0"/></joint>
+        </model>
+        
+        <model name="block_3">
+          <pose>-4.692210181211092 0.4649610693339934 2.7515240860675334 0 0 1.5708</pose>
+          <static>true</static>
+          <!-- 右侧垂直边 -->
+          <link name="right_vertical_edge">
+            <pose>0.9 0 0 0 0 0</pose>
+            <visual><geometry><box><size>0.2 0.2 1.5</size></box></geometry>
+            <collision><geometry><box><size>0.2 0.2 1.5</size></box></geometry></collision>
+          </link>
+          <!-- 左侧垂直边 -->
+          <link name="left_vertical_edge">
+            <pose>-0.9 0 0 0 0 0</pose>
+            <visual><geometry><box><size>0.2 0.2 1.5</size></box></geometry>
+            <collision><geometry><box><size>0.2 0.2 1.5</size></box></geometry></collision>
+          </link>
+          <!-- 上侧水平边 -->
+          <link name="top_horizontal_edge">
+            <pose>0 0 0.65 0 0 0</pose>
+            <visual><geometry><box><size>1.8 0.2 0.2</size></box></geometry>
+            <collision><geometry><box><size>1.8 0.2 0.2</size></box></geometry></collision>
+          </link>
+          <!-- 下侧水平边 -->
+          <link name="bottom_horizontal_edge">
+            <pose>0 0 -0.65 0 0 0</pose>
+            <visual><geometry><box><size>1.8 0.2 0.2</size></box></geometry>
+            <collision><geometry><box><size>1.8 0.2 0.2</size></box></geometry></collision>
+          </link>
+          <!-- 固定关节 -->
+          <joint name="right-top_joint" type="fixed"><parent>right_vertical_edge</parent><child>top_horizontal_edge</child>
+            <origin xyz="-0.9 0 0 0 0 0"/></joint>
+          <joint name="left-top_joint" type="fixed"><parent>left_vertical_edge</parent><child>top_horizontal_edge</child>
+            <origin xyz="0.9 0 0 0 0 0"/></joint>
+          <joint name="right-bottom_joint" type="fixed"><parent>right_vertical_edge</parent><child>bottom_horizontal_edge</child>
+            <origin xyz="-0.9 0 0 0 0 0"/></joint>
+          <joint name="left-bottom_joint" type="fixed"><parent>left_vertical_edge</parent><child>bottom_horizontal_edge</child>
+            <origin xyz="0.9 0 0 0 0 0"/></joint>
+        </model>
+        
+            </world>
+            </sdf>
+            
