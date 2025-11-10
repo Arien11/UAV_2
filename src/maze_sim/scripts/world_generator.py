@@ -5,11 +5,13 @@
 import numpy as np
 import os
 import time
+from Obstacle_Class import *
+
 
 class worldGenerator:
     def __init__(self, cfg):
         self.cfg = cfg
-        self.obstacle_dist = 2.0
+        self.obstacle_dist = self.cfg["initial_obstacle_dist"]
         self.curr_obstacle_dist = self.obstacle_dist
         np.random.seed(self.cfg["random_seed"])
 
@@ -65,273 +67,27 @@ class worldGenerator:
 
     def load_static_obstacles(self):
         static_obstacles = self.cfg["static_objects"]
-        
         static_models = []
-        prev_pos_list = [] # 2d
-        points = [] # a list of points
-        
-        for obstacle_type in static_obstacles:
-            obstacle_info = static_obstacles[obstacle_type]
-            num_obstacles = obstacle_info["num"]
-            range_x = obstacle_info["range_x"]
-            range_y = obstacle_info["range_y"]
-            # print(obstacle_type, num_obstacles)
+        prev_pos_list = []  # 2D位置列表（用于有效性检查）
+        all_points = []
 
-            if obstacle_type == "box" or obstacle_type == "cylinder":
-                if (obstacle_type == "box"):
-                    range_z = obstacle_info["range_z"]
-                    width_x_range = obstacle_info["width_x"]
-                    width_y_range = obstacle_info["width_y"]
-                else:
-                    range_z = [0.0, 0.0]
-                    radius_range = obstacle_info["radius"]
+        # 遍历所有障碍物类型，通过工厂创建实例并生成数据
+        for obstacle_type, obstacle_info in static_obstacles.items():
+            # 工厂模式创建障碍物实例
+            obstacle = ObstacleFactory.create_obstacle(
+                obstacle_type=obstacle_type,
+                obstacle_info=obstacle_info,
+                cfg=self.cfg,
+                prev_pos_list=prev_pos_list
+            )
+            # 统一调用生成接口，收集结果
+            obstacle_sdfs, obstacle_points = obstacle.generate_all()
+            static_models.extend(obstacle_sdfs)
+            all_points.extend(obstacle_points)
 
-                obstacle_height_range = obstacle_info["height"]        
-                check_validity = self.cfg["even_distribution"]
-
-                i = 0
-                start_time = time.time()
-                while i < num_obstacles:
-                    ox = np.random.uniform(low=range_x[0], high=range_x[1])
-                    oy = np.random.uniform(low=range_y[0], high=range_y[1])
-                    oz = np.random.uniform(low=range_z[0], high=range_z[1])
-                    height = np.random.uniform(low=obstacle_height_range[0], high=obstacle_height_range[1])
-                    
-                    if (check_validity):
-                        curr_pos = np.array([ox, oy])
-                        valid = self.check_pos_validity(prev_pos_list, curr_pos)
-                        curr_time = time.time()
-                        if (valid):
-                            start_time = time.time()
-                        else:
-                            if ((curr_time - start_time > 0.1)):
-                                self.curr_obstacle_dist *= 0.8
-                                start_time = time.time()
-                            continue
-
-                    if (obstacle_type == "box"):
-                        ob_size = (np.random.uniform(low=width_x_range[0], high=width_x_range[1]), np.random.uniform(low=width_y_range[0], high=width_y_range[1]))
-                        static_models.append(
-                                f"""
-                                <model name='box_{i}_{ob_size[0]:.1f}_{ob_size[1]:.1f}_{height:.1f}'>
-                                <static>true</static>
-                                <pose>{ox} {oy} {oz+height/2.} 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                                <link name='link'>
-                                    <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>{ob_size[0]:.1f} {ob_size[1]:.1f} {height:.1f}</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    </visual>
-                                </link>
-                                </model> 
-                                """
-                        )
-                    else:
-                        ob_size = (np.random.uniform(low=radius_range[0], high=radius_range[1]))
-                        static_models.append(
-                                f"""
-                                <model name='cylinder_{i}_{2*ob_size:.1f}_{2*ob_size:.1f}_{height:.1f}'>
-                                <static>true</static>
-                                <pose>{ox} {oy} {oz+height/2.} 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                                <link name='link'>
-                                    <visual name='visual'>
-                                    <geometry>
-                                        <cylinder>
-                                            <radius>{ob_size}</radius>
-                                            <length>{height}</length>
-                                        </cylinder>
-                                    </geometry>
-                                    </visual>
-                                </link>
-                                </model> 
-                                """
-                        )
-                    prev_pos_list.append(curr_pos)
-                    i += 1
-
-                    # map generation
-                    if (obstacle_type == "box"):
-                        start_x = ox - ob_size[0]/2.
-                        start_y = oy - ob_size[1]/2.
-                        start_z = oz
-                        end_x = ox + ob_size[0]/2.
-                        end_y = oy + ob_size[1]/2.
-                        end_z = oz + height
-                    else:
-                        start_x = ox - ob_size
-                        start_y = oy - ob_size
-                        start_z = oz
-                        end_x = ox + ob_size
-                        end_y = oy + ob_size
-                        end_z = oz + height
-                    
-                    for px in np.arange(start_x, end_x+0.1, step=0.1):
-                        for py in np.arange(start_y, end_y+0.1, step=0.1):
-                            for pz in np.arange(start_z, end_z+0.1, step=0.1):
-                                if (obstacle_type == "box"):
-                                    points.append([px, py, pz])
-                                else:
-                                    dist = ((px - ox)**2 + (py - oy)**2)**0.5
-                                    if (dist < ob_size):
-                                        points.append([px, py, pz])
-              
-            if obstacle_type == "block":
-                range_z = obstacle_info["range_z"]
-                check_validity = self.cfg["even_distribution"]
-                i = 0
-                start_time = time.time()
-                while i < num_obstacles:
-                    # 随机生成参数
-                    ox = np.random.uniform(range_x[0], range_x[1])
-                    oy = np.random.uniform(range_y[0], range_y[1])
-                    oz = np.random.uniform(range_z[0], range_z[1])
-                    
-                    # 位置有效性检查
-                    if(check_validity):
-                      curr_pos = np.array([ox, oy])
-                      valid = self.check_pos_validity(prev_pos_list, curr_pos)
-                      curr_time = time.time()
-                      if (valid):
-                          start_time = time.time()
-                      else:
-                          if ((curr_time - start_time > 0.1)):
-                              self.curr_obstacle_dist *= 0.8
-                              start_time = time.time()
-                          continue
-
-                    # 生成Block SDF片段
-                    # print("block " + f"{i}")
-                    block_sdf = f"""
-                          <model name="block_{i}">
-                            
-                            <!-- 整体移动部分 -->
-                            <pose>{ox} {oy} {oz} 0 0 1.5708</pose>
-                            <static>true</static>
-
-                            <!-- 1. 右侧垂直边-->
-                            <link name="right_vertical_edge">
-                              <pose>0.9 0 0 0 0 0</pose> <!-- X轴 (2.0m-0.2m)/2 = 0.9m -->
-                              <visual name="right_visual">
-                                <geometry>
-                                  <box>
-                                    <size>0.2 0.2 1.5</size> <!-- 宽0.2m、厚0.2m、高1.5m -->
-                                  </box>
-                                </geometry>
-                                <material>Gazebo/Blue</material>
-                              </visual>
-                              <collision name="right_collision">
-                                <geometry>
-                                  <box>
-                                    <size>0.2 0.2 1.5</size>
-                                  </box>
-                                </geometry>
-                              </collision>
-                            </link>
-
-                            <!-- 2. 左侧垂直边 -->
-                            <link name="left_vertical_edge">
-                              <pose>-0.9 0 0 0 0 0</pose> <!-- X轴 -(2.0m-0.2m)/2 = -0.9m -->
-                              <visual name="left_visual">
-                                <geometry>
-                                  <box>
-                                    <size>0.2 0.2 1.5</size> <!-- 与右侧垂直边尺寸一致 -->
-                                  </box>
-                                </geometry>
-                                <material>Gazebo/Blue</material>
-                              </visual>
-                              <collision name="left_collision">
-                                <geometry>
-                                  <box>
-                                    <size>0.2 0.2 1.5</size>
-                                  </box>
-                                </geometry>
-                              </collision>
-                            </link>
-
-                            <!-- 3. 上侧水平边 -->
-                            <link name="top_horizontal_edge">
-                              <pose>0 0 0.65 0 0 0</pose> <!-- Z轴：(1.5m-0.2m)/2 = 0.65m -->
-                              <visual name="top_visual">
-                                <geometry>
-                                  <box>
-                                    <size>1.6 0.2 0.2</size> <!-- 长=2.0m-2×0.2m=1.6m、宽0.2m、厚0.2m -->
-                                  </box>
-                                </geometry>
-                                <material>Gazebo/Blue</material>
-                              </visual>
-                              <collision name="top_collision">
-                                <geometry>
-                                  <box>
-                                    <size>1.6 0.2 0.2</size>
-                                  </box>
-                                </geometry>
-                              </collision>
-                            </link>
-
-                            <!-- 4. 下侧水平边 -->
-                            <link name="bottom_horizontal_edge">
-                              <pose>0 0 -0.65 0 0 0</pose> <!-- Z轴 -(1.5m-0.2m)/2 = -0.65m -->
-                              <visual name="bottom_visual">
-                                <geometry>
-                                  <box>
-                                    <size>1.6 0.2 0.2</size> <!-- 与上侧水平边尺寸一致 -->
-                                  </box>
-                                </geometry>
-                                <material>Gazebo/Blue</material>
-                              </visual>
-                              <collision name="bottom_collision">
-                                <geometry>
-                                  <box>
-                                    <size>1.6 0.2 0.2</size>
-                                  </box>
-                                </geometry>
-                              </collision>
-                            </link>
-
-                            <!-- 固定关节：四条边精准拼接成闭合框（无重叠） -->
-                            <joint name="right-top_joint" type="fixed">
-                              <parent>right_vertical_edge</parent>
-                              <child>top_horizontal_edge</child>
-                              <origin xyz="-0.8 0 0.65 0 0 0"/>
-                            </joint>
-                            <joint name="left-top_joint" type="fixed">
-                              <parent>left_vertical_edge</parent>
-                              <child>top_horizontal_edge</child>
-                              <origin xyz="0.8 0 0.65 0 0 0"/>
-                            </joint>
-                            <joint name="right-bottom_joint" type="fixed">
-                              <parent>right_vertical_edge</parent>
-                              <child>bottom_horizontal_edge</child>
-                              <origin xyz="-0.8 0 -0.65 0 0 0"/>
-                            </joint>
-                            <joint name="left-bottom_joint" type="fixed">
-                              <parent>left_vertical_edge</parent>
-                              <child>bottom_horizontal_edge</child>
-                              <origin xyz="0.8 0 -0.65 0 0 0"/>
-                            </joint>
-                          </model>
-                    """
-                    static_models.append(block_sdf)
-
-                    # 采样点云
-                    # 
-                    # lx = [ox - width_x/2 - width_y/2, ox - width_x/2 + width_y/2]
-                    # ly = [oy - width_y/2, oy + width_y/2]
-                    # lz = [oz, oz + height]
-                    # for px in np.arange(lx[0], lx[1], 0.1):
-                    #     for py in np.arange(ly[0], ly[1], 0.1):
-                    #         for pz in np.arange(lz[0], lz[1], 0.1):
-                    #             points.append([px, py, pz])
-                    # rx = [ox + width_x/2 - width_y/2, ox + width_x/2 + width_y/2]
-
-                    prev_pos_list.append(curr_pos)
-                    i += 1
-
+        # 重置障碍物间距配置
         self.curr_obstacle_dist = self.obstacle_dist
-        points = np.array(points)
-        return static_models, points
+        return static_models, np.array(all_points)
 
     def load_dyanmic_obtacles(self):
         dynamic_obstacles = self.cfg["dynamic_objects"]

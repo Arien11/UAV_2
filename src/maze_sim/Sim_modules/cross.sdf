@@ -90,6 +90,8 @@
                 </spherical_coordinates>
                         <!-- 核心：站立的白色宽十字模型 -->
                         <model name="standing_white_cross">
+                        <!-- 全局位置 -->
+                        <pose>1 2 17 0 0 0</pose>
                         <!-- 1. 水平横梁（左右延伸，垂直于Z轴，加宽厚度） -->
                         <link name="horizontal_beam">
                             <visual name="visual">

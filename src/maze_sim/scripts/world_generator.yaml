@@ -1,4 +1,5 @@
 random_seed: 0    # 可复线
+initial_obstacle_dist: 2
 map:
   generate_map: True
   save_directory: "default" # same as the world: worlds/generated_env
@@ -14,22 +15,21 @@ static_objects:
     range_y: [-10, 10]
     radius: [0.2, 0.5] 
     height: [3.0, 4.0] 
+
   box: # 3D
     num: 10
-    range_x: [-10, 10]
+    range_x: [-8, 8]
     range_y: [-10, 10]
     range_z: [0.0, 0.0]
     width_x: [0.2, 0.5]
     width_y: [0.2, 0.5]
-    height: [2, 4]
-  # cross:  # 十字
-  #   num: 1  # 生成数量（可调整为多个，需配合代码批量生成）
-  #   range_x: [-10, 10]  # x轴位置范围
-  #   range_y: [-10, 10]  # y轴位置范围
-  #   range_z: [0.0, 0.0]  # 底部z轴位置（贴地，固定为0.0）
-  #   width_x: [2.5, 3.5]  # 水平横梁左右长度范围（对应十字“左右宽度”）
-  #   width_y: [0.3, 0.6]  # 十字前后厚度范围（对应十字“前后宽度”）
-  #   height: [2.0, 4.0]   # 垂直总高度范围（从地面到十字顶部）
+    height: [2.0, 4.0]
+
+  cross:  # 十字
+    num: 4 # 
+    range_x: [-10, 10]  # x轴位置范围
+    range_y: [-10, 10]  # y轴位置范围
+    range_z: [0.0, 0.0]  # 底部z轴位置（贴地，固定为0.0）
 
 # door_frame:  # 门框
 #   num: 1  # 生成数量
@@ -43,8 +43,8 @@ static_objects:
   block:  
     num: 5  # 生成数量
     range_x: [-10, 10]  
-    range_y: [-10, 10]  
-    range_z: [2.0, 3.0]  
+    range_y: [-5, 5]  
+    range_z: [1.0, 4.0]  
 
 dynamic_objects:
   cylinder: # 2D
