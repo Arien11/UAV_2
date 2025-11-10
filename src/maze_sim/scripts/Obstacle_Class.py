@@ -19,7 +19,6 @@ def sample_point_cloud(start_x, end_x, start_y, end_y, start_z, end_z, filter_fu
                     points.append([px, py, pz])
     return points
 
-
 # -------------------------- 障碍物基类（抽象共性）--------------------------
 class BaseObstacle(metaclass=ABCMeta):
     """所有静态障碍物的基类，定义接口和共性逻辑"""
@@ -81,16 +80,15 @@ class BaseObstacle(metaclass=ABCMeta):
         sdfs = []
         points = []
         start_time = time.time()
-
         for i in range(self.num_obstacles):
             # 1. 生成随机参数
             ox, oy, oz, height = self._generate_random_params()
             curr_pos = np.array([ox, oy])
 
             # 2. 位置有效性检查
-            valid, start_time = self._check_pos_validity(curr_pos, start_time)
-            if not valid:
-                continue
+            # valid, start_time = self._check_pos_validity(curr_pos, start_time)
+            # if not valid:
+            #     continue
 
             # 3. 子类生成SDF和点云（个性化逻辑）
             sdf = self.generate_sdf(idx=i, ox=ox, oy=oy, oz=oz, height=height)
@@ -436,7 +434,6 @@ class BlockObstacle(BaseObstacle):
             end_z = oz - (half_total_height - edge_half_width) + edge_half_width
         )
         return right_points + left_points + top_points + bottom_points
-
 
 # -------------------------- 工厂函数（管理障碍物类型）--------------------------
 class ObstacleFactory:

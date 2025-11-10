@@ -1,4 +1,4 @@
-random_seed: 0    # 可复线
+random_seed: 4    # 可复线
 initial_obstacle_dist: 2
 map:
   generate_map: True
@@ -55,7 +55,7 @@ dynamic_objects:
     height: [3.0, 4.0] 
     velocity: [0.0, 1.0] 
   box: # 3D
-    num: 0
+    num: 10
     range_x: [-10, 10]
     range_y: [-10, 10]
     range_z: [0, 2]
