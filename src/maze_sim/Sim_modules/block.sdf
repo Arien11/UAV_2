@@ -104,7 +104,6 @@
                                 <size>0.2 0.2 1.5</size> <!-- 宽0.2m、厚0.2m、高1.5m（站立后高度） -->
                               </box>
                             </geometry>
-                            <material>Gazebo/Blue</material>
                           </visual>
                           <collision name="right_collision">
                             <geometry>
@@ -124,7 +123,6 @@
                                 <size>0.2 0.2 1.5</size> <!-- 与右侧垂直边尺寸一致 -->
                               </box>
                             </geometry>
-                            <material>Gazebo/Blue</material>
                           </visual>
                           <collision name="left_collision">
                             <geometry>
@@ -144,7 +142,6 @@
                                 <size>1.6 0.2 0.2</size> <!-- 长=2.0m-2×0.2m=1.6m（刚好连接左右垂直边）、宽0.2m、厚0.2m -->
                               </box>
                             </geometry>
-                            <material>Gazebo/Blue</material>
                           </visual>
                           <collision name="top_collision">
                             <geometry>
@@ -164,7 +161,6 @@
                                 <size>1.6 0.2 0.2</size> <!-- 与上侧水平边尺寸一致 -->
                               </box>
                             </geometry>
-                            <material>Gazebo/Blue</material>
                           </visual>
                           <collision name="bottom_collision">
                             <geometry>
