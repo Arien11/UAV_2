@@ -75,6 +75,237 @@ class worldGenerator:
             num_obstacles = obstacle_info["num"]
             range_x = obstacle_info["range_x"]
             range_y = obstacle_info["range_y"]
+        #      新增：处理站立式十字（按配置参数生成）
+        # if obstacle_type == "cross":
+        #     range_x = obstacle_info["range_x"]
+        #     range_y = obstacle_info["range_y"]
+        #     range_z = obstacle_info["range_z"][0]  # 底部z轴固定贴地
+        #     width_x_range = obstacle_info["width_x"]
+        #     width_y_range = obstacle_info["width_y"]
+        #     height_range = obstacle_info["height"]
+        #     color = obstacle_info.get("color", [1.0, 1.0, 1.0])
+
+        #     i = 0
+        #     while i < num:
+        #         # 随机生成配置参数
+        #         ox = np.random.uniform(range_x[0], range_x[1])
+        #         oy = np.random.uniform(range_y[0], range_y[1])
+        #         oz = range_z  # 底部贴地
+        #         width_x = np.random.uniform(width_x_range[0], width_x_range[1])
+        #         width_y = np.random.uniform(width_y_range[0], width_y_range[1])
+        #         height = np.random.uniform(height_range[0], height_range[1])
+        #         center_z = height / 2  # 十字中心z轴位置
+
+        #         # 位置有效性检查（避免与其他障碍物重叠）
+        #         curr_pos = np.array([ox, oy])
+        #         if self.cfg["even_distribution"] and not self.check_pos_validity(prev_pos_list, curr_pos):
+        #             continue
+
+        #         # 生成十字SDF片段（参数化替换）
+        #         cross_sdf = f"""
+        #         <model name='generated_cross_{i}'>
+        #           <pose>{ox} {oy} {oz} 0 0 0</pose>
+        #           <link name='horizontal_beam'>
+        #             <visual>
+        #               <geometry><box><size>{width_x} {width_y} {width_y}</size></box></geometry>
+        #               <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
+        #               <pose>0 0 {center_z} 0 0 0</pose>
+        #             </visual>
+        #             <collision>
+        #               <geometry><box><size>{width_x} {width_y} {width_y}</size></box></geometry>
+        #               <pose>0 0 {center_z} 0 0 0</pose>
+        #             </collision>
+        #             <static>true</static>
+        #           </link>
+        #           <link name='vertical_beam'>
+        #             <visual>
+        #               <geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
+        #               <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
+        #               <pose>0 0 {center_z} 0 0 0</pose>
+        #             </visual>
+        #             <collision>
+        #               <geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
+        #               <pose>0 0 {center_z} 0 0 0</pose>
+        #             </collision>
+        #             <static>true</static>
+        #           </link>
+        #           <joint name='cross_joint' type='fixed'>
+        #             <parent>horizontal_beam</parent>
+        #             <child>vertical_beam</child>
+        #           </joint>
+        #         </model>
+        #         """
+        #         static_models.append(cross_sdf)
+
+        #         # 采样十字点云（用于PCD地图）
+        #         # 水平横梁点云
+        #         h_x = [ox - width_x/2, ox + width_x/2]
+        #         h_y = [oy - width_y/2, oy + width_y/2]
+        #         h_z = [oz, oz + width_y]
+        #         for px in np.arange(h_x[0], h_x[1], 0.1):
+        #             for py in np.arange(h_y[0], h_y[1], 0.1):
+        #                 for pz in np.arange(h_z[0], h_z[1], 0.1):
+        #                     points.append([px, py, pz])
+        #         # 垂直立柱点云
+        #         v_x = [ox - width_y/2, ox + width_y/2]
+        #         v_y = [oy - width_y/2, oy + width_y/2]
+        #         v_z = [oz, oz + height]
+        #         for px in np.arange(v_x[0], v_x[1], 0.1):
+        #             for py in np.arange(v_y[0], v_y[1], 0.1):
+        #                 for pz in np.arange(v_z[0], v_z[1], 0.1):
+        #                     points.append([px, py, pz])
+
+        #         prev_pos_list.append(curr_pos)
+        #         i += 1
+
+
+        # 新增：处理门框（door_frame）
+# if obstacle_type == "door_frame":
+#     range_x = obstacle_info["range_x"]
+#     range_y = obstacle_info["range_y"]
+#     range_z = obstacle_info["range_z"][0]
+#     width_x_range = obstacle_info["width_x"]  # 门洞宽度
+#     width_y_range = obstacle_info["width_y"]  # 门框厚度
+#     height_range = obstacle_info["height"]    # 门框高度
+#     color = obstacle_info.get("color", [0.6, 0.3, 0.0])
+
+#     i = 0
+#     while i < num:
+#         # 随机生成参数
+#         ox = np.random.uniform(range_x[0], range_x[1])
+#         oy = np.random.uniform(range_y[0], range_y[1])
+#         oz = range_z
+#         width_x = np.random.uniform(width_x_range[0], width_x_range[1])
+#         width_y = np.random.uniform(width_y_range[0], width_y_range[1])
+#         height = np.random.uniform(height_range[0], height_range[1])
+#         center_z = height / 2  # 立柱中心z轴位置
+
+#         # 位置有效性检查
+#         curr_pos = np.array([ox, oy])
+#         if self.cfg["even_distribution"] and not self.check_pos_validity(prev_pos_list, curr_pos):
+#             continue
+
+#         # 生成门框SDF片段
+#         door_frame_sdf = f"""
+#         <model name='generated_door_frame_{i}'>
+#           <pose>{ox} {oy} {oz} 0 0 0</pose>
+#           <!-- 左立柱 -->
+#           <link name='left_post'>
+#             <visual><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
+#             <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
+#             <pose>{-width_x/2} 0 {center_z} 0 0 0</pose>
+#           </visual>
+#           <collision><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
+#           <pose>{-width_x/2} 0 {center_z} 0 0 0</pose></collision>
+#           <static>true</static>
+#         </link>
+#         <!-- 右立柱 -->
+#         <link name='right_post'>
+#           <visual><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
+#           <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
+#           <pose>{width_x/2} 0 {center_z} 0 0 0</pose>
+#         </visual>
+#         <collision><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
+#         <pose>{width_x/2} 0 {center_z} 0 0 0</pose></collision>
+#         <static>true</static>
+#         </link>
+#         <!-- 顶部横梁 -->
+#         <link name='top_beam'>
+#           <visual><geometry><box><size>{width_x} {width_y} {width_y}</size></box></geometry>
+#           <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
+#           <pose>0 0 {height} 0 0 0</pose>
+#         </visual>
+#         <collision><geometry><box><size>{width_x} {width_y} {width_y}</size></box></geometry>
+#         <pose>0 0 {height} 0 0 0</pose></collision>
+#         <static>true</static>
+#         </link>
+#         <!-- 固定连接 -->
+#         <joint name='left_to_beam' type='fixed'><parent>left_post</parent><child>top_beam</child></joint>
+#         <joint name='right_to_beam' type='fixed'><parent>right_post</parent><child>top_beam</child></joint>
+#         </model>
+#         """
+#         static_models.append(door_frame_sdf)
+
+#         # 采样门框点云（左立柱+右立柱+横梁）
+#         # 左立柱点云
+#         lx = [ox - width_x/2 - width_y/2, ox - width_x/2 + width_y/2]
+#         ly = [oy - width_y/2, oy + width_y/2]
+#         lz = [oz, oz + height]
+#         for px in np.arange(lx[0], lx[1], 0.1):
+#             for py in np.arange(ly[0], ly[1], 0.1):
+#                 for pz in np.arange(lz[0], lz[1], 0.1):
+#                     points.append([px, py, pz])
+#         # 右立柱点云（类似左立柱）
+#         rx = [ox + width_x/2 - width_y/2, ox + width_x/2 + width_y/2]
+#         # ... 省略右立柱和横梁点云采样 ...
+
+#         prev_pos_list.append(curr_pos)
+#         i += 1
+
+# 新增：处理穿环（ring）
+# if obstacle_type == "ring":
+#     range_x = obstacle_info["range_x"]
+#     range_y = obstacle_info["range_y"]
+#     range_z = obstacle_info["range_z"]
+#     outer_radius_range = obstacle_info["outer_radius"]
+#     inner_radius_range = obstacle_info["inner_radius"]
+#     thickness_range = obstacle_info["thickness"]
+#     color = obstacle_info.get("color", [0.0, 0.8, 0.8])
+
+#     i = 0
+#     while i < num:
+#         # 随机生成参数
+#         ox = np.random.uniform(range_x[0], range_x[1])
+#         oy = np.random.uniform(range_y[0], range_y[1])
+#         oz = np.random.uniform(range_z[0], range_z[1])
+#         outer_radius = np.random.uniform(outer_radius_range[0], outer_radius_range[1])
+#         inner_radius = np.random.uniform(inner_radius_range[0], inner_radius_range[1])
+#         thickness = np.random.uniform(thickness_range[0], thickness_range[1])
+#         # 确保内环半径小于外环
+#         if inner_radius >= outer_radius:
+#             inner_radius = outer_radius * 0.5
+
+#         # 位置有效性检查
+#         curr_pos = np.array([ox, oy])
+#         if self.cfg["even_distribution"] and not self.check_pos_validity(prev_pos_list, curr_pos):
+#             continue
+
+#         # 生成穿环SDF片段
+#         ring_sdf = f"""
+#         <model name='generated_ring_{i}'>
+#           <pose>{ox} {oy} {oz} 0 0 0</pose>
+#           <link name='ring_body'>
+#             <!-- 外环视觉体 -->
+#             <visual name='outer_ring'>
+#               <geometry><cylinder><radius>{outer_radius}</radius><length>{thickness}</length></cylinder></geometry>
+#               <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
+#               <pose>0 0 0 1.5708 0 0</pose>
+#             </visual>
+#             <!-- 内环视觉体（空心效果） -->
+#             <visual name='inner_ring'>
+#               <geometry><cylinder><radius>{inner_radius}</radius><length>{thickness+0.02}</length></cylinder></geometry>
+#               <material><diffuse>0 0 0 0.8</diffuse></material>
+#               <pose>0 0 0 1.5708 0 0</pose>
+#             </visual>
+#             <!-- 碰撞体 -->
+#             <collision><geometry><cylinder><radius>{outer_radius}</radius><length>{thickness}</length></cylinder></geometry>
+#             <pose>0 0 0 1.5708 0 0</pose></collision>
+#             <static>true</static>
+#           </link>
+#         </model>
+#         """
+#         static_models.append(ring_sdf)
+
+#         # 采样穿环点云（外环圆柱表面点）
+#         theta = np.linspace(0, 2*np.pi, 50)  # 圆周采样角度
+#         for t in theta:
+#             px = ox + outer_radius * np.cos(t)
+#             py = oy + outer_radius * np.sin(t)
+#             for pz in np.linspace(oz - thickness/2, oz + thickness/2, 10):
+#                 points.append([px, py, pz])
+
+#         prev_pos_list.append(curr_pos)
+#         i += 1
 
             if (obstacle_type == "box"):
                 range_z = obstacle_info["range_z"]
