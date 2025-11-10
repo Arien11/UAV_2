@@ -31,11 +31,11 @@ class worldGenerator:
             f.write(world_models)
 
         # ============= Generate pcd(points cloud) ============= # 
-        if (self.cfg["map"]["generate_map"]):
-            if (self.cfg["map"]["save_directory"] == "default"):        # 默认生成的路径
-                self.create_pcd(points, os.path.join(parent_path, "worlds/generated_env/env_" +  world_ObsNum + ".pcd"))
-            else:
-                self.create_pcd(points, self.cfg["map"]["save_directory"])
+        # if (self.cfg["map"]["generate_map"]):
+        #     if (self.cfg["map"]["save_directory"] == "default"):        # 默认生成的路径
+        #         self.create_pcd(points, os.path.join(parent_path, "worlds/generated_env/env_" +  world_ObsNum + ".pcd"))
+        #     else:
+        #         self.create_pcd(points, self.cfg["map"]["save_directory"])
 
     def create_pcd(self, points, filename):
         header = (
@@ -158,89 +158,151 @@ class worldGenerator:
         #         prev_pos_list.append(curr_pos)
         #         i += 1
 
+            if obstacle_type == "block":
+                range_z = obstacle_info["range_z"][0]
 
-        # 新增：处理门框（door_frame）
-# if obstacle_type == "door_frame":
-#     range_x = obstacle_info["range_x"]
-#     range_y = obstacle_info["range_y"]
-#     range_z = obstacle_info["range_z"][0]
-#     width_x_range = obstacle_info["width_x"]  # 门洞宽度
-#     width_y_range = obstacle_info["width_y"]  # 门框厚度
-#     height_range = obstacle_info["height"]    # 门框高度
-#     color = obstacle_info.get("color", [0.6, 0.3, 0.0])
+            i = 0
+            start_time = time.time()
+            while i < num_obstacles:
+                # 随机生成参数
+                ox = np.random.uniform(range_x[0], range_x[1])
+                oy = np.random.uniform(range_y[0], range_y[1])
+                oz = np.random.uniform(low=range_z[0], high=range_z[1])
+                # center_z = height / 2  # 立柱中心z轴位置
 
-#     i = 0
-#     while i < num:
-#         # 随机生成参数
-#         ox = np.random.uniform(range_x[0], range_x[1])
-#         oy = np.random.uniform(range_y[0], range_y[1])
-#         oz = range_z
-#         width_x = np.random.uniform(width_x_range[0], width_x_range[1])
-#         width_y = np.random.uniform(width_y_range[0], width_y_range[1])
-#         height = np.random.uniform(height_range[0], height_range[1])
-#         center_z = height / 2  # 立柱中心z轴位置
+                # 位置有效性检查
+                # curr_pos = np.array([ox, oy])
+                # if self.cfg["even_distribution"] and not self.check_pos_validity(prev_pos_list, curr_pos):
+                #     continue
 
-#         # 位置有效性检查
-#         curr_pos = np.array([ox, oy])
-#         if self.cfg["even_distribution"] and not self.check_pos_validity(prev_pos_list, curr_pos):
-#             continue
+                # 生成Block SDF片段
+                door_frame_sdf = f"""
+                      <model name="box">
+                        
+                        <!-- 整体移动部分 -->
+                        <pose>{ox} {oy} {oz} 0 0 1.5708</pose>
+                        <static>true</static>
 
-#         # 生成门框SDF片段
-#         door_frame_sdf = f"""
-#         <model name='generated_door_frame_{i}'>
-#           <pose>{ox} {oy} {oz} 0 0 0</pose>
-#           <!-- 左立柱 -->
-#           <link name='left_post'>
-#             <visual><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
-#             <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
-#             <pose>{-width_x/2} 0 {center_z} 0 0 0</pose>
-#           </visual>
-#           <collision><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
-#           <pose>{-width_x/2} 0 {center_z} 0 0 0</pose></collision>
-#           <static>true</static>
-#         </link>
-#         <!-- 右立柱 -->
-#         <link name='right_post'>
-#           <visual><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
-#           <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
-#           <pose>{width_x/2} 0 {center_z} 0 0 0</pose>
-#         </visual>
-#         <collision><geometry><box><size>{width_y} {width_y} {height}</size></box></geometry>
-#         <pose>{width_x/2} 0 {center_z} 0 0 0</pose></collision>
-#         <static>true</static>
-#         </link>
-#         <!-- 顶部横梁 -->
-#         <link name='top_beam'>
-#           <visual><geometry><box><size>{width_x} {width_y} {width_y}</size></box></geometry>
-#           <material><diffuse>{color[0]} {color[1]} {color[2]} 1</diffuse></material>
-#           <pose>0 0 {height} 0 0 0</pose>
-#         </visual>
-#         <collision><geometry><box><size>{width_x} {width_y} {width_y}</size></box></geometry>
-#         <pose>0 0 {height} 0 0 0</pose></collision>
-#         <static>true</static>
-#         </link>
-#         <!-- 固定连接 -->
-#         <joint name='left_to_beam' type='fixed'><parent>left_post</parent><child>top_beam</child></joint>
-#         <joint name='right_to_beam' type='fixed'><parent>right_post</parent><child>top_beam</child></joint>
-#         </model>
-#         """
-#         static_models.append(door_frame_sdf)
+                        <!-- 1. 右侧垂直边-->
+                        <link name="right_vertical_edge">
+                          <pose>0.9 0 0 0 0 0</pose> <!-- X轴 (2.0m-0.2m)/2 = 0.9m -->
+                          <visual name="right_visual">
+                            <geometry>
+                              <box>
+                                <size>0.2 0.2 1.5</size> <!-- 宽0.2m、厚0.2m、高1.5m -->
+                              </box>
+                            </geometry>
+                            <material>Gazebo/Blue</material>
+                          </visual>
+                          <collision name="right_collision">
+                            <geometry>
+                              <box>
+                                <size>0.2 0.2 1.5</size>
+                              </box>
+                            </geometry>
+                          </collision>
+                        </link>
 
-#         # 采样门框点云（左立柱+右立柱+横梁）
-#         # 左立柱点云
-#         lx = [ox - width_x/2 - width_y/2, ox - width_x/2 + width_y/2]
-#         ly = [oy - width_y/2, oy + width_y/2]
-#         lz = [oz, oz + height]
-#         for px in np.arange(lx[0], lx[1], 0.1):
-#             for py in np.arange(ly[0], ly[1], 0.1):
-#                 for pz in np.arange(lz[0], lz[1], 0.1):
-#                     points.append([px, py, pz])
-#         # 右立柱点云（类似左立柱）
-#         rx = [ox + width_x/2 - width_y/2, ox + width_x/2 + width_y/2]
-#         # ... 省略右立柱和横梁点云采样 ...
+                        <!-- 2. 左侧垂直边 -->
+                        <link name="left_vertical_edge">
+                          <pose>-0.9 0 0 0 0 0</pose> <!-- X轴 -(2.0m-0.2m)/2 = -0.9m -->
+                          <visual name="left_visual">
+                            <geometry>
+                              <box>
+                                <size>0.2 0.2 1.5</size> <!-- 与右侧垂直边尺寸一致 -->
+                              </box>
+                            </geometry>
+                            <material>Gazebo/Blue</material>
+                          </visual>
+                          <collision name="left_collision">
+                            <geometry>
+                              <box>
+                                <size>0.2 0.2 1.5</size>
+                              </box>
+                            </geometry>
+                          </collision>
+                        </link>
 
-#         prev_pos_list.append(curr_pos)
-#         i += 1
+                        <!-- 3. 上侧水平边 -->
+                        <link name="top_horizontal_edge">
+                          <pose>0 0 0.65 0 0 0</pose> <!-- Z轴：(1.5m-0.2m)/2 = 0.65m -->
+                          <visual name="top_visual">
+                            <geometry>
+                              <box>
+                                <size>1.6 0.2 0.2</size> <!-- 长=2.0m-2×0.2m=1.6m、宽0.2m、厚0.2m -->
+                              </box>
+                            </geometry>
+                            <material>Gazebo/Blue</material>
+                          </visual>
+                          <collision name="top_collision">
+                            <geometry>
+                              <box>
+                                <size>1.6 0.2 0.2</size>
+                              </box>
+                            </geometry>
+                          </collision>
+                        </link>
+
+                        <!-- 4. 下侧水平边 -->
+                        <link name="bottom_horizontal_edge">
+                          <pose>0 0 -0.65 0 0 0</pose> <!-- Z轴 -(1.5m-0.2m)/2 = -0.65m -->
+                          <visual name="bottom_visual">
+                            <geometry>
+                              <box>
+                                <size>1.6 0.2 0.2</size> <!-- 与上侧水平边尺寸一致 -->
+                              </box>
+                            </geometry>
+                            <material>Gazebo/Blue</material>
+                          </visual>
+                          <collision name="bottom_collision">
+                            <geometry>
+                              <box>
+                                <size>1.6 0.2 0.2</size>
+                              </box>
+                            </geometry>
+                          </collision>
+                        </link>
+
+                        <!-- 固定关节：四条边精准拼接成闭合框（无重叠） -->
+                        <joint name="right-top_joint" type="fixed">
+                          <parent>right_vertical_edge</parent>
+                          <child>top_horizontal_edge</child>
+                          <origin xyz="-0.8 0 0.65 0 0 0"/>
+                        </joint>
+                        <joint name="left-top_joint" type="fixed">
+                          <parent>left_vertical_edge</parent>
+                          <child>top_horizontal_edge</child>
+                          <origin xyz="0.8 0 0.65 0 0 0"/>
+                        </joint>
+                        <joint name="right-bottom_joint" type="fixed">
+                          <parent>right_vertical_edge</parent>
+                          <child>bottom_horizontal_edge</child>
+                          <origin xyz="-0.8 0 -0.65 0 0 0"/>
+                        </joint>
+                        <joint name="left-bottom_joint" type="fixed">
+                          <parent>left_vertical_edge</parent>
+                          <child>bottom_horizontal_edge</child>
+                          <origin xyz="0.8 0 -0.65 0 0 0"/>
+                        </joint>
+                      </model>
+                """
+                static_models.append(door_frame_sdf)
+
+                # 采样门框点云（左立柱+右立柱+横梁）
+                # 左立柱点云
+                lx = [ox - width_x/2 - width_y/2, ox - width_x/2 + width_y/2]
+                ly = [oy - width_y/2, oy + width_y/2]
+                lz = [oz, oz + height]
+                for px in np.arange(lx[0], lx[1], 0.1):
+                    for py in np.arange(ly[0], ly[1], 0.1):
+                        for pz in np.arange(lz[0], lz[1], 0.1):
+                            points.append([px, py, pz])
+                # 右立柱点云（类似左立柱）
+                rx = [ox + width_x/2 - width_y/2, ox + width_x/2 + width_y/2]
+                # ... 省略右立柱和横梁点云采样 ...
+
+                prev_pos_list.append(curr_pos)
+                i += 1
 
 # 新增：处理穿环（ring）
 # if obstacle_type == "ring":
@@ -306,6 +368,9 @@ class worldGenerator:
 
 #         prev_pos_list.append(curr_pos)
 #         i += 1
+
+
+
 
             if (obstacle_type == "box"):
                 range_z = obstacle_info["range_z"]

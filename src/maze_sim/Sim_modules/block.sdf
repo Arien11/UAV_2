@@ -89,7 +89,7 @@
                 <heading_deg>0</heading_deg>
                 </spherical_coordinates>
                       <!-- 空心方框 -->
-                      <model name="standup_closed_hollow_box">
+                      <model name="box">
                         
                         <!-- 整体移动部分 -->
                         <pose>2 4 3.0 0 0 1.5708</pose>

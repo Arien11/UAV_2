@@ -9,7 +9,7 @@ even_distribution: True
 # 现配置
 static_objects:
   cylinder: # 2D
-    num: 10
+    num: 0
     range_x: [-10, 10]
     range_y: [-10, 10]
     radius: [0.2, 0.5] 
@@ -51,14 +51,14 @@ static_objects:
 
 dynamic_objects:
   cylinder: # 2D
-    num: 10
+    num: 0
     range_x: [-10, 10]
     range_y: [-10, 10]
     radius: [0.2, 0.5] 
     height: [3.0, 4.0] 
     velocity: [0.0, 1.0] 
   box: # 3D
-    num: 10
+    num: 0
     range_x: [-10, 10]
     range_y: [-10, 10]
     range_z: [0, 2]
