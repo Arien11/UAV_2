@@ -71,6 +71,7 @@ class BaseObstacle(metaclass=ABCMeta):
             if np.linalg.norm(curr_pos - prev_pos) < self.curr_obstacle_dist:
                 return False
         return True
+    
 
     @abstractmethod
     def generate_sdf(self, idx, ox, oy, oz, height, angle, **kwargs):
