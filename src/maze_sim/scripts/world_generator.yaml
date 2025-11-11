@@ -65,7 +65,7 @@ dynamic_objects:
     height: [3.0, 4.0] 
     velocity: [0.0, 1.0] 
   box: # 3D
-    num: 0
+    num: 20
     range_x: [-10, 10]
     range_y: [-10, 10]
     range_z: [0, 2]
@@ -87,7 +87,7 @@ dynamic_objects:
 
 static_objects:
   cross:  
-    num: 2
+    num: 5
     Base_length: 2
     Base_width:  0.4
     Base_height: 0.4
@@ -120,6 +120,6 @@ static_objects:
     Param_ranges:
       range_x: [-5, 5]  
       range_y: [-5, 5]  
-      range_z: [2, 4]
+      range_z: [2.5, 4]
       Rotation: [-60, 60]
     calc_radius_expr: "np.sqrt((length/2)**2 + (width/2)**2) + 0.05"  # 等效半径计算表达式（字符串形式）

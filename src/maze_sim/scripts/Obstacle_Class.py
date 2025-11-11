@@ -50,7 +50,7 @@ class BaseObstacle(metaclass=ABCMeta):
             ox = np.random.uniform(self.range_x[0], self.range_x[1])
             oy = np.random.uniform(self.range_y[0], self.range_y[1])
             oz = np.random.uniform(self.range_z[0], self.range_z[1])
-            curr_pos["center"] = np.array([ox, oy])
+            curr_pos["center"] = np.array([ox, oy, oz])
             collision = False
             for prev_pos in self.prev_pos_list:
               # prev_pos:[{"center": [ox, oy], "radius":radius, size:}]
