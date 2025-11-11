@@ -89,56 +89,50 @@
                 <heading_deg>0</heading_deg>
                 </spherical_coordinates>
                         <!-- 核心：站立的白色宽十字模型 -->
-                        <model name="standing_white_cross">
-                        <!-- 全局位置 -->
-                        <pose>1 2 17 0 0 0</pose>
-                        <!-- 1. 水平横梁（左右延伸，垂直于Z轴，加宽厚度） -->
-                        <link name="horizontal_beam">
-                            <visual name="visual">
-                            <geometry>
-                                <!-- 尺寸：左右长度(3.0m) × 前后宽度(0.4m) × 上下高度(0.4m) -->
-                                <box><size>3.0 0.4 0.4</size></box>
-                            </geometry>
-                            <material>
-                                <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色（RGB：1,1,1） -->
-                            </material>
-                            <pose>0 0 1.5 0 0 0</pose>  <!-- Z轴1.5m（高度的一半），底部贴地 -->
-                            </visual>
-                            <!-- 碰撞体必须与视觉体尺寸完全一致（避免穿模） -->
-                            <collision name="collision">
-                            <geometry><box><size>3.0 0.4 0.4</size></box></geometry>
-                            <pose>0 0 1.5 0 0 0</pose>
-                            </collision>
-                            <static>true</static>
-                            <mass>20.0</mass>
-                        </link>
+        <!-- 绕X轴旋转90度、平躺地面中央的十字模型 -->
+        <model name="standing_white_cross">
+            <!-- 全局pose：中心在原点，Z=0.2（厚度一半），绕X轴转90度（1.5708弧度） -->
+            <pose>0 0 1.5 1.57 0 0</pose>
+            <static>true</static>
+            <!-- 水平横梁（沿X轴延伸） -->
+            <link name="horizontal_beam">
+                <visual name="visual">
+                    <geometry>
+                        <box><size>3.0 0.4 0.4</size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> <!-- 无局部旋转，继承全局旋转 -->
+                </visual>
+                <collision name="collision">
+                    <geometry><box><size>3.0 0.4 0.4</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                </collision>
+            </link>
 
-                        <!-- 2. 垂直立柱（上下延伸，沿Z轴，加宽厚度） -->
-                        <link name="vertical_beam">
-                            <visual name="visual">
-                            <geometry>
-                                <!-- 尺寸：前后宽度(0.4m) × 左右长度(0.4m) × 上下高度(3.0m) -->
-                                <box><size>0.4 0.4 3.0</size></box>
-                            </geometry>
-                            <material>
-                                <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色，与横梁一致 -->
-                            </material>
-                            <pose>0 0 1.5 0 0 0</pose>  <!-- Z轴1.5m，与横梁中心对齐 -->
-                            </visual>
-                            <collision name="collision">
-                            <geometry><box><size>0.4 0.4 3.0</size></box></geometry>
-                            <pose>0 0 1.5 0 0 0</pose>
-                            </collision>
-                            <static>true</static>
-                            <mass>20.0</mass>
-                        </link>
+            <!-- 纵向立柱（沿Y轴延伸，与横梁交叉） -->
+            <link name="vertical_beam">
+                <visual name="visual">
+                    <geometry>
+                        <box><size>0.4 3.0 0.4</size></box> <!-- 沿Y轴延伸，确保平躺时交叉 -->
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> <!-- 无局部旋转，继承全局旋转 -->
+                </visual>
+                <collision name="collision">
+                    <geometry><box><size>0.4 3.0 0.4</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                </collision>
+            </link>
 
-                        <!-- 3. 固定连接（确保横梁和立柱成为一个整体） -->
-                        <joint name="cross_joint" type="fixed">
-                            <parent>horizontal_beam</parent>
-                            <child>vertical_beam</child>
-                            <pose>0 0 0 0 0 0</pose>
-                        </joint>
-                        </model>
+            <joint name="cross_joint" type="fixed">
+                <parent>horizontal_beam</parent>
+                <child>vertical_beam</child>
+                <pose>0 0 0 0 0 0</pose>
+            </joint>
+        </model>
             </world>
             </sdf>

@@ -1,11 +1,14 @@
 random_seed: 4    # 可复线
 initial_obstacle_dist: 2
+
 map:
   generate_map: True
   save_directory: "default" # same as the world: worlds/generated_env
   # save_directory: "/home/arie/NavRL_ws/Map_Test"
 
 even_distribution: True
+
+obstacle_Num: 50
 
 # 现配置
 static_objects:
@@ -14,7 +17,8 @@ static_objects:
     range_x: [-10, 10]
     range_y: [-10, 10]
     radius: [0.2, 0.5] 
-    height: [3.0, 4.0] 
+    height: [3.0, 4.0]
+    Rotation: [-60, 60]
 
   box: # 3D
     num: 10
@@ -24,12 +28,15 @@ static_objects:
     width_x: [0.2, 0.5]
     width_y: [0.2, 0.5]
     height: [2.0, 4.0]
+    Rotation: [-60, 60]
 
   cross:  # 十字
-    num: 4 # 
-    range_x: [-10, 10]  # x轴位置范围
-    range_y: [-10, 10]  # y轴位置范围
+    num: 5 # 
+    range_x: [-8, 8]  # x轴位置范围
+    range_y: [-8, 8]  # y轴位置范围
     range_z: [0.0, 0.0]  # 底部z轴位置（贴地，固定为0.0）
+    Scale_Ratio: [2, 4]
+    Rotation: [-60, 60]
 
 # door_frame:  # 门框
 #   num: 1  # 生成数量
@@ -41,10 +48,11 @@ static_objects:
 #   height: [2.0, 2.5]   # 门框总高度（从地面到横梁顶部）
 
   block:  
-    num: 5  # 生成数量
-    range_x: [-10, 10]  
+    num: 10  # 生成数量
+    range_x: [-5, 5]  
     range_y: [-5, 5]  
     range_z: [1.0, 4.0]  
+    Rotation: [-60, 60]
 
 dynamic_objects:
   cylinder: # 2D
@@ -55,7 +63,7 @@ dynamic_objects:
     height: [3.0, 4.0] 
     velocity: [0.0, 1.0] 
   box: # 3D
-    num: 10
+    num: 0
     range_x: [-10, 10]
     range_y: [-10, 10]
     range_z: [0, 2]

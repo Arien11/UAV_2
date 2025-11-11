@@ -2,7 +2,7 @@ import numpy as np
 import time
 from abc import ABCMeta, abstractmethod
 
-
+Pi = 3.14
 # -------------------------- 工具函数（抽取重复逻辑）--------------------------
 def sample_point_cloud(start_x, end_x, start_y, end_y, start_z, end_z, filter_func=None):
     """
@@ -31,6 +31,7 @@ class BaseObstacle(metaclass=ABCMeta):
         self.range_y = obstacle_info["range_y"]
         self.range_z = obstacle_info.get("range_z", [0.0, 0.0])  # 默认贴地
         self.height_range = obstacle_info["height"] if "height" in obstacle_info else None
+        self.Rotate_range = obstacle_info["Rotation"]
         # 个性化参数
         self.config = obstacle_info  # 保存该障碍物的所有配置
         # 运行时参数
@@ -42,7 +43,8 @@ class BaseObstacle(metaclass=ABCMeta):
         oy = np.random.uniform(self.range_y[0], self.range_y[1])
         oz = np.random.uniform(self.range_z[0], self.range_z[1])
         height = np.random.uniform(self.height_range[0], self.height_range[1]) if self.height_range else None
-        return ox, oy, oz, height
+        angle = np.random.uniform(self.Rotate_range[0], self.Rotate_range[1])
+        return ox, oy, oz, height, angle
 
     def _check_pos_validity(self, curr_pos, start_time):
         """位置有效性检查+超时处理（共性逻辑）"""
@@ -60,13 +62,18 @@ class BaseObstacle(metaclass=ABCMeta):
 
     def _is_pos_valid(self, curr_pos):
         """判断当前位置是否与已有障碍物重叠（共性逻辑）"""
+        x_min, x_max = -10, 10  # 场景X轴范围
+        y_min, y_max = -10, 10  # 场景Y轴范围
+        if not (x_min <= curr_pos[0] <= x_max and y_min <= curr_pos[1] <= y_max):
+          return False
+
         for prev_pos in self.prev_pos_list:
             if np.linalg.norm(curr_pos - prev_pos) < self.curr_obstacle_dist:
                 return False
         return True
 
     @abstractmethod
-    def generate_sdf(self, idx, ox, oy, oz, height, **kwargs):
+    def generate_sdf(self, idx, ox, oy, oz, height, angle, **kwargs):
         """抽象方法：生成该障碍物的SDF（子类必须实现）"""
         pass
 
@@ -82,7 +89,7 @@ class BaseObstacle(metaclass=ABCMeta):
         start_time = time.time()
         for i in range(self.num_obstacles):
             # 1. 生成随机参数
-            ox, oy, oz, height = self._generate_random_params()
+            ox, oy, oz, height, angle= self._generate_random_params()
             curr_pos = np.array([ox, oy])
 
             # 2. 位置有效性检查
@@ -91,8 +98,8 @@ class BaseObstacle(metaclass=ABCMeta):
             #     continue
 
             # 3. 子类生成SDF和点云（个性化逻辑）
-            sdf = self.generate_sdf(idx=i, ox=ox, oy=oy, oz=oz, height=height)
-            obstacle_points = self.sample_points(ox=ox, oy=oy, oz=oz, height=height)
+            sdf = self.generate_sdf(idx=i, ox=ox, oy=oy, oz=oz, height=height, angle=angle)
+            obstacle_points = self.sample_points(ox=ox, oy=oy, oz=oz, height=height, angle=angle)
 
             # 4. 收集结果
             sdfs.append(sdf)
@@ -111,7 +118,7 @@ class BoxObstacle(BaseObstacle):
         self.width_x_range = obstacle_info["width_x"]
         self.width_y_range = obstacle_info["width_y"]
 
-    def generate_sdf(self, idx, ox, oy, oz, height, **kwargs):
+    def generate_sdf(self, idx, ox, oy, oz, height, angle, **kwargs):
         width_x = np.random.uniform(self.width_x_range[0], self.width_x_range[1])
         width_y = np.random.uniform(self.width_y_range[0], self.width_y_range[1])
         # SDF模板（精简，仅保留核心参数）
@@ -147,7 +154,7 @@ class CylinderObstacle(BaseObstacle):
         # 读取Cylinder专属配置
         self.radius_range = obstacle_info["radius"]
 
-    def generate_sdf(self, idx, ox, oy, oz, height, **kwargs):
+    def generate_sdf(self, idx, ox, oy, oz, height, angle, **kwargs):
         radius = np.random.uniform(self.radius_range[0], self.radius_range[1])
         return f"""
         <model name='cylinder_{idx}_{2*radius:.1f}_{2*radius:.1f}_{height:.1f}'>
@@ -182,33 +189,46 @@ class CrossObstacle(BaseObstacle):
     def __init__(self, obstacle_info, cfg, prev_pos_list):
         super().__init__(obstacle_info, cfg, prev_pos_list)
         # 另外设置的参数
-        self.length = self.config.get("edge_width", 3)  # 长度
-        self.height = self.config.get("total_width", 0.4)  # 高度
-        self.thickness = self.config.get("thickness", 0.4)  # 厚度
+        self.Base_length = self.config.get("edge_width", 2)  # 长度
+        self.Base_height = self.config.get("total_width", 0.4)  # 高度
+        self.Base_thickness = self.config.get("thickness", 0.4)  # 厚度
 
-    def generate_sdf(self, idx, ox, oy, height, oz=0, **kwargs):
+    def generate_sdf(self, idx, ox, oy, oz, height, angle, **kwargs):
+        ratio = np.random.uniform(self.config["Scale_Ratio"][0] , self.config["Scale_Ratio"][1])
+        self.length = self.Base_length * ratio
+        self.height = self.Base_height * ratio
+        self.thickness = self.Base_thickness * ratio
+
+        prob = np.random.uniform(0, 1)
+        print(prob)
+        if prob >= 0.5:
+          _z = 0.2
+          _roll = 0
+        else:
+            _z =  self.length / 2
+            _roll = 1.57
         return f"""
                 <model name="Cross_{idx}">
                 <!-- 全局位置 -->
-                <pose>{ox} {oy} {oz} 0 0 1.57</pose>
+                <pose>{ox} {oy} {_z} {_roll} 0 {angle}</pose>
+                
+                <static>true</static>
                 <!-- 1. 水平横梁 -->
                 <link name="horizontal_beam">
                     <visual name="visual">
                     <geometry>
-                        <!-- 尺寸：左右长度(3.0m) × 前后宽度(0.4m) × 上下高度(0.4m) -->
                         <box><size>{self.length} {self.height} {self.thickness}</size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色（RGB：1,1,1） -->
                     </material>
-                    <pose>0 0 1.5 0 0 0</pose>  <!-- Z轴1.5m（高度的一半），底部贴地 -->
+                    <pose>0 0 0 0 0 0</pose>  
                     </visual>
                     <!-- 碰撞体必须与视觉体尺寸完全一致（避免穿模） -->
                     <collision name="collision">
                     <geometry><box><size>{self.length} {self.height} {self.thickness}</size></box></geometry>
-                    <pose>0 0 1.5 0 0 0</pose>
+                    <pose>0 0 0 0 0 0</pose>
                     </collision>
-                    <static>true</static>
                     <mass>20.0</mass>
                 </link>
 
@@ -216,19 +236,17 @@ class CrossObstacle(BaseObstacle):
                 <link name="vertical_beam">
                     <visual name="visual">
                     <geometry>
-                        <!-- 尺寸：前后宽度(0.4m) × 左右长度(0.4m) × 上下高度(3.0m) -->
-                        <box><size>{self.height} {self.thickness} {self.length}</size></box>
+                        <box><size>{self.height} {self.length} {self.thickness} </size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色，与横梁一致 -->
                     </material>
-                    <pose>0 0 1.5 0 0 0</pose>  <!-- Z轴1.5m，与横梁中心对齐 -->
+                    <pose>0 0 0 0 0 0</pose> 
                     </visual>
                     <collision name="collision">
-                    <geometry><box><size>{self.height} {self.thickness} {self.length}</size></box></geometry>
-                    <pose>0 0 1.5 0 0 0</pose>
+                    <geometry><box><size>{self.height} {self.length} {self.thickness} </size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
                     </collision>
-                    <static>true</static>
                     <mass>20.0</mass>
                 </link>
 
@@ -306,16 +324,18 @@ class BlockObstacle(BaseObstacle):
         self.total_height = self.config.get("total_height", 1.5)  # 整体高度
         self.material = self.config.get("material", "Gazebo/Blue")  # 材质
 
-    def generate_sdf(self, idx, ox, oy, oz, height, **kwargs):
+    def generate_sdf(self, idx, ox, oy, oz, height, angle, **kwargs):
         # 计算边框位置
         half_total_width = self.total_width / 2
         half_total_height = self.total_height / 2
         edge_half_width = self.edge_width / 2
         horizontal_length = self.total_width - self.edge_width  # 水平边框长度（扣除两侧垂直边）
-
+        angle = np.random.uniform(self.config["Rotation"][0] , self.config["Rotation"][1])
+        Rotate_Angle = (angle / 180) * Pi
+        # print(Rotate_Angle)
         return f""" 
           <model name="block_{idx}">
-          <pose>{ox} {oy} {oz} 0 0 1.5708</pose>
+          <pose>{ox} {oy} {oz} 0 0 {1.5708 + Rotate_Angle}</pose>
           <static>true</static>
           
           <!-- 右侧垂直边 -->

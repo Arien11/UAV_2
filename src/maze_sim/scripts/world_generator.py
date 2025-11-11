@@ -26,10 +26,10 @@ class worldGenerator:
 
         # ============= Generate World ============= # 
         os.makedirs(os.path.join(parent_path, "worlds/generated_env"), exist_ok=True)    # /home/arie/NavRL_ws/src/ros1/uav_simulator/worlds/generated_env
-        static_num, dynamic_num = [self.cfg[obj_type]["cylinder"]["num"] for obj_type in ["static_objects", "dynamic_objects"]]
-        world_ObsNum = "dyn" +  str(dynamic_num) + "_" + "sta" + str(static_num) 
-
-        with open(os.path.join(parent_path, "worlds/generated_env/env_" +  world_ObsNum + ".world"), "w") as f:
+        # static_num, dynamic_num = [self.cfg[obj_type]["cylinder"]["num"] for obj_type in ["static_objects", "dynamic_objects"]]
+        # world_ObsNum = "dyn" +  str(dynamic_num) + "_" + "sta" + str(static_num) 
+        seed_name = self.cfg["random_seed"]
+        with open(os.path.join(parent_path, "worlds/generated_env/seed_" + str(seed_name) + ".world"), "w") as f:
             f.write(world_models)
 
         # ============= Generate pcd(points cloud) ============= # 

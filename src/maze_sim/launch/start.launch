@@ -6,7 +6,7 @@
 
 
   <!-- World -->
-  <arg name="world_name" value="$(find maze_sim)/worlds/generated_env/env_dyn0_sta0.world" />
+  <arg name="world_name" value="$(find maze_sim)/worlds/generated_env/seed_4.world" />
 
   <!-- launch the custom world -->
   <include file="$(find gazebo_ros)/launch/empty_world.launch" >
