@@ -33,11 +33,11 @@ class worldGenerator:
             f.write(world_models)
 
         # ============= Generate pcd(points cloud) ============= # 
-        # if (self.cfg["map"]["generate_map"]):
-        #     if (self.cfg["map"]["save_directory"] == "default"):        # 默认生成的路径
-        #         self.create_pcd(points, os.path.join(parent_path, "worlds/generated_env/env_" +  world_ObsNum + ".pcd"))
-        #     else:
-        #         self.create_pcd(points, self.cfg["map"]["save_directory"])
+        if (self.cfg["map"]["generate_map"]):
+            if (self.cfg["map"]["save_directory"] == "default"):        # 默认生成的路径
+                self.create_pcd(points, os.path.join(parent_path, "worlds/generated_env/seed_" + str(seed_name) + ".pcd"))
+            else:
+                self.create_pcd(points, self.cfg["map"]["save_directory"])
 
     def create_pcd(self, points, filename):
         header = (

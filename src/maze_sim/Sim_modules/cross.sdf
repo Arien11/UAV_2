@@ -92,7 +92,7 @@
         <!-- 绕X轴旋转90度、平躺地面中央的十字模型 -->
         <model name="standing_white_cross">
             <!-- 全局pose：中心在原点，Z=0.2（厚度一半），绕X轴转90度（1.5708弧度） -->
-            <pose>0 0 1.5 1.57 0 0</pose>
+            <pose>0 0 0 1.57 0 0.78</pose>
             <static>true</static>
             <!-- 水平横梁（沿X轴延伸） -->
             <link name="horizontal_beam">

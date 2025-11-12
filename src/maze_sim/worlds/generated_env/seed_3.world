@@ -91,13 +91,13 @@
                 
                 <model name="Cross_0">
                 <!-- 全局位置 -->
-                <pose>-3.3455241773928908 0.17324168316260824 0.2 0 0 6.095748308949055</pose>
+                <pose>6.287151269562475 6.340689422935009 2.7770690129941578 1.57 0.0 -0.4377060798755699</pose>
                 <static>true</static>
                 <!-- 1. 水平横梁 -->
                 <link name="horizontal_beam">
                     <visual name="visual">
                     <geometry>
-                        <box><size>6.540739113090524 1.308147822618105 1.308147822618105</size></box>
+                        <box><size>5.5541380259883155 1.110827605197663 1.110827605197663</size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
@@ -106,7 +106,7 @@
                     </visual>
                     <!-- 碰撞体必须与视觉体尺寸完全一致 -->
                     <collision name="collision">
-                    <geometry><box><size>6.540739113090524 1.308147822618105 1.308147822618105</size></box></geometry>
+                    <geometry><box><size>5.5541380259883155 1.110827605197663 1.110827605197663</size></box></geometry>
                     <pose>0 0 0 0 0 0</pose>
                     </collision>
                     <mass>20.0</mass>
@@ -116,7 +116,7 @@
                 <link name="vertical_beam">
                     <visual name="visual">
                     <geometry>
-                        <box><size>1.308147822618105 6.540739113090524 1.308147822618105 </size></box>
+                        <box><size>1.110827605197663 5.5541380259883155 1.110827605197663 </size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
@@ -124,7 +124,7 @@
                     <pose>0 0 0 0 0 0</pose> 
                     </visual>
                     <collision name="collision">
-                    <geometry><box><size>1.308147822618105 6.540739113090524 1.308147822618105 </size></box></geometry>
+                    <geometry><box><size>1.110827605197663 5.5541380259883155 1.110827605197663 </size></box></geometry>
                     <pose>0 0 0 0 0 0</pose>
                     </collision>
                     <mass>20.0</mass>
@@ -140,13 +140,13 @@
         
                 <model name="Cross_1">
                 <!-- 全局位置 -->
-                <pose>6.982138397766887 7.615926759566941 0.2 0 0 -44.92976274433965</pose>
+                <pose>2.386304761836172 -3.5442034776323954 0.5284166121973556 0 0.0 -0.9841257985608665</pose>
                 <static>true</static>
                 <!-- 1. 水平横梁 -->
                 <link name="horizontal_beam">
                     <visual name="visual">
                     <geometry>
-                        <box><size>4.036214390690934 0.8072428781381868 0.8072428781381868</size></box>
+                        <box><size>5.284166121973556 1.0568332243947112 1.0568332243947112</size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
@@ -155,7 +155,7 @@
                     </visual>
                     <!-- 碰撞体必须与视觉体尺寸完全一致 -->
                     <collision name="collision">
-                    <geometry><box><size>4.036214390690934 0.8072428781381868 0.8072428781381868</size></box></geometry>
+                    <geometry><box><size>5.284166121973556 1.0568332243947112 1.0568332243947112</size></box></geometry>
                     <pose>0 0 0 0 0 0</pose>
                     </collision>
                     <mass>20.0</mass>
@@ -165,7 +165,7 @@
                 <link name="vertical_beam">
                     <visual name="visual">
                     <geometry>
-                        <box><size>0.8072428781381868 4.036214390690934 0.8072428781381868 </size></box>
+                        <box><size>1.0568332243947112 5.284166121973556 1.0568332243947112 </size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
@@ -173,7 +173,7 @@
                     <pose>0 0 0 0 0 0</pose> 
                     </visual>
                     <collision name="collision">
-                    <geometry><box><size>0.8072428781381868 4.036214390690934 0.8072428781381868 </size></box></geometry>
+                    <geometry><box><size>1.0568332243947112 5.284166121973556 1.0568332243947112 </size></box></geometry>
                     <pose>0 0 0 0 0 0</pose>
                     </collision>
                     <mass>20.0</mass>
@@ -189,13 +189,13 @@
         
                 <model name="Cross_2">
                 <!-- 全局位置 -->
-                <pose>7.545641698777082 -4.310652730318816 0.2 0 0 41.49010455518152</pose>
+                <pose>-3.4635986916589 3.090206693007941 2.5377529925251743 1.57 0.0 -0.503964877807039</pose>
                 <static>true</static>
                 <!-- 1. 水平横梁 -->
                 <link name="horizontal_beam">
                     <visual name="visual">
                     <geometry>
-                        <box><size>4.8899702066444455 0.9779940413288891 0.9779940413288891</size></box>
+                        <box><size>5.075505985050349 1.0151011970100698 1.0151011970100698</size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
@@ -204,7 +204,7 @@
                     </visual>
                     <!-- 碰撞体必须与视觉体尺寸完全一致 -->
                     <collision name="collision">
-                    <geometry><box><size>4.8899702066444455 0.9779940413288891 0.9779940413288891</size></box></geometry>
+                    <geometry><box><size>5.075505985050349 1.0151011970100698 1.0151011970100698</size></box></geometry>
                     <pose>0 0 0 0 0 0</pose>
                     </collision>
                     <mass>20.0</mass>
@@ -214,7 +214,7 @@
                 <link name="vertical_beam">
                     <visual name="visual">
                     <geometry>
-                        <box><size>0.9779940413288891 4.8899702066444455 0.9779940413288891 </size></box>
+                        <box><size>1.0151011970100698 5.075505985050349 1.0151011970100698 </size></box>
                     </geometry>
                     <material>
                         <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
@@ -222,7 +222,56 @@
                     <pose>0 0 0 0 0 0</pose> 
                     </visual>
                     <collision name="collision">
-                    <geometry><box><size>0.9779940413288891 4.8899702066444455 0.9779940413288891 </size></box></geometry>
+                    <geometry><box><size>1.0151011970100698 5.075505985050349 1.0151011970100698 </size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 3. 固定连接（确保横梁和立柱成为一个整体） -->
+                <joint name="cross_joint" type="fixed">
+                    <parent>horizontal_beam</parent>
+                    <child>vertical_beam</child>
+                    <pose>0 0 0 0 0 0</pose>
+                </joint>
+                </model>
+        
+                <model name="Cross_3">
+                <!-- 全局位置 -->
+                <pose>-6.839005794844265 -4.816383579246747 2.0548947098304535 1.57 0.0 -0.4053456722258637</pose>
+                <static>true</static>
+                <!-- 1. 水平横梁 -->
+                <link name="horizontal_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>4.109789419660907 0.8219578839321815 0.8219578839321815</size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose>  
+                    </visual>
+                    <!-- 碰撞体必须与视觉体尺寸完全一致 -->
+                    <collision name="collision">
+                    <geometry><box><size>4.109789419660907 0.8219578839321815 0.8219578839321815</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 2. 垂直立柱（上下延伸，沿Z轴，加宽厚度） -->
+                <link name="vertical_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>0.8219578839321815 4.109789419660907 0.8219578839321815 </size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> 
+                    </visual>
+                    <collision name="collision">
+                    <geometry><box><size>0.8219578839321815 4.109789419660907 0.8219578839321815 </size></box></geometry>
                     <pose>0 0 0 0 0 0</pose>
                     </collision>
                     <mass>20.0</mass>
@@ -238,137 +287,137 @@
         
         <model name='box_0'>
           <static>true</static>
-          <pose>-9.261493950733692 8.254089648209654 1.681739467259665 0 0 29.37007428835146</pose>
+          <pose>7.470142029395845 -2.744241548587196 1.443767015200304 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_1'>
           <static>true</static>
-          <pose>-3.4811686966930866 -8.684077869376058 0.7182328055005995 0 0 -26.47871284848074</pose>
+          <pose>9.184682830766583 -6.85530633868773 1.1970838503899426 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_2'>
           <static>true</static>
-          <pose>-6.27413617657213 -9.012705331626854 1.360534755411784 0 0 -22.963477170780394</pose>
+          <pose>-2.1699648282057886 9.547884538972507 0.7394651409597651 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.5</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.5</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_3'>
           <static>true</static>
-          <pose>-9.62151317543088 6.497918579440029 2.3732320067916484 0 0 -9.214552371864578</pose>
+          <pose>1.160081667356323 -9.705704325027984 2.302842599974425 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_4'>
           <static>true</static>
-          <pose>9.487828038194216 1.560951368513905 0.6509426544727782 0 0 -39.24393520721595</pose>
+          <pose>4.892095273100956 -7.842978057002739 1.3390770782240957 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_5'>
           <static>true</static>
-          <pose>3.070914938897653 -6.098924954806579 1.2616883554113265 0 0 46.675150973509744</pose>
+          <pose>-8.269637087249993 -1.2922684404862768 1.3594515199751567 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_6'>
           <static>true</static>
-          <pose>-8.300965135298483 -8.437214222681868 1.691539514282453 0 0 22.174315563511414</pose>
+          <pose>6.690743672293614 -6.489987752447974 1.8030895352895435 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_7'>
           <static>true</static>
-          <pose>-5.583592210999331 5.676366856980078 1.8410796176500055 0 0 24.127384071349</pose>
+          <pose>8.05498514807402 -0.2526867620924911 2.2074015476998765 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.4</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.4</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_8'>
           <static>true</static>
-          <pose>2.4160439166385324 9.56546553135383 0.9365744362065347 0 0 -42.346446666413534</pose>
+          <pose>-8.407745386110914 6.7701115362998685 1.8424598463627828 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 1.9</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 1.9</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_9'>
           <static>true</static>
-          <pose>-9.383954333456245 0.32798279109293915 1.967692857914324 0 0 -24.57994138795779</pose>
+          <pose>-5.0960483089695 -8.668600220974934 1.2666397068157556 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_10'>
           <static>true</static>
-          <pose>3.083003849547886 2.028828136270535 1.9578787857362936 0 0 49.43084125108841</pose>
+          <pose>-0.16672205526819184 6.868336942193732 1.9256583833087546 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
               <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
@@ -381,1199 +430,121 @@
         
         <model name='box_11'>
           <static>true</static>
-          <pose>0.7544702603036502 4.84609856625951 1.9575331423718447 0 0 -40.66487701078823</pose>
+          <pose>-5.5975351627371435 9.587686896942479 2.3384181252498726 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_12'>
           <static>true</static>
-          <pose>1.7130192457200533 -7.197021905392164 2.4067406960904525 0 0 27.961643052043414</pose>
+          <pose>9.565232280877062 -8.135048418441144 0.6386727299356711 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>1.0 1.0 4.8</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>1.0 1.0 4.8</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_13'>
           <static>true</static>
-          <pose>2.4428088776876677 7.177860746581693 1.145155479494613 0 0 6.683951075659394</pose>
+          <pose>-4.676170064077105 -9.97354931488668 2.265538364963657 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.5</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.5</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_14'>
           <static>true</static>
-          <pose>8.522352650353739 -9.236242346955965 1.8113813382818666 0 0 7.1595503150981585</pose>
+          <pose>4.7827509716704615 -9.646947706538004 1.386442154494589 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.6</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.8</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.6</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.8</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_15'>
           <static>true</static>
-          <pose>7.228416092090249 3.12872590333626 1.8619236499142047 0 0 27.914905641144045</pose>
+          <pose>-8.018036856909106 3.615727368323798 1.0957985071860414 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_16'>
           <static>true</static>
-          <pose>7.093609235584715 0.31714943446595356 0.9337893540496606 0 0 13.188362007809005</pose>
+          <pose>9.713933894398593 -9.909632636346688 1.419698191610557 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 1.9</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.8</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 1.9</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.8</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_17'>
           <static>true</static>
-          <pose>3.148120901165644 -8.96474963644533 1.9160152266223065 0 0 38.45585899024623</pose>
+          <pose>-8.401351901445125 4.8950123813919095 2.1397340815730153 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.8 0.8 3.8</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.8 0.8 3.8</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_18'>
           <static>true</static>
-          <pose>-9.63287783068279 -3.5286742100745894 2.152142242603933 0 0 -19.438306224351415</pose>
+          <pose>8.254089648209654 -4.243892644067748 0.6942349421187164 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_19'>
           <static>true</static>
-          <pose>-3.941081056467204 -6.119509952281477 1.1836433570136382 0 0 -9.626480558301608</pose>
+          <pose>-3.4811686966930866 -8.684077869376058 1.4930392293313584 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
+              <geometry><box><size>0.6 0.6 3.0</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
+              <geometry><box><size>0.6 0.6 3.0</size></box></geometry>
             </collision>
           </link>
-        </model>
-         
-          <model name="block_0">
-          <pose>2.8549245898208557 4.472829243018833 3.5771027701171105 0 0 -48.89516432478612</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0.9 0 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>-0.9 0 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.65 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.65 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_1">
-          <pose>1.8619260106988413 -2.3346889924307446 3.4786880194492156 0 0 10.503975228254413</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0.9 0 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>-0.9 0 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.65 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.65 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_2">
-          <pose>3.7125716254850865 0.20025193665748375 3.324041671421908 0 0 -27.636149059687845</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0.9 0 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>-0.9 0 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.65 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.65 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_3">
-          <pose>-2.127486902245812 4.890484311774413 3.987156848513338 0 0 -23.123891576696323</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0.9 0 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>-0.9 0 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.65 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.65 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_4">
-          <pose>1.073268957385796 -4.919260748078838 3.980647244864394 0 0 -0.8507748136518016</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0.9 0 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>-0.9 0 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.65 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.65 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_5">
-          <pose>0.2947197039556393 4.822737058998747 2.5676488924798186 0 0 -40.942318141741964</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0.9 0 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>-0.9 0 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.65 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.65 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_6">
-          <pose>-4.785286084207677 -4.511473328418268 3.989003236671075 0 0 59.21440752235119</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0.9 0 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>-0.9 0 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.2 0.2 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.65 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.65 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>1.8 0.2 0.2</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.9 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.9 0 0 0 0 0"/>
-          </joint>
         </model>
         
-                            <model name='dynamic_box_0_0.2_0.5_1.1'>
-                            <static>true</static>
-                            <pose>-2.2266132381584747 -5.503003944455012 0.8992732224698043 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.22761122652453494 0.49328464184811055 1.127189302143763</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.5098538941065716</velocity>
-                                <path>
-                                <waypoint>-2.2266132381584747 -5.503003944455012 0.8992732224698043</waypoint>
-                                <waypoint>-8.38315723287799 -9.994606874188705 2.179835738286428</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_1_0.2_0.3_0.6'>
-                            <static>true</static>
-                            <pose>5.953461186767138 -6.58279097877595 2.2661621003154027 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.24528805823662625 0.3270202770502424 0.5636727156741481</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.6476130735754889</velocity>
-                                <path>
-                                <waypoint>5.953461186767138 -6.58279097877595 2.2661621003154027</waypoint>
-                                <waypoint>2.223244873920656 -1.989609434286466 0.49970619372947456</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_2_0.4_0.2_0.8'>
-                            <static>true</static>
-                            <pose>0.6796531052339976 -2.3828784704971184 0.9920207520157986 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.4172512151143048 0.24149129816662893 0.8029870208638705</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.6493949501673886</velocity>
-                                <path>
-                                <waypoint>0.6796531052339976 -2.3828784704971184 0.9920207520157986</waypoint>
-                                <waypoint>7.609555097901939 0.2975309383884124 2.3449267096857422</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_3_0.4_0.3_1.2'>
-                            <static>true</static>
-                            <pose>9.579578991608013 -4.4951876723854305 2.305726415690394 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.3876757767989539 0.2978571153952094 1.2017372443469423</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.632202603786491</velocity>
-                                <path>
-                                <waypoint>9.579578991608013 -4.4951876723854305 2.305726415690394</waypoint>
-                                <waypoint>-1.202971132323702 5.625586847489753 1.1844181466363233</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_4_0.4_0.2_0.6'>
-                            <static>true</static>
-                            <pose>-9.666483201839565 8.896840025892136 0.4889666156094871 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.3536126030553133 0.22666655923725998 0.5807237809220583</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.6236526947792886</velocity>
-                                <path>
-                                <waypoint>-9.666483201839565 8.896840025892136 0.4889666156094871</waypoint>
-                                <waypoint>-9.53097367991524 8.743964246761788 1.9896738268195762</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_5_0.4_0.4_1.4'>
-                            <static>true</static>
-                            <pose>-1.735319953273958 9.373125948477643 2.1721217201039797 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.3992241699649277 0.40222009753166166 1.428290392994412</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.9504498018008234</velocity>
-                                <path>
-                                <waypoint>-1.735319953273958 9.373125948477643 2.1721217201039797</waypoint>
-                                <waypoint>1.609394962502794 -7.515781411600814 1.818282019946055</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_6_0.3_0.4_0.8'>
-                            <static>true</static>
-                            <pose>4.175738662864974 -9.719054558818081 0.4840599798326501 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.3385108842967727 0.4174377223222312 0.776222050002718</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.7890979405492832</velocity>
-                                <path>
-                                <waypoint>4.175738662864974 -9.719054558818081 0.4840599798326501</waypoint>
-                                <waypoint>3.5518910334602953 0.6907049011863151 2.051921321321412</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_7_0.3_0.4_0.9'>
-                            <static>true</static>
-                            <pose>-8.68156144353408 -0.9555192144342968 2.0782319470234185 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.3424130269689666 0.4215935763218296 0.927945733275251</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.8370149934084876</velocity>
-                                <path>
-                                <waypoint>-8.68156144353408 -0.9555192144342968 2.0782319470234185</waypoint>
-                                <waypoint>-9.985961203282404 -3.237219186808858 1.15126363679684</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_8_0.2_0.3_0.8'>
-                            <static>true</static>
-                            <pose>2.306128211252336 -5.328371030480743 1.2632942032231427 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.24253098662644745 0.271156885247722 0.811508629849235</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.7012663028635615</velocity>
-                                <path>
-                                <waypoint>2.306128211252336 -5.328371030480743 1.2632942032231427</waypoint>
-                                <waypoint>7.39152862846904 -5.155926801733244 0.9264606927666124</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_9_0.4_0.4_1.3'>
-                            <static>true</static>
-                            <pose>-8.838087731496646 -9.605950656479614 1.3202706731616742 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.36377768198284843 0.43170699706102644 1.3439697092096734</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.5784053739036508</velocity>
-                                <path>
-                                <waypoint>-8.838087731496646 -9.605950656479614 1.3202706731616742</waypoint>
-                                <waypoint>-1.0814249099585957 9.651530229020914 0.7193977291772732</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_10_0.5_0.5_1.3'>
-                            <static>true</static>
-                            <pose>-5.701793808799169 -1.6904470521493806 1.5090761143075089 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.45198188505634196 0.49140917335554735 1.3155416391349033</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.6407535857048137</velocity>
-                                <path>
-                                <waypoint>-5.701793808799169 -1.6904470521493806 1.5090761143075089</waypoint>
-                                <waypoint>9.267951403974305 -5.898932065442091 2.279444492224644</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_11_0.2_0.5_0.7'>
-                            <static>true</static>
-                            <pose>9.862190834569681 0.4294578247767795 0.5134975056414044 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.23216788604875452 0.4914206450351621 0.6994694800021751</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.9831670815497151</velocity>
-                                <path>
-                                <waypoint>9.862190834569681 0.4294578247767795 0.5134975056414044</waypoint>
-                                <waypoint>-5.919760419380409 1.0667275701047547 1.9843079415482054</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_12_0.4_0.4_1.4'>
-                            <static>true</static>
-                            <pose>-6.182557680192482 1.9478912746715658 2.1715226329202513 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.4040466832908142 0.3540843047282186 1.3584957330296659</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.7549643737737608</velocity>
-                                <path>
-                                <waypoint>-6.182557680192482 1.9478912746715658 2.1715226329202513</waypoint>
-                                <waypoint>-5.956451431811358 -1.9348791524494757 0.892566717818533</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_13_0.4_0.4_1.1'>
-                            <static>true</static>
-                            <pose>-4.540915466655953 -8.280969462955516 2.4296862095102867 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.37400383707334095 0.44821224847355856 1.1436172093197754</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.6854627551067204</velocity>
-                                <path>
-                                <waypoint>-4.540915466655953 -8.280969462955516 2.4296862095102867</waypoint>
-                                <waypoint>-4.406972451108222 -0.15973422061153109 1.8125392000882599</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_14_0.2_0.2_1.2'>
-                            <static>true</static>
-                            <pose>6.522730927145478 -9.53771844417634 1.1960773558337823 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.22325170143569262 0.21104249069425496 1.16278168475599</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.6427672156611909</velocity>
-                                <path>
-                                <waypoint>6.522730927145478 -9.53771844417634 1.1960773558337823</waypoint>
-                                <waypoint>-1.134556942220911 -2.43256773024523 1.7088967600338982</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_15_0.4_0.3_1.0'>
-                            <static>true</static>
-                            <pose>-6.280427208499573 -6.586802171717336 2.3742916498094706 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.39556954274210143 0.3046757345263963 0.9583694336768568</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.9021053228038599</velocity>
-                                <path>
-                                <waypoint>-6.280427208499573 -6.586802171717336 2.3742916498094706</waypoint>
-                                <waypoint>7.540135469483808 0.19207653493301002 1.7216071741330683</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_16_0.4_0.4_0.7'>
-                            <static>true</static>
-                            <pose>7.666472169179638 -7.8899222136134455 0.541129373253078 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.4371668109112793 0.35707051430916015 0.7161706851076072</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.8552071413088922</velocity>
-                                <path>
-                                <waypoint>7.666472169179638 -7.8899222136134455 0.541129373253078</waypoint>
-                                <waypoint>-6.88132576990103 -7.086731474897816 2.144621224624879</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_17_0.2_0.5_1.3'>
-                            <static>true</static>
-                            <pose>1.1570219056337976 0.83472432797792 1.2585582553419405 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.23155804175202185 0.46177024347754553 1.3322504306692817</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.8817505409697652</velocity>
-                                <path>
-                                <waypoint>1.1570219056337976 0.83472432797792 1.2585582553419405</waypoint>
-                                <waypoint>8.610503924916884 -9.412526232674253 1.908653701131529</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_18_0.3_0.5_1.1'>
-                            <static>true</static>
-                            <pose>6.359704064699333 7.018182326179989 1.7857986387921965 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.2691416360897754 0.46489427878626616 1.0931783403264461</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.9018725206684755</velocity>
-                                <path>
-                                <waypoint>6.359704064699333 7.018182326179989 1.7857986387921965</waypoint>
-                                <waypoint>7.233441877364058 6.006901691424989 2.450376655417169</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
-                            <model name='dynamic_box_19_0.4_0.4_1.3'>
-                            <static>true</static>
-                            <pose>-1.681743371722602 1.225583904433309 0.7174271649857711 0 0 0</pose> <!-- X, Y, Z, Roll, Pitch, Yaw -->
-                            <link name='link'>
-                                <visual name='visual'>
-                                    <geometry>
-                                        <box>
-                                            <size>0.36106519832067396 0.41602588196022017 1.308833630951996</size> <!-- Width, Depth, Height -->
-                                        </box>
-                                    </geometry>
-                                    <material>
-                                        <ambient>1 0 0 1</ambient> <!-- Red color -->
-                                        <diffuse>1 0 0 1</diffuse> <!-- Red color -->
-                                        <specular>0.5 0.5 0.5 1</specular> <!-- Specular highlight -->
-                                    </material>
-                                </visual>
-                            </link>
-                            <plugin name="obstacle_motion" filename="libobstaclePathPlugin.so">
-                                <orientation>false</orientation>
-                                <loop>0</loop>
-                                <velocity>0.9066242385893941</velocity>
-                                <path>
-                                <waypoint>-1.681743371722602 1.225583904433309 0.7174271649857711</waypoint>
-                                <waypoint>-8.172856091366317 -0.5197358605497975 1.9158752740758593</waypoint>
-                                </path>
-                            </plugin>
-                            </model> 
-                            
             </world>
             </sdf>
             
