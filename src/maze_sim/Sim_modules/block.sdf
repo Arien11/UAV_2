@@ -92,7 +92,7 @@
                       <model name="box">
                         
                         <!-- 整体移动部分 -->
-                        <pose>0 0 0 0 0 0</pose>
+                        <pose>0 0 1 0 0 0</pose>
                         <static>true</static>
 
                         <!-- 1. 右侧垂直边（站立后沿Z轴方向，闭合框的右边） -->
@@ -175,22 +175,22 @@
                         <joint name="right-top_joint" type="fixed">
                           <parent>right_vertical_edge</parent>
                           <child>top_horizontal_edge</child>
-                          <origin xyz="-0.8 0 0.65 0 0 0"/>
+                          <origin xyz="-0.8 0 0 0 0 0"/>
                         </joint>
                         <joint name="left-top_joint" type="fixed">
                           <parent>left_vertical_edge</parent>
                           <child>top_horizontal_edge</child>
-                          <origin xyz="0.8 0 0.65 0 0 0"/>
+                          <origin xyz="0.8 0 0 0 0 0"/>
                         </joint>
                         <joint name="right-bottom_joint" type="fixed">
                           <parent>right_vertical_edge</parent>
                           <child>bottom_horizontal_edge</child>
-                          <origin xyz="-0.8 0 -0.65 0 0 0"/>
+                          <origin xyz="-0.8 0 0.0 0 0 0"/>
                         </joint>
                         <joint name="left-bottom_joint" type="fixed">
                           <parent>left_vertical_edge</parent>
                           <child>bottom_horizontal_edge</child>
-                          <origin xyz="0.8 0 -0.65 0 0 0"/>
+                          <origin xyz="0.8 0 0 0 0 0"/>
                         </joint>
                       </model>
 

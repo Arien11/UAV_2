@@ -114,14 +114,14 @@ static_objects:
       Rotation: [-60, 60]
     calc_radius_expr: "np.sqrt((self.width /2)**2 + (self.width/2)**2) + 0.05"  # 等效半径计算表达式（字符串形式）
 
-  # block:  
-  #   num: 10  # 生成数量
-  #   Base_length: 2.0
-  #   Base_width:  0.2
-  #   Base_height: 1.5
-  #   Param_ranges:
-  #     range_x: [-5, 5]  
-  #     range_y: [-5, 5]  
-  #     range_z: [2.5, 4]
-  #     Rotation: [-60, 60]
-  #   calc_radius_expr: "np.sqrt((self.length/2)**2 + (self.width/2)**2) + 0.05"  # 等效半径计算表达式（字符串形式）
+  block:  
+    num: 5  # 生成数量
+    Base_length: 2.0
+    Base_width:  0.3
+    Base_height: 1.5
+    Param_ranges:
+      range_x: [-5, 5]  
+      range_y: [-5, 5]  
+      range_z: [2.5, 4]
+      Yaw_Rotation: [-60, 60]
+    calc_radius_expr: "np.sqrt((self.length/2)**2 + (self.width/2)**2) + 0.05"  # 等效半径计算表达式（字符串形式）

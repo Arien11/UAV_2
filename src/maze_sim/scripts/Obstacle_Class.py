@@ -5,12 +5,6 @@ from abc import ABCMeta, abstractmethod
 Pi = 3.14
 # -------------------------- 工具函数（抽取重复逻辑）--------------------------
 def sample_point_cloud(start_x, end_x, start_y, end_y, start_z, end_z, step=0.1, filter_func=None):
-    """
-    向量化采样：用numpy替代三重for循环，速度提升10~100倍
-    :param step: 采样步长（默认0.1，可缩小到0.03仍不卡顿）
-    :param filter_func: 过滤函数（输入xl, yl, zl，返回bool）
-    :return: 局部点云 (N, 3)
-    """
     # 1. 生成三维网格（向量化，无循环）
     # np.linspace比np.arange更稳定，避免因浮点数精度导致的范围溢出
     x = np.linspace(start_x, end_x, num=int((end_x - start_x) / step) + 1, dtype=np.float32)
@@ -141,11 +135,6 @@ class BaseObstacle(metaclass=ABCMeta):
         """抽象方法： 生成该障碍物的SDF(子类必须实现）"""
         pass
 
-    @abstractmethod
-    def sample_points(self,   height, **kwargs):
-        """抽象方法：采样该障碍物的点云（子类必须实现）"""
-        pass
-
     def generate_all(self):
         """生成该类型所有障碍物的SDF和点云"""
         sdfs = []
@@ -181,7 +170,7 @@ class BaseObstacle(metaclass=ABCMeta):
 
         return sdfs, points
 
-    def sample_points(self, step=0.08):
+    def sample_points(self, step=0.06):
         """通用采样流程（所有障碍物共用，无需修改）"""
         # 1. 计算旋转矩阵（通用）
         rotation_matrix = self.calc_rotation_matrix(self.Roll, self.Pitch, self.Yaw)
@@ -289,7 +278,7 @@ class CrossObstacle(BaseObstacle):
     def __init__(self, obstacle_info, cfg, prev_pos_list):
         super().__init__(obstacle_info, cfg, prev_pos_list)
 
-    def generate_sdf(self, idx, **kwargs):
+    def generate_sdf(self, idx):
         prob = np.random.uniform(0, 1)
         # print(prob)
         if prob >= 0.5:
@@ -378,20 +367,14 @@ class BlockObstacle(BaseObstacle):
         # 另外设置的参数
         self.material = self.config.get("material", "Gazebo/Blue")  # 材质
 
-    def generate_sdf(self, idx,   **kwargs):
-        # 计算边框位置
-        half_total_width = self.length / 2  
-        half_total_height = self.height / 2 
-        edge_half_width = self.width / 2 
-        horizontal_length = self.length - self.width  # 水平边框长度（扣除两侧垂直边）
-        # print(Rotate_Angle)
+    def generate_sdf(self, idx):
         return f""" 
           <model name="block_{idx}">
-          <pose>{self.ox} {self.oy} {self.oz} {self.Roll} {self.Pitch} {1.5708 + self.Yaw}</pose>
+          <pose>{self.ox} {self.oy} {self.oz} {self.Roll} {self.Pitch} {self.Yaw}</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
-            <pose>{half_total_width - edge_half_width} 0 0 0 0 0</pose> 
+            <pose>0 {self.length / 2 - self.width / 2} 0 0 0 0</pose> 
             <visual name="right_visual">
               <geometry><box><size>{self.width} {self.width} {self.height}</size></box></geometry> 
               <material>{self.material}</material>
@@ -403,7 +386,7 @@ class BlockObstacle(BaseObstacle):
           
           <!-- 左侧垂直边 -->
           <link name="left_vertical_edge">
-            <pose>{-half_total_width + edge_half_width} 0 0 0 0 0</pose> 
+            <pose>0 {-self.length / 2 + self.width / 2} 0 0 0 0</pose> 
             <visual name="left_visual">
               <geometry><box><size>{self.width} {self.width} {self.height}</size></box></geometry>
               <material>{self.material}</material>
@@ -415,25 +398,25 @@ class BlockObstacle(BaseObstacle):
           
           <!-- 上侧水平边 -->
           <link name="top_horizontal_edge">
-            <pose>0 0 {half_total_height - edge_half_width} 0 0 0</pose>
+            <pose>0 0 {self.height / 2 - self.width / 2} 0 0 0</pose>
             <visual name="top_visual">
-              <geometry><box><size>{horizontal_length} {self.width} {self.width}</size></box></geometry>
+              <geometry><box><size> {self.width} {self.length - 2 * self.width} {self.width}</size></box></geometry>
               <material>{self.material}</material>
             </visual>
             <collision name="top_collision">
-              <geometry><box><size>{horizontal_length} {self.width} {self.width}</size></box></geometry>
+              <geometry><box><size> {self.width} {self.length - 2 * self.width} {self.width}</size></box></geometry>
             </collision>
           </link>
           
           <!-- 下侧水平边 -->
           <link name="bottom_horizontal_edge">
-            <pose>0 0 {-half_total_height + edge_half_width} 0 0 0</pose>
+            <pose>0 0 {-self.height / 2 + self.width / 2} 0 0 0</pose>
             <visual name="bottom_visual">
-              <geometry><box><size>{horizontal_length} {self.width} {self.width}</size></box></geometry>
+              <geometry><box><size>{self.width} {self.length - 2 * self.width}  {self.width}</size></box></geometry>
               <material>{self.material}</material>
             </visual>
             <collision name="bottom_collision">
-              <geometry><box><size>{horizontal_length} {self.width} {self.width}</size></box></geometry>
+              <geometry><box><size>{self.width} {self.length - 2 * self.width} {self.width}</size></box></geometry>
             </collision>
           </link>
           
@@ -441,22 +424,22 @@ class BlockObstacle(BaseObstacle):
           <joint name="right-top_joint" type="fixed">
             <parent>right_vertical_edge</parent>
             <child>top_horizontal_edge</child>
-            <origin xyz="{-horizontal_length/2} 0 0 0 0 0"/>
+            <origin xyz="{-(self.length - self.width)/2} 0 0 0 0 0"/>
           </joint>
           <joint name="left-top_joint" type="fixed">
             <parent>left_vertical_edge</parent>
             <child>top_horizontal_edge</child>
-            <origin xyz="{horizontal_length/2} 0 0 0 0 0"/>
+            <origin xyz="{(self.length - self.width)/2} 0 0 0 0 0"/>
           </joint>
           <joint name="right-bottom_joint" type="fixed">
             <parent>right_vertical_edge</parent>
             <child>bottom_horizontal_edge</child>
-            <origin xyz="{-horizontal_length/2} 0 0 0 0 0"/>
+            <origin xyz="{-(self.length - self.width)/2} 0 0 0 0 0"/>
           </joint>
           <joint name="left-bottom_joint" type="fixed">
             <parent>left_vertical_edge</parent>
             <child>bottom_horizontal_edge</child>
-            <origin xyz="{horizontal_length/2} 0 0 0 0 0"/>
+            <origin xyz="{(self.length - self.width)/2} 0 0 0 0 0"/>
           </joint>
         </model>
         """
@@ -464,36 +447,35 @@ class BlockObstacle(BaseObstacle):
     def get_filter_func(self):
         """实现Block的过滤规则: 局部坐标下4个边框的点均有效"""
         def filter_local(xl, yl, zl):
-            # 1. 右侧垂直边：X∈[x0-edge/2, x0+edge/2]，Y∈[-edge/2, edge/2]，Z∈[-H/2, H/2]
-            x_right = self.half_total_width - self.edge_half_width
+            # 1. 右侧垂直边    
+            right = self.length / 2 - self.width / 2        # 右侧垂直的中心位置 0, 0.9, 0
             right_edge = (
-                (x_right - self.edge_half_width <= xl <= x_right + self.edge_half_width) and
-                (-self.edge_half_width <= yl <= self.edge_half_width) and
-                (-self.half_total_height <= zl <= self.half_total_height)
+                (- self.width / 2 <= xl <=  self.width / 2) and
+                (right - self.width/2 <= yl <= right + self.width/2) and 
+                (-self.height / 2 + self.width/2 <= zl <= self.height / 2 - self.width/2)
             )
-            
-            # 2. 左侧垂直边：X∈[x1-edge/2, x1+edge/2]
-            x_left = -self.half_total_width + self.edge_half_width
+            # 2. 左侧垂直边
+            left = -self.length / 2 + self.width / 2                # 左侧垂直的中心位置 0, -0.9, 0
             left_edge = (
-                (x_left - self.edge_half_width <= xl <= x_left + self.edge_half_width) and
-                (-self.edge_half_width <= yl <= self.edge_half_width) and
-                (-self.half_total_height <= zl <= self.half_total_height)
+                (-self.width / 2 <= xl <= self.width / 2) and
+                (left - self.width/2  <= yl <= left + self.width/2) and 
+                (-self.height / 2 + self.width/2 <= zl <= self.height / 2 - self.width/2)
             )
             
-            # 3. 上侧水平边：Z∈[z0-edge/2, z0+edge/2]，X∈[-L/2, L/2]
-            z_top = self.half_total_height - self.edge_half_width
+            # 3. 上侧水平边
+            top = self.height / 2 - self.width / 2
             top_edge = (
-                (-self.horizontal_length/2 <= xl <= self.horizontal_length/2) and
-                (-self.edge_half_width <= yl <= self.edge_half_width) and
-                (z_top - self.edge_half_width <= zl <= z_top + self.edge_half_width)
+                (-self.width / 2 <= xl <= self.width / 2) and
+                (-self.length + self.width/2  <= yl <=  self.length + self.width/2)  
+                and (top - self.width/2 <= zl <= top + self.width/2)
             )
-            
-            # 4. 下侧水平边：Z∈[z1-edge/2, z1+edge/2]
-            z_bottom = -self.half_total_height + self.edge_half_width
+ 
+            # 4. 下侧水平边
+            bottom = -self.height / 2 + self.width / 2
             bottom_edge = (
-                (-self.horizontal_length/2 <= xl <= self.horizontal_length/2) and
-                (-self.edge_half_width <= yl <= self.edge_half_width) and
-                (z_bottom - self.edge_half_width <= zl <= z_bottom + self.edge_half_width)
+                (-self.width / 2 <= xl <= self.width / 2) and
+                (-self.length + self.width/2  <= yl <=  self.length - self.width/2)  
+                and (bottom - self.width/2 <= zl <= bottom + self.width/2)
             )
             
             return right_edge or left_edge or top_edge or bottom_edge
@@ -501,59 +483,14 @@ class BlockObstacle(BaseObstacle):
 
     def get_sample_ranges(self):
         """实现Block的局部采样范围（覆盖4个边框的最大延伸）"""
-        # X最大延伸：half_total_width（左右垂直边的最外端）
-        start_x, end_x = -self.half_total_width, self.half_total_width
-        # Y最大延伸：edge_half_width（边框的Y方向厚度）
-        start_y, end_y = -self.edge_half_width, self.edge_half_width
-        # Z最大延伸：half_total_height（上下水平边的最外端）
-        start_z, end_z = -self.half_total_height, self.half_total_height
+        # X最大延伸
+        start_x, end_x = -self.width / 2, self.width / 2
+        # Y最大延伸
+        start_y, end_y = -self.length / 2, self.length / 2
+        # Z最大延伸
+        start_z, end_z = -self.height / 2, self.height / 2
         return start_x, end_x, start_y, end_y, start_z, end_z  
     
-    def sample_points(self,   **kwargs):
-        # Block点云：四个边框的点云合并
-        half_total_width = self.length / 2
-        half_total_height = self.height / 2
-        edge_half_width = self.width / 2
-        horizontal_length = self.length - self.width
-
-        # 1. 右侧垂直边点云
-        right_points = sample_point_cloud(
-            start_x= self.ox + (half_total_width - edge_half_width) - edge_half_width,
-            end_x= self.ox + (half_total_width - edge_half_width) + edge_half_width,
-            start_y = self.oy - edge_half_width,
-            end_y = self.oy + edge_half_width,
-            start_z = self.oz - half_total_height,
-            end_z = self.oz + half_total_height
-        )
-        # 2. 左侧垂直边点云
-        left_points = sample_point_cloud(
-            start_x = self.ox - (half_total_width - edge_half_width) - edge_half_width,
-            end_x = self.ox - (half_total_width - edge_half_width) + edge_half_width,
-            start_y = self.oy - edge_half_width,
-            end_y = self.oy + edge_half_width,
-            start_z = self.oz - half_total_height,
-            end_z = self.oz + half_total_height
-        )
-        # 3. 上侧水平边点云
-        top_points = sample_point_cloud(
-            start_x = self.ox - horizontal_length/2,
-            end_x = self.ox + horizontal_length/2,
-            start_y = self.oy - edge_half_width,
-            end_y = self.oy + edge_half_width,
-            start_z = self.oz + (half_total_height - edge_half_width) - edge_half_width,
-            end_z = self.oz + (half_total_height - edge_half_width) + edge_half_width
-        )
-        # 4. 下侧水平边点云
-        bottom_points = sample_point_cloud(
-            start_x = self.ox - horizontal_length/2,
-            end_x = self.ox + horizontal_length/2,
-            start_y = self.oy - edge_half_width,
-            end_y = self.oy + edge_half_width,
-            start_z = self.oz - (half_total_height - edge_half_width) - edge_half_width,
-            end_z = self.oz - (half_total_height - edge_half_width) + edge_half_width
-        )
-        return right_points + left_points + top_points + bottom_points
-
 # -------------------------- 工厂函数（管理障碍物类型）--------------------------
 class ObstacleFactory:
     """障碍物工厂：根据类型创建对应实例（拓展新类型只需注册）"""
