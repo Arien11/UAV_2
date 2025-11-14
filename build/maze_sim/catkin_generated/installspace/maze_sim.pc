@@ -1,8 +1,0 @@
-prefix=/home/arie/map_generator/install
-
-Name: maze_sim
-Description: Description of maze_sim
-Version: 0.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 

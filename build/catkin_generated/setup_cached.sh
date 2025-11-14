@@ -7,5 +7,8 @@
 # new environment variables
 
 # modified environment variables
-export LD_LIBRARY_PATH='/home/arie/NavRL_ws/devel/lib:/opt/ros/noetic/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64'
+export CMAKE_PREFIX_PATH="/home/arie/map_generator/devel:$CMAKE_PREFIX_PATH"
+export LD_LIBRARY_PATH='/home/arie/NavRL_ws/devel/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/noetic/lib:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins:/opt/ros/noetic/lib:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins'
 export PWD='/home/arie/map_generator/build'
+export ROSLISP_PACKAGE_DIRECTORIES="/home/arie/map_generator/devel/share/common-lisp:$ROSLISP_PACKAGE_DIRECTORIES"
+export ROS_PACKAGE_PATH="/home/arie/map_generator/src:$ROS_PACKAGE_PATH"
