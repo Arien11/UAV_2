@@ -196,7 +196,7 @@ class BaseObstacle(metaclass=ABCMeta):
         )
         return pointcloud
 
-# -------------------------- 子类实现--------------------------
+# -------------------------- 静态障碍物子类 --------------------------
 class BoxObstacle(BaseObstacle):
     """Bself.ox障碍物实现"""
     def __init__(self, obstacle_info, cfg, prev_pos_list):

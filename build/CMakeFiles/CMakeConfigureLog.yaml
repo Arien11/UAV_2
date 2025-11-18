@@ -1,0 +1,2720 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      The system is: Linux - 5.15.0-139-generic - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:6 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/"
+    found: "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/arie/map_generator/build/CMakeFiles/4.1.0/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:6 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/opt/ros/noetic/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/arie/miniconda3/envs/NavRL/bin/"
+      - "/home/arie/miniconda3/condabin/"
+      - "/home/arie/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/opt/xtensa-esp-elf/bin/"
+      - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/opt/ros/noetic/bin/tapi"
+      - "/usr/local/cuda/bin/tapi"
+      - "/home/arie/miniconda3/envs/NavRL/bin/tapi"
+      - "/home/arie/miniconda3/condabin/tapi"
+      - "/home/arie/.local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/bin/tapi"
+      - "/usr/games/tapi"
+      - "/usr/local/games/tapi"
+      - "/snap/bin/tapi"
+      - "/opt/xtensa-esp-elf/bin/tapi"
+      - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts/tapi"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:6 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/"
+    found: "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/arie/map_generator/build/CMakeFiles/4.1.0/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-togsuE"
+      binary: "/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-togsuE"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-togsuE'
+        
+        Run Build Command(s): /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_b24c5/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_b24c5.dir/build.make CMakeFiles/cmTC_b24c5.dir/build
+        make[1]: Entering directory '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-togsuE'
+        Building C object CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -c /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:hsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr,hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Thread model: posix
+        gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+         /usr/lib/gcc/x86_64-linux-gnu/9/cc1 -quiet -v -imultiarch x86_64-linux-gnu /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccCFCvQk.s
+        GNU C17 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 9.4.0, GMP version 6.2.0, MPFR version 4.0.2, MPC version 1.1.0, isl version isl-0.22.1-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/9/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        GNU C17 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 9.4.0, GMP version 6.2.0, MPFR version 4.0.2, MPC version 1.1.0, isl version isl-0.22.1-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 01da938ff5dc2163489aa33cb3b747a7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+         as -v --64 -o CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o /tmp/ccCFCvQk.s
+        GNU assembler version 2.34 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.34
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+        Linking C executable cmTC_b24c5
+        /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b24c5.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:hsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr,hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Thread model: posix
+        gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b24c5' '-mtune=generic' '-march=x86-64'
+         /usr/lib/gcc/x86_64-linux-gnu/9/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccTU6p3L.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b24c5 /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 9.4.0
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccTU6p3L.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b24c5 /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.34
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b24c5' '-mtune=generic' '-march=x86-64'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -o cmTC_b24c5
+        make[1]: Leaving directory '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-togsuE'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/9/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/9/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/9/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/9/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-togsuE']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_b24c5/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_b24c5.dir/build.make CMakeFiles/cmTC_b24c5.dir/build]
+        ignore line: [make[1]: Entering directory '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-togsuE']
+        ignore line: [Building C object CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -c /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:hsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/9/cc1 -quiet -v -imultiarch x86_64-linux-gnu /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccCFCvQk.s]
+        ignore line: [GNU C17 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.4.0  GMP version 6.2.0  MPFR version 4.0.2  MPC version 1.1.0  isl version isl-0.22.1-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/9/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.4.0  GMP version 6.2.0  MPFR version 4.0.2  MPC version 1.1.0  isl version isl-0.22.1-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 01da938ff5dc2163489aa33cb3b747a7]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o /tmp/ccCFCvQk.s]
+        ignore line: [GNU assembler version 2.34 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.34]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [Linking C executable cmTC_b24c5]
+        ignore line: [/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b24c5.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:hsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b24c5' '-mtune=generic' '-march=x86-64']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/9/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccTU6p3L.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b24c5 /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccTU6p3L.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_b24c5] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 9.4.0]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccTU6p3L.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b24c5 /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_b24c5.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9] ==> [/usr/lib/gcc/x86_64-linux-gnu/9]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../..] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/9;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.34
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-GlxPcE"
+      binary: "/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-GlxPcE"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-GlxPcE'
+        
+        Run Build Command(s): /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0e6ab/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_0e6ab.dir/build.make CMakeFiles/cmTC_0e6ab.dir/build
+        make[1]: Entering directory '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-GlxPcE'
+        Building CXX object CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -c /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:hsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr,hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Thread model: posix
+        gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         /usr/lib/gcc/x86_64-linux-gnu/9/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cceMy5mG.s
+        GNU C++14 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 9.4.0, GMP version 6.2.0, MPFR version 4.0.2, MPC version 1.1.0, isl version isl-0.22.1-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/9"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/9
+         /usr/include/x86_64-linux-gnu/c++/9
+         /usr/include/c++/9/backward
+         /usr/lib/gcc/x86_64-linux-gnu/9/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        GNU C++14 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 9.4.0, GMP version 6.2.0, MPFR version 4.0.2, MPC version 1.1.0, isl version isl-0.22.1-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 3d1eba838554fa2348dba760e4770469
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         as -v --64 -o CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o /tmp/cceMy5mG.s
+        GNU assembler version 2.34 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.34
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+        Linking CXX executable cmTC_0e6ab
+        /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0e6ab.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:hsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c,ada,c++,go,brig,d,fortran,objc,obj-c++,gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr,hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu
+        Thread model: posix
+        gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_0e6ab' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         /usr/lib/gcc/x86_64-linux-gnu/9/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsLo8a6.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_0e6ab /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 9.4.0
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsLo8a6.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_0e6ab /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.34
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_0e6ab' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_0e6ab
+        make[1]: Leaving directory '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-GlxPcE'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/9]
+          add: [/usr/include/x86_64-linux-gnu/c++/9]
+          add: [/usr/include/c++/9/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/9/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/9] ==> [/usr/include/c++/9]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/9] ==> [/usr/include/x86_64-linux-gnu/c++/9]
+        collapse include dir [/usr/include/c++/9/backward] ==> [/usr/include/c++/9/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/9/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/9/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/9;/usr/include/x86_64-linux-gnu/c++/9;/usr/include/c++/9/backward;/usr/lib/gcc/x86_64-linux-gnu/9/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-GlxPcE']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0e6ab/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_0e6ab.dir/build.make CMakeFiles/cmTC_0e6ab.dir/build]
+        ignore line: [make[1]: Entering directory '/home/arie/map_generator/build/CMakeFiles/CMakeScratch/TryCompile-GlxPcE']
+        ignore line: [Building CXX object CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -c /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:hsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/9/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cceMy5mG.s]
+        ignore line: [GNU C++14 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.4.0  GMP version 6.2.0  MPFR version 4.0.2  MPC version 1.1.0  isl version isl-0.22.1-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/9"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/9/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/9]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/9]
+        ignore line: [ /usr/include/c++/9/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/9/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (Ubuntu 9.4.0-1ubuntu1~20.04.2) version 9.4.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.4.0  GMP version 6.2.0  MPFR version 4.0.2  MPC version 1.1.0  isl version isl-0.22.1-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 3d1eba838554fa2348dba760e4770469]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o /tmp/cceMy5mG.s]
+        ignore line: [GNU assembler version 2.34 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.34]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [Linking CXX executable cmTC_0e6ab]
+        ignore line: [/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0e6ab.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:hsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 9.4.0-1ubuntu1~20.04.2' --with-bugurl=file:///usr/share/doc/gcc-9/README.Bugs --enable-languages=c ada c++ go brig d fortran objc obj-c++ gm2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-9 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-9-9QDOt0/gcc-9-9.4.0/debian/tmp-nvptx/usr hsa --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.4.0 (Ubuntu 9.4.0-1ubuntu1~20.04.2) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/9/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/9/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_0e6ab' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/9/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsLo8a6.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_0e6ab /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccsLo8a6.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_0e6ab] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/9/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 9.4.0]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccsLo8a6.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_0e6ab /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/9 -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/9/../../.. -v CMakeFiles/cmTC_0e6ab.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9] ==> [/usr/lib/gcc/x86_64-linux-gnu/9]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/9/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/9/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/9/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/9;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:6 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.34
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "roscpp"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libroscpp.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:173 (find_library)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "pthread"
+    candidate_directories:
+      - "/home/arie/map_generator/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/map_generator/devel/lib/"
+      - "/home/arie/map_generator/devel/"
+      - "/home/arie/NavRL_ws/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/NavRL_ws/devel/lib/"
+      - "/home/arie/NavRL_ws/devel/"
+      - "/opt/ros/noetic/lib/x86_64-linux-gnu/"
+      - "/opt/ros/noetic/lib/"
+      - "/opt/ros/noetic/"
+      - "/opt/ros/noetic/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/arie/miniconda3/envs/NavRL/bin/"
+      - "/home/arie/miniconda3/condabin/"
+      - "/home/arie/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/opt/xtensa-esp-elf/bin/"
+      - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/lib/x86_64-linux-gnu/"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/lib/"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/"
+      - "/home/arie/map_generator/install/lib/x86_64-linux-gnu/"
+      - "/home/arie/map_generator/install/lib/"
+      - "/home/arie/map_generator/install/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+    searched_directories:
+      - "/home/arie/map_generator/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/map_generator/devel/lib/"
+      - "/home/arie/map_generator/devel/"
+      - "/home/arie/NavRL_ws/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/NavRL_ws/devel/lib/"
+      - "/home/arie/NavRL_ws/devel/"
+      - "/opt/ros/noetic/lib/x86_64-linux-gnu/"
+      - "/opt/ros/noetic/lib/"
+      - "/opt/ros/noetic/"
+      - "/opt/ros/noetic/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/arie/miniconda3/envs/NavRL/bin/"
+      - "/home/arie/miniconda3/condabin/"
+      - "/home/arie/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/opt/xtensa-esp-elf/bin/"
+      - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+    found: "/usr/lib/x86_64-linux-gnu/libpthread.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/cpp_common/cmake/cpp_commonConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cpp_common"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libcpp_common.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/roscpp_serialization/cmake/roscpp_serializationConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/message_runtime/cmake/message_runtimeConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "roscpp_serialization"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libroscpp_serialization.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/rostime/cmake/rostimeConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/roscpp_traits/cmake/roscpp_traitsConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/roscpp_serialization/cmake/roscpp_serializationConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/message_runtime/cmake/message_runtimeConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rostime"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/librostime.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/rosconsole/cmake/rosconsoleConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosconsole"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/librosconsole.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/rosconsole/cmake/rosconsoleConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosconsole_log4cxx"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/librosconsole_log4cxx.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/rosconsole/cmake/rosconsoleConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosconsole_backend_interface"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/librosconsole_backend_interface.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/xmlrpcpp/cmake/xmlrpcppConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/roscpp/cmake/roscppConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "xmlrpcpp"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libxmlrpcpp.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rviz"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/librviz.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/image_transport/cmake/image_transportConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "image_transport"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libimage_transport.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/message_filters/cmake/message_filtersConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/image_transport/cmake/image_transportConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "message_filters"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libmessage_filters.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/class_loader/cmake/class_loaderConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/pluginlib/cmake/pluginlibConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/image_transport/cmake/image_transportConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "class_loader"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libclass_loader.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/class_loader/cmake/class_loaderConfig.cmake:173 (find_library)"
+      - "/opt/ros/noetic/share/pluginlib/cmake/pluginlibConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/image_transport/cmake/image_transportConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dl"
+    candidate_directories:
+      - "/home/arie/map_generator/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/map_generator/devel/lib/"
+      - "/home/arie/map_generator/devel/"
+      - "/home/arie/NavRL_ws/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/NavRL_ws/devel/lib/"
+      - "/home/arie/NavRL_ws/devel/"
+      - "/opt/ros/noetic/lib/x86_64-linux-gnu/"
+      - "/opt/ros/noetic/lib/"
+      - "/opt/ros/noetic/"
+      - "/opt/ros/noetic/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/arie/miniconda3/envs/NavRL/bin/"
+      - "/home/arie/miniconda3/condabin/"
+      - "/home/arie/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/opt/xtensa-esp-elf/bin/"
+      - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/lib/x86_64-linux-gnu/"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/lib/"
+      - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data/"
+      - "/home/arie/map_generator/install/lib/x86_64-linux-gnu/"
+      - "/home/arie/map_generator/install/lib/"
+      - "/home/arie/map_generator/install/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+    searched_directories:
+      - "/home/arie/map_generator/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/map_generator/devel/lib/"
+      - "/home/arie/map_generator/devel/"
+      - "/home/arie/NavRL_ws/devel/lib/x86_64-linux-gnu/"
+      - "/home/arie/NavRL_ws/devel/lib/"
+      - "/home/arie/NavRL_ws/devel/"
+      - "/opt/ros/noetic/lib/x86_64-linux-gnu/"
+      - "/opt/ros/noetic/lib/"
+      - "/opt/ros/noetic/"
+      - "/opt/ros/noetic/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "/home/arie/miniconda3/envs/NavRL/bin/"
+      - "/home/arie/miniconda3/condabin/"
+      - "/home/arie/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/opt/xtensa-esp-elf/bin/"
+      - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+    found: "/usr/lib/x86_64-linux-gnu/libdl.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/roslib/cmake/roslibConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/pluginlib/cmake/pluginlibConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/image_transport/cmake/image_transportConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "roslib"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libroslib.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/rospack/cmake/rospackConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/roslib/cmake/roslibConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/pluginlib/cmake/pluginlibConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/image_transport/cmake/image_transportConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rospack"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/librospack.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/interactive_markers/cmake/interactive_markersConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "interactive_markers"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libinteractive_markers.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/tf2_ros/cmake/tf2_rosConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/interactive_markers/cmake/interactive_markersConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tf2_ros"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libtf2_ros.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/actionlib/cmake/actionlibConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/tf2_ros/cmake/tf2_rosConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/interactive_markers/cmake/interactive_markersConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "actionlib"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libactionlib.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/tf2/cmake/tf2Config.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/tf2_ros/cmake/tf2_rosConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/interactive_markers/cmake/interactive_markersConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tf2"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libtf2.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/laser_geometry/cmake/laser_geometryConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "laser_geometry"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/liblaser_geometry.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/tf/cmake/tfConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/laser_geometry/cmake/laser_geometryConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tf"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libtf.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/resource_retriever/cmake/resource_retrieverConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "resource_retriever"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libresource_retriever.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/urdf/cmake/urdfConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "urdf"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/liburdf.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/rosconsole_bridge/cmake/rosconsole_bridgeConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/urdf/cmake/urdfConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/rviz/cmake/rvizConfig.cmake:199 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosconsole_bridge"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/librosconsole_bridge.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:166 (find_library)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gazebo_ros_api_plugin"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libgazebo_ros_api_plugin.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:166 (find_library)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gazebo_ros_paths_plugin"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libgazebo_ros_paths_plugin.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/noetic/share/dynamic_reconfigure/cmake/dynamic_reconfigureConfig.cmake:160 (find_library)"
+      - "/opt/ros/noetic/share/gazebo_ros/cmake/gazebo_rosConfig.cmake:205 (find_package)"
+      - "/opt/ros/noetic/share/catkin/cmake/catkinConfig.cmake:76 (find_package)"
+      - "simulator/CMakeLists.txt:10 (find_package)"
+    mode: "library"
+    variable: "lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dynamic_reconfigure_config_init_mutex"
+    candidate_directories:
+      - "/opt/ros/noetic/lib/"
+    found: "/opt/ros/noetic/lib/libdynamic_reconfigure_config_init_mutex.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/home/arie/map_generator/devel"
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/arie/NavRL_ws/devel"
+        - "/opt/ros/noetic"
+      ENV{PATH}:
+        - "/opt/ros/noetic/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/arie/.config/Code/User/globalStorage/github.copilot-chat/copilotCli"
+        - "/home/arie/miniconda3/envs/NavRL/bin"
+        - "/home/arie/miniconda3/condabin"
+        - "/usr/local/cuda/bin"
+        - "/home/arie/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/opt/xtensa-esp-elf/bin"
+        - "/home/arie/.vscode/extensions/ms-python.debugpy-2025.16.0-linux-x64/bundled/scripts/noConfigScripts"
+        - "/opt/xtensa-esp-elf/bin"
+      CMAKE_INSTALL_PREFIX: "/home/arie/map_generator/install"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/arie/miniconda3/envs/NavRL/lib/python3.10/site-packages/cmake/data"
+        - "/home/arie/map_generator/install"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+...

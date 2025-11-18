@@ -26,7 +26,7 @@
                     <geometry>
                         <plane>
                         <normal>0 0 1</normal>
-                        <size>100 100</size>
+                        <size>200 200</size>
                         </plane>
                     </geometry>
                     <surface>
@@ -52,7 +52,7 @@
                     <geometry>
                         <plane>
                         <normal>0 0 1</normal>
-                        <size>100 100</size>
+                        <size>200 200</size>
                         </plane>
                     </geometry>
                     <material>
@@ -67,6 +67,44 @@
                     <kinematic>0</kinematic>
                 </link>
                 </model>
+
+                !-- 2D Laser Sensor for Environment Scanning (更稳定的替代方案) -->
+            <model name='laser_sensor'>
+              <static>true</static>
+              <pose>0 0 2 0 0 0</pose>  <!-- 传感器位置 -->
+              <link name='link'>
+                <sensor name='hokuyo' type='ray'>
+                  <pose>0 0 0 0 0 0</pose>
+                  <visualize>true</visualize>
+                  <update_rate>10</update_rate>
+                  <ray>
+                    <scan>
+                      <horizontal>
+                        <samples>360</samples>
+                        <resolution>1</resolution>
+                        <min_angle>-3.14159</min_angle>
+                        <max_angle>3.14159</max_angle>
+                      </horizontal>
+                    </scan>
+                    <range>
+                      <min>0.1</min>
+                      <max>30.0</max>
+                      <resolution>0.01</resolution>
+                    </range>
+                    <noise>
+                      <type>gaussian</type>
+                      <mean>0.0</mean>
+                      <stddev>0.01</stddev>
+                    </noise>
+                  </ray>
+                  <plugin name='gazebo_ros_laser_controller' filename='libgazebo_ros_laser.so'>
+                    <topicName>/laser/scan</topicName>
+                    <frameName>laser_link</frameName>
+                    <robotNamespace>/</robotNamespace>
+                  </plugin>
+                </sensor>
+              </link>
+            </model>
                 <gravity>0 0 -9.8</gravity>
                 <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
                 <atmosphere type='adiabatic'/>
