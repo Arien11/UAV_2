@@ -72,7 +72,7 @@ Visualization Manager:
       Channel Name: intensity
       Class: rviz/PointCloud2
       Color: 255; 255; 255
-      Color Transformer: ""
+      Color Transformer: "AxisColor"
       Decay Time: 0
       Enabled: true
       Invert Rainbow: false
@@ -85,7 +85,7 @@ Visualization Manager:
       Size (Pixels): 3
       Size (m): 0.009999999776482582
       Style: Flat Squares
-      Topic: ""
+      Topic: "pointcloud_map"
       Unreliable: false
       Use Fixed Frame: true
       Use rainbow: true

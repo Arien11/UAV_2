@@ -13,7 +13,8 @@
                 "/home/arie/NavRL_ws/src/ros1/onboard_detector/include/**",
                 "/home/arie/NavRL_ws/src/ros1/uav_simulator/include/**",
                 "/usr/include/**",
-                "${workspaceFolder}/src/simulator/include/**"
+                "${workspaceFolder}/src/simulator/include/**",
+                "${workspaceFolder}/src/planner/include/**"
             ],
             "name": "ROS",
             "intelliSenseMode": "gcc-x64",

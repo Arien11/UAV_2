@@ -67,7 +67,7 @@ include CMakeFiles/clean_test_results.dir/compiler_depend.make
 include CMakeFiles/clean_test_results.dir/progress.make
 
 CMakeFiles/clean_test_results:
-	/home/arie/miniconda3/bin/python3 /opt/ros/noetic/share/catkin/cmake/test/remove_test_results.py /home/arie/map_generator/build/test_results
+	/home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/catkin/cmake/test/remove_test_results.py /home/arie/map_generator/build/test_results
 
 CMakeFiles/clean_test_results.dir/codegen:
 .PHONY : CMakeFiles/clean_test_results.dir/codegen
