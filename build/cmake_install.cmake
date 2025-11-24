@@ -152,6 +152,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("/home/arie/map_generator/build/plan_env/cmake_install.cmake")
   include("/home/arie/map_generator/build/simulator/cmake_install.cmake")
+  include("/home/arie/map_generator/build/test/cmake_install.cmake")
 
 endif()
 

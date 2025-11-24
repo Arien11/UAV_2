@@ -96,8 +96,10 @@
         "hash_map": "cpp",
         "hash_set": "cpp",
         "core": "cpp",
-        "*.def": "cpp"
+        "*.def": "cpp",
+        "*.inc": "cpp"
     },
     "trae.tab.enableRename": false,
-    "trae.tab.enableAutoImport": false
+    "trae.tab.enableAutoImport": false,
+    "C_Cpp.errorSquiggles": "disabled"
 }

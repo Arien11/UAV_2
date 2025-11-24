@@ -3,7 +3,7 @@
 PointCloudPublisher::PointCloudPublisher(): cloud_(new pcl::PointCloud<pcl::PointXYZ>) {
     // 获取参数
     ros::NodeHandle private_nh("~");    // 私有节点句柄
-    private_nh.param<std::string>("pcd_file", pcd_file_, "");                       // PCD文件路径
+    private_nh.param<std::string>("pcd_file", pcd_file_, "/home/arie/map_generator/src/simulator/worlds/generated_env/seed_3.pcd");                       // PCD文件路径
     private_nh.param<std::string>("topic_name", topic_name_, "/pointcloud_map");    // 发布话题名称
     private_nh.param<std::string>("frame_id", frame_id_, "map");                    // 点云坐标系
     private_nh.param<double>("publish_rate", publish_rate_, 1.0);                   // 发布频率（Hz）

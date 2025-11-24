@@ -6,3 +6,4 @@
 # testing this directory and lists subdirectories to be tested as well.
 subdirs("plan_env")
 subdirs("simulator")
+subdirs("test")

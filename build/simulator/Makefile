@@ -172,25 +172,571 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
-simulator/CMakeFiles/pointcloud_publisher.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pointcloud_publisher.dir/rule
-.PHONY : simulator/CMakeFiles/pointcloud_publisher.dir/rule
+simulator/CMakeFiles/gazebo_ros_gencfg.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/gazebo_ros_gencfg.dir/rule
+.PHONY : simulator/CMakeFiles/gazebo_ros_gencfg.dir/rule
 
 # Convenience name for target.
-pointcloud_publisher: simulator/CMakeFiles/pointcloud_publisher.dir/rule
-.PHONY : pointcloud_publisher
+gazebo_ros_gencfg: simulator/CMakeFiles/gazebo_ros_gencfg.dir/rule
+.PHONY : gazebo_ros_gencfg
 
 # fast build rule for target.
-pointcloud_publisher/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/build
-.PHONY : pointcloud_publisher/fast
+gazebo_ros_gencfg/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/gazebo_ros_gencfg.dir/build.make simulator/CMakeFiles/gazebo_ros_gencfg.dir/build
+.PHONY : gazebo_ros_gencfg/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule
+.PHONY : simulator/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+dynamic_reconfigure_generate_messages_cpp: simulator/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule
+.PHONY : dynamic_reconfigure_generate_messages_cpp
+
+# fast build rule for target.
+dynamic_reconfigure_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/build.make simulator/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/build
+.PHONY : dynamic_reconfigure_generate_messages_cpp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule
+.PHONY : simulator/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+dynamic_reconfigure_generate_messages_eus: simulator/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule
+.PHONY : dynamic_reconfigure_generate_messages_eus
+
+# fast build rule for target.
+dynamic_reconfigure_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/build.make simulator/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/build
+.PHONY : dynamic_reconfigure_generate_messages_eus/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule
+.PHONY : simulator/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+dynamic_reconfigure_generate_messages_lisp: simulator/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule
+.PHONY : dynamic_reconfigure_generate_messages_lisp
+
+# fast build rule for target.
+dynamic_reconfigure_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/build.make simulator/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/build
+.PHONY : dynamic_reconfigure_generate_messages_lisp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule
+.PHONY : simulator/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+dynamic_reconfigure_generate_messages_nodejs: simulator/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule
+.PHONY : dynamic_reconfigure_generate_messages_nodejs
+
+# fast build rule for target.
+dynamic_reconfigure_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/build
+.PHONY : dynamic_reconfigure_generate_messages_nodejs/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule
+.PHONY : simulator/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule
+
+# Convenience name for target.
+dynamic_reconfigure_generate_messages_py: simulator/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule
+.PHONY : dynamic_reconfigure_generate_messages_py
+
+# fast build rule for target.
+dynamic_reconfigure_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/build.make simulator/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/build
+.PHONY : dynamic_reconfigure_generate_messages_py/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule
+.PHONY : simulator/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule
+
+# Convenience name for target.
+dynamic_reconfigure_gencfg: simulator/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule
+.PHONY : dynamic_reconfigure_gencfg
+
+# fast build rule for target.
+dynamic_reconfigure_gencfg/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/dynamic_reconfigure_gencfg.dir/build.make simulator/CMakeFiles/dynamic_reconfigure_gencfg.dir/build
+.PHONY : dynamic_reconfigure_gencfg/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule
+.PHONY : simulator/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+gazebo_msgs_generate_messages_cpp: simulator/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule
+.PHONY : gazebo_msgs_generate_messages_cpp
+
+# fast build rule for target.
+gazebo_msgs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/build.make simulator/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/build
+.PHONY : gazebo_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule
+.PHONY : simulator/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+gazebo_msgs_generate_messages_eus: simulator/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule
+.PHONY : gazebo_msgs_generate_messages_eus
+
+# fast build rule for target.
+gazebo_msgs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/build.make simulator/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/build
+.PHONY : gazebo_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule
+.PHONY : simulator/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+gazebo_msgs_generate_messages_lisp: simulator/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule
+.PHONY : gazebo_msgs_generate_messages_lisp
+
+# fast build rule for target.
+gazebo_msgs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/build.make simulator/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/build
+.PHONY : gazebo_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule
+.PHONY : simulator/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+gazebo_msgs_generate_messages_nodejs: simulator/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule
+.PHONY : gazebo_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+gazebo_msgs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/build
+.PHONY : gazebo_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule
+.PHONY : simulator/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+gazebo_msgs_generate_messages_py: simulator/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule
+.PHONY : gazebo_msgs_generate_messages_py
+
+# fast build rule for target.
+gazebo_msgs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/gazebo_msgs_generate_messages_py.dir/build.make simulator/CMakeFiles/gazebo_msgs_generate_messages_py.dir/build
+.PHONY : gazebo_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule
+.PHONY : simulator/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+trajectory_msgs_generate_messages_cpp: simulator/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule
+.PHONY : trajectory_msgs_generate_messages_cpp
+
+# fast build rule for target.
+trajectory_msgs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/build.make simulator/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/build
+.PHONY : trajectory_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule
+.PHONY : simulator/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+trajectory_msgs_generate_messages_eus: simulator/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule
+.PHONY : trajectory_msgs_generate_messages_eus
+
+# fast build rule for target.
+trajectory_msgs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/build.make simulator/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/build
+.PHONY : trajectory_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule
+.PHONY : simulator/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+trajectory_msgs_generate_messages_lisp: simulator/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule
+.PHONY : trajectory_msgs_generate_messages_lisp
+
+# fast build rule for target.
+trajectory_msgs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/build.make simulator/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/build
+.PHONY : trajectory_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule
+.PHONY : simulator/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+trajectory_msgs_generate_messages_nodejs: simulator/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule
+.PHONY : trajectory_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+trajectory_msgs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/build
+.PHONY : trajectory_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule
+.PHONY : simulator/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+trajectory_msgs_generate_messages_py: simulator/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule
+.PHONY : trajectory_msgs_generate_messages_py
+
+# fast build rule for target.
+trajectory_msgs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/trajectory_msgs_generate_messages_py.dir/build.make simulator/CMakeFiles/trajectory_msgs_generate_messages_py.dir/build
+.PHONY : trajectory_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
+.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+pcl_msgs_generate_messages_cpp: simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
+.PHONY : pcl_msgs_generate_messages_cpp
+
+# fast build rule for target.
+pcl_msgs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build
+.PHONY : pcl_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
+.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+pcl_msgs_generate_messages_eus: simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
+.PHONY : pcl_msgs_generate_messages_eus
+
+# fast build rule for target.
+pcl_msgs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build
+.PHONY : pcl_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
+.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+pcl_msgs_generate_messages_lisp: simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
+.PHONY : pcl_msgs_generate_messages_lisp
+
+# fast build rule for target.
+pcl_msgs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build
+.PHONY : pcl_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
+.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+pcl_msgs_generate_messages_nodejs: simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
+.PHONY : pcl_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+pcl_msgs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build
+.PHONY : pcl_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
+.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+pcl_msgs_generate_messages_py: simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
+.PHONY : pcl_msgs_generate_messages_py
+
+# fast build rule for target.
+pcl_msgs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/build
+.PHONY : pcl_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/pcl_ros_gencfg.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_ros_gencfg.dir/rule
+.PHONY : simulator/CMakeFiles/pcl_ros_gencfg.dir/rule
+
+# Convenience name for target.
+pcl_ros_gencfg: simulator/CMakeFiles/pcl_ros_gencfg.dir/rule
+.PHONY : pcl_ros_gencfg
+
+# fast build rule for target.
+pcl_ros_gencfg/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_ros_gencfg.dir/build.make simulator/CMakeFiles/pcl_ros_gencfg.dir/build
+.PHONY : pcl_ros_gencfg/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/rule
+.PHONY : simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+nodelet_generate_messages_cpp: simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/rule
+.PHONY : nodelet_generate_messages_cpp
+
+# fast build rule for target.
+nodelet_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/build
+.PHONY : nodelet_generate_messages_cpp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/nodelet_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/nodelet_generate_messages_eus.dir/rule
+.PHONY : simulator/CMakeFiles/nodelet_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+nodelet_generate_messages_eus: simulator/CMakeFiles/nodelet_generate_messages_eus.dir/rule
+.PHONY : nodelet_generate_messages_eus
+
+# fast build rule for target.
+nodelet_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_eus.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_eus.dir/build
+.PHONY : nodelet_generate_messages_eus/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/rule
+.PHONY : simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+nodelet_generate_messages_lisp: simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/rule
+.PHONY : nodelet_generate_messages_lisp
+
+# fast build rule for target.
+nodelet_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/build
+.PHONY : nodelet_generate_messages_lisp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule
+.PHONY : simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+nodelet_generate_messages_nodejs: simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule
+.PHONY : nodelet_generate_messages_nodejs
+
+# fast build rule for target.
+nodelet_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/build
+.PHONY : nodelet_generate_messages_nodejs/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/nodelet_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/nodelet_generate_messages_py.dir/rule
+.PHONY : simulator/CMakeFiles/nodelet_generate_messages_py.dir/rule
+
+# Convenience name for target.
+nodelet_generate_messages_py: simulator/CMakeFiles/nodelet_generate_messages_py.dir/rule
+.PHONY : nodelet_generate_messages_py
+
+# fast build rule for target.
+nodelet_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_py.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_py.dir/build
+.PHONY : nodelet_generate_messages_py/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/bond_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/bond_generate_messages_cpp.dir/rule
+.PHONY : simulator/CMakeFiles/bond_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+bond_generate_messages_cpp: simulator/CMakeFiles/bond_generate_messages_cpp.dir/rule
+.PHONY : bond_generate_messages_cpp
+
+# fast build rule for target.
+bond_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_cpp.dir/build.make simulator/CMakeFiles/bond_generate_messages_cpp.dir/build
+.PHONY : bond_generate_messages_cpp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/bond_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/bond_generate_messages_eus.dir/rule
+.PHONY : simulator/CMakeFiles/bond_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+bond_generate_messages_eus: simulator/CMakeFiles/bond_generate_messages_eus.dir/rule
+.PHONY : bond_generate_messages_eus
+
+# fast build rule for target.
+bond_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_eus.dir/build.make simulator/CMakeFiles/bond_generate_messages_eus.dir/build
+.PHONY : bond_generate_messages_eus/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/bond_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/bond_generate_messages_lisp.dir/rule
+.PHONY : simulator/CMakeFiles/bond_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+bond_generate_messages_lisp: simulator/CMakeFiles/bond_generate_messages_lisp.dir/rule
+.PHONY : bond_generate_messages_lisp
+
+# fast build rule for target.
+bond_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_lisp.dir/build.make simulator/CMakeFiles/bond_generate_messages_lisp.dir/build
+.PHONY : bond_generate_messages_lisp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/bond_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/bond_generate_messages_nodejs.dir/rule
+.PHONY : simulator/CMakeFiles/bond_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+bond_generate_messages_nodejs: simulator/CMakeFiles/bond_generate_messages_nodejs.dir/rule
+.PHONY : bond_generate_messages_nodejs
+
+# fast build rule for target.
+bond_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/bond_generate_messages_nodejs.dir/build
+.PHONY : bond_generate_messages_nodejs/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/bond_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/bond_generate_messages_py.dir/rule
+.PHONY : simulator/CMakeFiles/bond_generate_messages_py.dir/rule
+
+# Convenience name for target.
+bond_generate_messages_py: simulator/CMakeFiles/bond_generate_messages_py.dir/rule
+.PHONY : bond_generate_messages_py
+
+# fast build rule for target.
+bond_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_py.dir/build.make simulator/CMakeFiles/bond_generate_messages_py.dir/build
+.PHONY : bond_generate_messages_py/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
+.PHONY : simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
+
+# Convenience name for target.
+nodelet_topic_tools_gencfg: simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
+.PHONY : nodelet_topic_tools_gencfg
+
+# fast build rule for target.
+nodelet_topic_tools_gencfg/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/build.make simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/build
+.PHONY : nodelet_topic_tools_gencfg/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
+.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+topic_tools_generate_messages_cpp: simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
+.PHONY : topic_tools_generate_messages_cpp
+
+# fast build rule for target.
+topic_tools_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/build
+.PHONY : topic_tools_generate_messages_cpp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
+.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+topic_tools_generate_messages_eus: simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
+.PHONY : topic_tools_generate_messages_eus
+
+# fast build rule for target.
+topic_tools_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/build
+.PHONY : topic_tools_generate_messages_eus/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
+.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+topic_tools_generate_messages_lisp: simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
+.PHONY : topic_tools_generate_messages_lisp
+
+# fast build rule for target.
+topic_tools_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/build
+.PHONY : topic_tools_generate_messages_lisp/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
+.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+topic_tools_generate_messages_nodejs: simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
+.PHONY : topic_tools_generate_messages_nodejs
+
+# fast build rule for target.
+topic_tools_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build
+.PHONY : topic_tools_generate_messages_nodejs/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule
+.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule
+
+# Convenience name for target.
+topic_tools_generate_messages_py: simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule
+.PHONY : topic_tools_generate_messages_py
+
+# fast build rule for target.
+topic_tools_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_py.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_py.dir/build
+.PHONY : topic_tools_generate_messages_py/fast
+
+# Convenience name for target.
+simulator/CMakeFiles/simulator.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/simulator.dir/rule
+.PHONY : simulator/CMakeFiles/simulator.dir/rule
+
+# Convenience name for target.
+simulator: simulator/CMakeFiles/simulator.dir/rule
+.PHONY : simulator
+
+# fast build rule for target.
+simulator/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/build
+.PHONY : simulator/fast
 
 src/pointcloud_publisher.o: src/pointcloud_publisher.cpp.o
 .PHONY : src/pointcloud_publisher.o
 
 # target to build an object file
 src/pointcloud_publisher.cpp.o:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.o
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.o
 .PHONY : src/pointcloud_publisher.cpp.o
 
 src/pointcloud_publisher.i: src/pointcloud_publisher.cpp.i
@@ -198,7 +744,7 @@ src/pointcloud_publisher.i: src/pointcloud_publisher.cpp.i
 
 # target to preprocess a source file
 src/pointcloud_publisher.cpp.i:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.i
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.i
 .PHONY : src/pointcloud_publisher.cpp.i
 
 src/pointcloud_publisher.s: src/pointcloud_publisher.cpp.s
@@ -206,7 +752,7 @@ src/pointcloud_publisher.s: src/pointcloud_publisher.cpp.s
 
 # target to generate assembly for a file
 src/pointcloud_publisher.cpp.s:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.s
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.s
 .PHONY : src/pointcloud_publisher.cpp.s
 
 # Help Target
@@ -222,7 +768,46 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
-	@echo "... pointcloud_publisher"
+	@echo "... bond_generate_messages_cpp"
+	@echo "... bond_generate_messages_eus"
+	@echo "... bond_generate_messages_lisp"
+	@echo "... bond_generate_messages_nodejs"
+	@echo "... bond_generate_messages_py"
+	@echo "... dynamic_reconfigure_gencfg"
+	@echo "... dynamic_reconfigure_generate_messages_cpp"
+	@echo "... dynamic_reconfigure_generate_messages_eus"
+	@echo "... dynamic_reconfigure_generate_messages_lisp"
+	@echo "... dynamic_reconfigure_generate_messages_nodejs"
+	@echo "... dynamic_reconfigure_generate_messages_py"
+	@echo "... gazebo_msgs_generate_messages_cpp"
+	@echo "... gazebo_msgs_generate_messages_eus"
+	@echo "... gazebo_msgs_generate_messages_lisp"
+	@echo "... gazebo_msgs_generate_messages_nodejs"
+	@echo "... gazebo_msgs_generate_messages_py"
+	@echo "... gazebo_ros_gencfg"
+	@echo "... nodelet_generate_messages_cpp"
+	@echo "... nodelet_generate_messages_eus"
+	@echo "... nodelet_generate_messages_lisp"
+	@echo "... nodelet_generate_messages_nodejs"
+	@echo "... nodelet_generate_messages_py"
+	@echo "... nodelet_topic_tools_gencfg"
+	@echo "... pcl_msgs_generate_messages_cpp"
+	@echo "... pcl_msgs_generate_messages_eus"
+	@echo "... pcl_msgs_generate_messages_lisp"
+	@echo "... pcl_msgs_generate_messages_nodejs"
+	@echo "... pcl_msgs_generate_messages_py"
+	@echo "... pcl_ros_gencfg"
+	@echo "... topic_tools_generate_messages_cpp"
+	@echo "... topic_tools_generate_messages_eus"
+	@echo "... topic_tools_generate_messages_lisp"
+	@echo "... topic_tools_generate_messages_nodejs"
+	@echo "... topic_tools_generate_messages_py"
+	@echo "... trajectory_msgs_generate_messages_cpp"
+	@echo "... trajectory_msgs_generate_messages_eus"
+	@echo "... trajectory_msgs_generate_messages_lisp"
+	@echo "... trajectory_msgs_generate_messages_nodejs"
+	@echo "... trajectory_msgs_generate_messages_py"
+	@echo "... simulator"
 	@echo "... src/pointcloud_publisher.o"
 	@echo "... src/pointcloud_publisher.i"
 	@echo "... src/pointcloud_publisher.s"

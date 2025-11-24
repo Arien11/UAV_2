@@ -1152,571 +1152,25 @@ std_srvs_generate_messages_py/fast:
 .PHONY : std_srvs_generate_messages_py/fast
 
 # Convenience name for target.
-plan_env/CMakeFiles/gazebo_ros_gencfg.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/gazebo_ros_gencfg.dir/rule
-.PHONY : plan_env/CMakeFiles/gazebo_ros_gencfg.dir/rule
+plan_env/CMakeFiles/plan_env.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/plan_env.dir/rule
+.PHONY : plan_env/CMakeFiles/plan_env.dir/rule
 
 # Convenience name for target.
-gazebo_ros_gencfg: plan_env/CMakeFiles/gazebo_ros_gencfg.dir/rule
-.PHONY : gazebo_ros_gencfg
-
-# fast build rule for target.
-gazebo_ros_gencfg/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/gazebo_ros_gencfg.dir/build.make plan_env/CMakeFiles/gazebo_ros_gencfg.dir/build
-.PHONY : gazebo_ros_gencfg/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule
-.PHONY : plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-dynamic_reconfigure_generate_messages_cpp: plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/rule
-.PHONY : dynamic_reconfigure_generate_messages_cpp
+plan_env: plan_env/CMakeFiles/plan_env.dir/rule
+.PHONY : plan_env
 
 # fast build rule for target.
-dynamic_reconfigure_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_cpp.dir/build
-.PHONY : dynamic_reconfigure_generate_messages_cpp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule
-.PHONY : plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-dynamic_reconfigure_generate_messages_eus: plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/rule
-.PHONY : dynamic_reconfigure_generate_messages_eus
-
-# fast build rule for target.
-dynamic_reconfigure_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/build.make plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_eus.dir/build
-.PHONY : dynamic_reconfigure_generate_messages_eus/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule
-.PHONY : plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-dynamic_reconfigure_generate_messages_lisp: plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/rule
-.PHONY : dynamic_reconfigure_generate_messages_lisp
-
-# fast build rule for target.
-dynamic_reconfigure_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_lisp.dir/build
-.PHONY : dynamic_reconfigure_generate_messages_lisp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule
-.PHONY : plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-dynamic_reconfigure_generate_messages_nodejs: plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/rule
-.PHONY : dynamic_reconfigure_generate_messages_nodejs
-
-# fast build rule for target.
-dynamic_reconfigure_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_nodejs.dir/build
-.PHONY : dynamic_reconfigure_generate_messages_nodejs/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule
-.PHONY : plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule
-
-# Convenience name for target.
-dynamic_reconfigure_generate_messages_py: plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/rule
-.PHONY : dynamic_reconfigure_generate_messages_py
-
-# fast build rule for target.
-dynamic_reconfigure_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/build.make plan_env/CMakeFiles/dynamic_reconfigure_generate_messages_py.dir/build
-.PHONY : dynamic_reconfigure_generate_messages_py/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule
-.PHONY : plan_env/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule
-
-# Convenience name for target.
-dynamic_reconfigure_gencfg: plan_env/CMakeFiles/dynamic_reconfigure_gencfg.dir/rule
-.PHONY : dynamic_reconfigure_gencfg
-
-# fast build rule for target.
-dynamic_reconfigure_gencfg/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/dynamic_reconfigure_gencfg.dir/build.make plan_env/CMakeFiles/dynamic_reconfigure_gencfg.dir/build
-.PHONY : dynamic_reconfigure_gencfg/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule
-.PHONY : plan_env/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-gazebo_msgs_generate_messages_cpp: plan_env/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/rule
-.PHONY : gazebo_msgs_generate_messages_cpp
-
-# fast build rule for target.
-gazebo_msgs_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/gazebo_msgs_generate_messages_cpp.dir/build
-.PHONY : gazebo_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule
-.PHONY : plan_env/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-gazebo_msgs_generate_messages_eus: plan_env/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/rule
-.PHONY : gazebo_msgs_generate_messages_eus
-
-# fast build rule for target.
-gazebo_msgs_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/build.make plan_env/CMakeFiles/gazebo_msgs_generate_messages_eus.dir/build
-.PHONY : gazebo_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule
-.PHONY : plan_env/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-gazebo_msgs_generate_messages_lisp: plan_env/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/rule
-.PHONY : gazebo_msgs_generate_messages_lisp
-
-# fast build rule for target.
-gazebo_msgs_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/gazebo_msgs_generate_messages_lisp.dir/build
-.PHONY : gazebo_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule
-.PHONY : plan_env/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-gazebo_msgs_generate_messages_nodejs: plan_env/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/rule
-.PHONY : gazebo_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-gazebo_msgs_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/gazebo_msgs_generate_messages_nodejs.dir/build
-.PHONY : gazebo_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule
-.PHONY : plan_env/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-gazebo_msgs_generate_messages_py: plan_env/CMakeFiles/gazebo_msgs_generate_messages_py.dir/rule
-.PHONY : gazebo_msgs_generate_messages_py
-
-# fast build rule for target.
-gazebo_msgs_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/gazebo_msgs_generate_messages_py.dir/build.make plan_env/CMakeFiles/gazebo_msgs_generate_messages_py.dir/build
-.PHONY : gazebo_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule
-.PHONY : plan_env/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-trajectory_msgs_generate_messages_cpp: plan_env/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/rule
-.PHONY : trajectory_msgs_generate_messages_cpp
-
-# fast build rule for target.
-trajectory_msgs_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/trajectory_msgs_generate_messages_cpp.dir/build
-.PHONY : trajectory_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule
-.PHONY : plan_env/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-trajectory_msgs_generate_messages_eus: plan_env/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/rule
-.PHONY : trajectory_msgs_generate_messages_eus
-
-# fast build rule for target.
-trajectory_msgs_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/build.make plan_env/CMakeFiles/trajectory_msgs_generate_messages_eus.dir/build
-.PHONY : trajectory_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule
-.PHONY : plan_env/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-trajectory_msgs_generate_messages_lisp: plan_env/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/rule
-.PHONY : trajectory_msgs_generate_messages_lisp
-
-# fast build rule for target.
-trajectory_msgs_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/trajectory_msgs_generate_messages_lisp.dir/build
-.PHONY : trajectory_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule
-.PHONY : plan_env/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-trajectory_msgs_generate_messages_nodejs: plan_env/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/rule
-.PHONY : trajectory_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-trajectory_msgs_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/trajectory_msgs_generate_messages_nodejs.dir/build
-.PHONY : trajectory_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule
-.PHONY : plan_env/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-trajectory_msgs_generate_messages_py: plan_env/CMakeFiles/trajectory_msgs_generate_messages_py.dir/rule
-.PHONY : trajectory_msgs_generate_messages_py
-
-# fast build rule for target.
-trajectory_msgs_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/trajectory_msgs_generate_messages_py.dir/build.make plan_env/CMakeFiles/trajectory_msgs_generate_messages_py.dir/build
-.PHONY : trajectory_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
-.PHONY : plan_env/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_cpp: plan_env/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
-.PHONY : pcl_msgs_generate_messages_cpp
-
-# fast build rule for target.
-pcl_msgs_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build
-.PHONY : pcl_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
-.PHONY : plan_env/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_eus: plan_env/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
-.PHONY : pcl_msgs_generate_messages_eus
-
-# fast build rule for target.
-pcl_msgs_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build.make plan_env/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build
-.PHONY : pcl_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
-.PHONY : plan_env/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_lisp: plan_env/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
-.PHONY : pcl_msgs_generate_messages_lisp
-
-# fast build rule for target.
-pcl_msgs_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build
-.PHONY : pcl_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
-.PHONY : plan_env/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_nodejs: plan_env/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
-.PHONY : pcl_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-pcl_msgs_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build
-.PHONY : pcl_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
-.PHONY : plan_env/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_py: plan_env/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
-.PHONY : pcl_msgs_generate_messages_py
-
-# fast build rule for target.
-pcl_msgs_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/pcl_msgs_generate_messages_py.dir/build.make plan_env/CMakeFiles/pcl_msgs_generate_messages_py.dir/build
-.PHONY : pcl_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/pcl_ros_gencfg.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/pcl_ros_gencfg.dir/rule
-.PHONY : plan_env/CMakeFiles/pcl_ros_gencfg.dir/rule
-
-# Convenience name for target.
-pcl_ros_gencfg: plan_env/CMakeFiles/pcl_ros_gencfg.dir/rule
-.PHONY : pcl_ros_gencfg
-
-# fast build rule for target.
-pcl_ros_gencfg/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/pcl_ros_gencfg.dir/build.make plan_env/CMakeFiles/pcl_ros_gencfg.dir/build
-.PHONY : pcl_ros_gencfg/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/nodelet_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/nodelet_generate_messages_cpp.dir/rule
-.PHONY : plan_env/CMakeFiles/nodelet_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-nodelet_generate_messages_cpp: plan_env/CMakeFiles/nodelet_generate_messages_cpp.dir/rule
-.PHONY : nodelet_generate_messages_cpp
-
-# fast build rule for target.
-nodelet_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nodelet_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/nodelet_generate_messages_cpp.dir/build
-.PHONY : nodelet_generate_messages_cpp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/nodelet_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/nodelet_generate_messages_eus.dir/rule
-.PHONY : plan_env/CMakeFiles/nodelet_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-nodelet_generate_messages_eus: plan_env/CMakeFiles/nodelet_generate_messages_eus.dir/rule
-.PHONY : nodelet_generate_messages_eus
-
-# fast build rule for target.
-nodelet_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nodelet_generate_messages_eus.dir/build.make plan_env/CMakeFiles/nodelet_generate_messages_eus.dir/build
-.PHONY : nodelet_generate_messages_eus/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/nodelet_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/nodelet_generate_messages_lisp.dir/rule
-.PHONY : plan_env/CMakeFiles/nodelet_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-nodelet_generate_messages_lisp: plan_env/CMakeFiles/nodelet_generate_messages_lisp.dir/rule
-.PHONY : nodelet_generate_messages_lisp
-
-# fast build rule for target.
-nodelet_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nodelet_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/nodelet_generate_messages_lisp.dir/build
-.PHONY : nodelet_generate_messages_lisp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule
-.PHONY : plan_env/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-nodelet_generate_messages_nodejs: plan_env/CMakeFiles/nodelet_generate_messages_nodejs.dir/rule
-.PHONY : nodelet_generate_messages_nodejs
-
-# fast build rule for target.
-nodelet_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nodelet_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/nodelet_generate_messages_nodejs.dir/build
-.PHONY : nodelet_generate_messages_nodejs/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/nodelet_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/nodelet_generate_messages_py.dir/rule
-.PHONY : plan_env/CMakeFiles/nodelet_generate_messages_py.dir/rule
-
-# Convenience name for target.
-nodelet_generate_messages_py: plan_env/CMakeFiles/nodelet_generate_messages_py.dir/rule
-.PHONY : nodelet_generate_messages_py
-
-# fast build rule for target.
-nodelet_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nodelet_generate_messages_py.dir/build.make plan_env/CMakeFiles/nodelet_generate_messages_py.dir/build
-.PHONY : nodelet_generate_messages_py/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/bond_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/bond_generate_messages_cpp.dir/rule
-.PHONY : plan_env/CMakeFiles/bond_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-bond_generate_messages_cpp: plan_env/CMakeFiles/bond_generate_messages_cpp.dir/rule
-.PHONY : bond_generate_messages_cpp
-
-# fast build rule for target.
-bond_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/bond_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/bond_generate_messages_cpp.dir/build
-.PHONY : bond_generate_messages_cpp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/bond_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/bond_generate_messages_eus.dir/rule
-.PHONY : plan_env/CMakeFiles/bond_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-bond_generate_messages_eus: plan_env/CMakeFiles/bond_generate_messages_eus.dir/rule
-.PHONY : bond_generate_messages_eus
-
-# fast build rule for target.
-bond_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/bond_generate_messages_eus.dir/build.make plan_env/CMakeFiles/bond_generate_messages_eus.dir/build
-.PHONY : bond_generate_messages_eus/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/bond_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/bond_generate_messages_lisp.dir/rule
-.PHONY : plan_env/CMakeFiles/bond_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-bond_generate_messages_lisp: plan_env/CMakeFiles/bond_generate_messages_lisp.dir/rule
-.PHONY : bond_generate_messages_lisp
-
-# fast build rule for target.
-bond_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/bond_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/bond_generate_messages_lisp.dir/build
-.PHONY : bond_generate_messages_lisp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/bond_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/bond_generate_messages_nodejs.dir/rule
-.PHONY : plan_env/CMakeFiles/bond_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-bond_generate_messages_nodejs: plan_env/CMakeFiles/bond_generate_messages_nodejs.dir/rule
-.PHONY : bond_generate_messages_nodejs
-
-# fast build rule for target.
-bond_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/bond_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/bond_generate_messages_nodejs.dir/build
-.PHONY : bond_generate_messages_nodejs/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/bond_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/bond_generate_messages_py.dir/rule
-.PHONY : plan_env/CMakeFiles/bond_generate_messages_py.dir/rule
-
-# Convenience name for target.
-bond_generate_messages_py: plan_env/CMakeFiles/bond_generate_messages_py.dir/rule
-.PHONY : bond_generate_messages_py
-
-# fast build rule for target.
-bond_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/bond_generate_messages_py.dir/build.make plan_env/CMakeFiles/bond_generate_messages_py.dir/build
-.PHONY : bond_generate_messages_py/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
-.PHONY : plan_env/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
-
-# Convenience name for target.
-nodelet_topic_tools_gencfg: plan_env/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
-.PHONY : nodelet_topic_tools_gencfg
-
-# fast build rule for target.
-nodelet_topic_tools_gencfg/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nodelet_topic_tools_gencfg.dir/build.make plan_env/CMakeFiles/nodelet_topic_tools_gencfg.dir/build
-.PHONY : nodelet_topic_tools_gencfg/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
-.PHONY : plan_env/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_cpp: plan_env/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
-.PHONY : topic_tools_generate_messages_cpp
-
-# fast build rule for target.
-topic_tools_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/topic_tools_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/topic_tools_generate_messages_cpp.dir/build
-.PHONY : topic_tools_generate_messages_cpp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/topic_tools_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
-.PHONY : plan_env/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_eus: plan_env/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
-.PHONY : topic_tools_generate_messages_eus
-
-# fast build rule for target.
-topic_tools_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/topic_tools_generate_messages_eus.dir/build.make plan_env/CMakeFiles/topic_tools_generate_messages_eus.dir/build
-.PHONY : topic_tools_generate_messages_eus/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
-.PHONY : plan_env/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_lisp: plan_env/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
-.PHONY : topic_tools_generate_messages_lisp
-
-# fast build rule for target.
-topic_tools_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/topic_tools_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/topic_tools_generate_messages_lisp.dir/build
-.PHONY : topic_tools_generate_messages_lisp/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
-.PHONY : plan_env/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_nodejs: plan_env/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
-.PHONY : topic_tools_generate_messages_nodejs
-
-# fast build rule for target.
-topic_tools_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build
-.PHONY : topic_tools_generate_messages_nodejs/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/topic_tools_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/topic_tools_generate_messages_py.dir/rule
-.PHONY : plan_env/CMakeFiles/topic_tools_generate_messages_py.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_py: plan_env/CMakeFiles/topic_tools_generate_messages_py.dir/rule
-.PHONY : topic_tools_generate_messages_py
-
-# fast build rule for target.
-topic_tools_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/topic_tools_generate_messages_py.dir/build.make plan_env/CMakeFiles/topic_tools_generate_messages_py.dir/build
-.PHONY : topic_tools_generate_messages_py/fast
-
-# Convenience name for target.
-plan_env/CMakeFiles/grid_map.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_env/CMakeFiles/grid_map.dir/rule
-.PHONY : plan_env/CMakeFiles/grid_map.dir/rule
-
-# Convenience name for target.
-grid_map: plan_env/CMakeFiles/grid_map.dir/rule
-.PHONY : grid_map
-
-# fast build rule for target.
-grid_map/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/grid_map.dir/build.make plan_env/CMakeFiles/grid_map.dir/build
-.PHONY : grid_map/fast
+plan_env/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/plan_env.dir/build.make plan_env/CMakeFiles/plan_env.dir/build
+.PHONY : plan_env/fast
 
 src/grid_map.o: src/grid_map.cpp.o
 .PHONY : src/grid_map.o
 
 # target to build an object file
 src/grid_map.cpp.o:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/grid_map.dir/build.make plan_env/CMakeFiles/grid_map.dir/src/grid_map.cpp.o
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/plan_env.dir/build.make plan_env/CMakeFiles/plan_env.dir/src/grid_map.cpp.o
 .PHONY : src/grid_map.cpp.o
 
 src/grid_map.i: src/grid_map.cpp.i
@@ -1724,7 +1178,7 @@ src/grid_map.i: src/grid_map.cpp.i
 
 # target to preprocess a source file
 src/grid_map.cpp.i:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/grid_map.dir/build.make plan_env/CMakeFiles/grid_map.dir/src/grid_map.cpp.i
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/plan_env.dir/build.make plan_env/CMakeFiles/plan_env.dir/src/grid_map.cpp.i
 .PHONY : src/grid_map.cpp.i
 
 src/grid_map.s: src/grid_map.cpp.s
@@ -1732,7 +1186,7 @@ src/grid_map.s: src/grid_map.cpp.s
 
 # target to generate assembly for a file
 src/grid_map.cpp.s:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/grid_map.dir/build.make plan_env/CMakeFiles/grid_map.dir/src/grid_map.cpp.s
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/plan_env.dir/build.make plan_env/CMakeFiles/plan_env.dir/src/grid_map.cpp.s
 .PHONY : src/grid_map.cpp.s
 
 # Help Target
@@ -1758,23 +1212,6 @@ help:
 	@echo "... actionlib_msgs_generate_messages_lisp"
 	@echo "... actionlib_msgs_generate_messages_nodejs"
 	@echo "... actionlib_msgs_generate_messages_py"
-	@echo "... bond_generate_messages_cpp"
-	@echo "... bond_generate_messages_eus"
-	@echo "... bond_generate_messages_lisp"
-	@echo "... bond_generate_messages_nodejs"
-	@echo "... bond_generate_messages_py"
-	@echo "... dynamic_reconfigure_gencfg"
-	@echo "... dynamic_reconfigure_generate_messages_cpp"
-	@echo "... dynamic_reconfigure_generate_messages_eus"
-	@echo "... dynamic_reconfigure_generate_messages_lisp"
-	@echo "... dynamic_reconfigure_generate_messages_nodejs"
-	@echo "... dynamic_reconfigure_generate_messages_py"
-	@echo "... gazebo_msgs_generate_messages_cpp"
-	@echo "... gazebo_msgs_generate_messages_eus"
-	@echo "... gazebo_msgs_generate_messages_lisp"
-	@echo "... gazebo_msgs_generate_messages_nodejs"
-	@echo "... gazebo_msgs_generate_messages_py"
-	@echo "... gazebo_ros_gencfg"
 	@echo "... geometry_msgs_generate_messages_cpp"
 	@echo "... geometry_msgs_generate_messages_eus"
 	@echo "... geometry_msgs_generate_messages_lisp"
@@ -1790,18 +1227,6 @@ help:
 	@echo "... nav_msgs_generate_messages_lisp"
 	@echo "... nav_msgs_generate_messages_nodejs"
 	@echo "... nav_msgs_generate_messages_py"
-	@echo "... nodelet_generate_messages_cpp"
-	@echo "... nodelet_generate_messages_eus"
-	@echo "... nodelet_generate_messages_lisp"
-	@echo "... nodelet_generate_messages_nodejs"
-	@echo "... nodelet_generate_messages_py"
-	@echo "... nodelet_topic_tools_gencfg"
-	@echo "... pcl_msgs_generate_messages_cpp"
-	@echo "... pcl_msgs_generate_messages_eus"
-	@echo "... pcl_msgs_generate_messages_lisp"
-	@echo "... pcl_msgs_generate_messages_nodejs"
-	@echo "... pcl_msgs_generate_messages_py"
-	@echo "... pcl_ros_gencfg"
 	@echo "... roscpp_generate_messages_cpp"
 	@echo "... roscpp_generate_messages_eus"
 	@echo "... roscpp_generate_messages_lisp"
@@ -1842,22 +1267,12 @@ help:
 	@echo "... tf_generate_messages_lisp"
 	@echo "... tf_generate_messages_nodejs"
 	@echo "... tf_generate_messages_py"
-	@echo "... topic_tools_generate_messages_cpp"
-	@echo "... topic_tools_generate_messages_eus"
-	@echo "... topic_tools_generate_messages_lisp"
-	@echo "... topic_tools_generate_messages_nodejs"
-	@echo "... topic_tools_generate_messages_py"
-	@echo "... trajectory_msgs_generate_messages_cpp"
-	@echo "... trajectory_msgs_generate_messages_eus"
-	@echo "... trajectory_msgs_generate_messages_lisp"
-	@echo "... trajectory_msgs_generate_messages_nodejs"
-	@echo "... trajectory_msgs_generate_messages_py"
 	@echo "... visualization_msgs_generate_messages_cpp"
 	@echo "... visualization_msgs_generate_messages_eus"
 	@echo "... visualization_msgs_generate_messages_lisp"
 	@echo "... visualization_msgs_generate_messages_nodejs"
 	@echo "... visualization_msgs_generate_messages_py"
-	@echo "... grid_map"
+	@echo "... plan_env"
 	@echo "... src/grid_map.o"
 	@echo "... src/grid_map.i"
 	@echo "... src/grid_map.s"

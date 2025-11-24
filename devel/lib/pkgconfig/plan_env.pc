@@ -3,6 +3,6 @@ prefix=/home/arie/map_generator/devel
 Name: plan_env
 Description: Description of plan_env
 Version: 0.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 
+Cflags: -I/home/arie/map_generator/src/plan_env/include
+Libs: -L${prefix}/lib -lplan_env
+Requires: roscpp rospy std_msgs
