@@ -1,8 +1,0 @@
-<launch>
-
-    <arg name="rviz" default="true" />
-    <!-- visualization -->
-    <group if="$(arg rviz)">
- 	    <include file="$(find simulator)/launch/rviz.launch" />
-    </group>
-</launch>

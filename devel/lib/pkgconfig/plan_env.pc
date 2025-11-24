@@ -1,0 +1,8 @@
+prefix=/home/arie/map_generator/devel
+
+Name: plan_env
+Description: Description of plan_env
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

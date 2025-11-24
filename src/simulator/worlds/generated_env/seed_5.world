@@ -89,176 +89,330 @@
                 <heading_deg>0</heading_deg>
                 </spherical_coordinates>
                 
+                <model name="Cross_0">
+                <!-- 全局位置 -->
+                <pose>-0.1854209792827337 1.7879018064423313 0.2877916361906882 0 0.0 -0.613934568156134</pose>
+                <static>true</static>
+                <!-- 1. 水平横梁 -->
+                <link name="horizontal_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>2.877916361906882 0.5755832723813764 0.5755832723813764</size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose>  
+                    </visual>
+                    <!-- 碰撞体必须与视觉体尺寸完全一致 -->
+                    <collision name="collision">
+                    <geometry><box><size>2.877916361906882 0.5755832723813764 0.5755832723813764</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 2. 垂直立柱（上下延伸，沿Z轴，加宽厚度） -->
+                <link name="vertical_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>0.5755832723813764 2.877916361906882 0.5755832723813764 </size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> 
+                    </visual>
+                    <collision name="collision">
+                    <geometry><box><size>0.5755832723813764 2.877916361906882 0.5755832723813764 </size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 3. 固定连接（确保横梁和立柱成为一个整体） -->
+                <joint name="cross_joint" type="fixed">
+                    <parent>horizontal_beam</parent>
+                    <child>vertical_beam</child>
+                    <pose>0 0 0 0 0 0</pose>
+                </joint>
+                </model>
+        
+                <model name="Cross_1">
+                <!-- 全局位置 -->
+                <pose>-0.9390524336647506 -5.467042116597581 1.3038302221492275 1.57 0.0 -0.8776482773855286</pose>
+                <static>true</static>
+                <!-- 1. 水平横梁 -->
+                <link name="horizontal_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>2.607660444298455 0.521532088859691 0.521532088859691</size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose>  
+                    </visual>
+                    <!-- 碰撞体必须与视觉体尺寸完全一致 -->
+                    <collision name="collision">
+                    <geometry><box><size>2.607660444298455 0.521532088859691 0.521532088859691</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 2. 垂直立柱（上下延伸，沿Z轴，加宽厚度） -->
+                <link name="vertical_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>0.521532088859691 2.607660444298455 0.521532088859691 </size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> 
+                    </visual>
+                    <collision name="collision">
+                    <geometry><box><size>0.521532088859691 2.607660444298455 0.521532088859691 </size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 3. 固定连接（确保横梁和立柱成为一个整体） -->
+                <joint name="cross_joint" type="fixed">
+                    <parent>horizontal_beam</parent>
+                    <child>vertical_beam</child>
+                    <pose>0 0 0 0 0 0</pose>
+                </joint>
+                </model>
+        
+                <model name="Cross_2">
+                <!-- 全局位置 -->
+                <pose>-5.350194220779718 7.42288846508707 1.1848783576421589 1.57 0.0 0.26959602258771853</pose>
+                <static>true</static>
+                <!-- 1. 水平横梁 -->
+                <link name="horizontal_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>2.3697567152843177 0.4739513430568636 0.4739513430568636</size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose>  
+                    </visual>
+                    <!-- 碰撞体必须与视觉体尺寸完全一致 -->
+                    <collision name="collision">
+                    <geometry><box><size>2.3697567152843177 0.4739513430568636 0.4739513430568636</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 2. 垂直立柱（上下延伸，沿Z轴，加宽厚度） -->
+                <link name="vertical_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>0.4739513430568636 2.3697567152843177 0.4739513430568636 </size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> 
+                    </visual>
+                    <collision name="collision">
+                    <geometry><box><size>0.4739513430568636 2.3697567152843177 0.4739513430568636 </size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 3. 固定连接（确保横梁和立柱成为一个整体） -->
+                <joint name="cross_joint" type="fixed">
+                    <parent>horizontal_beam</parent>
+                    <child>vertical_beam</child>
+                    <pose>0 0 0 0 0 0</pose>
+                </joint>
+                </model>
+        
+                <model name="Cross_3">
+                <!-- 全局位置 -->
+                <pose>-7.633070520974696 1.2426057300760966 0.26692718783332947 0 0.0 0.4183392989049271</pose>
+                <static>true</static>
+                <!-- 1. 水平横梁 -->
+                <link name="horizontal_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>2.6692718783332947 0.5338543756666589 0.5338543756666589</size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose>  
+                    </visual>
+                    <!-- 碰撞体必须与视觉体尺寸完全一致 -->
+                    <collision name="collision">
+                    <geometry><box><size>2.6692718783332947 0.5338543756666589 0.5338543756666589</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 2. 垂直立柱（上下延伸，沿Z轴，加宽厚度） -->
+                <link name="vertical_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>0.5338543756666589 2.6692718783332947 0.5338543756666589 </size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> 
+                    </visual>
+                    <collision name="collision">
+                    <geometry><box><size>0.5338543756666589 2.6692718783332947 0.5338543756666589 </size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 3. 固定连接（确保横梁和立柱成为一个整体） -->
+                <joint name="cross_joint" type="fixed">
+                    <parent>horizontal_beam</parent>
+                    <child>vertical_beam</child>
+                    <pose>0 0 0 0 0 0</pose>
+                </joint>
+                </model>
+        
+                <model name="Cross_4">
+                <!-- 全局位置 -->
+                <pose>5.92772939202373 6.763993823130718 1.3518726639471526 1.57 0.0 -0.5042890315127521</pose>
+                <static>true</static>
+                <!-- 1. 水平横梁 -->
+                <link name="horizontal_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>2.703745327894305 0.540749065578861 0.540749065578861</size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose>  
+                    </visual>
+                    <!-- 碰撞体必须与视觉体尺寸完全一致 -->
+                    <collision name="collision">
+                    <geometry><box><size>2.703745327894305 0.540749065578861 0.540749065578861</size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 2. 垂直立柱（上下延伸，沿Z轴，加宽厚度） -->
+                <link name="vertical_beam">
+                    <visual name="visual">
+                    <geometry>
+                        <box><size>0.540749065578861 2.703745327894305 0.540749065578861 </size></box>
+                    </geometry>
+                    <material>
+                        <diffuse>1.0 1.0 1.0 1</diffuse>  <!-- 白色 -->
+                    </material>
+                    <pose>0 0 0 0 0 0</pose> 
+                    </visual>
+                    <collision name="collision">
+                    <geometry><box><size>0.540749065578861 2.703745327894305 0.540749065578861 </size></box></geometry>
+                    <pose>0 0 0 0 0 0</pose>
+                    </collision>
+                    <mass>20.0</mass>
+                </link>
+
+                <!-- 3. 固定连接（确保横梁和立柱成为一个整体） -->
+                <joint name="cross_joint" type="fixed">
+                    <parent>horizontal_beam</parent>
+                    <child>vertical_beam</child>
+                    <pose>0 0 0 0 0 0</pose>
+                </joint>
+                </model>
+        
         <model name='box_0'>
           <static>true</static>
-          <pose>-0.2317762241034167 2.234877258052915 2.347395452383603 0.0 0.0 0.0</pose>
+          <pose>5.417081742804491 -0.30137850023083956 1.649605933698396 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.3</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.3</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_1'>
           <static>true</static>
-          <pose>4.7688059239794 -1.1738155420809377 0.7763898789341404 0.0 0.0 0.0</pose>
+          <pose>2.6353210547549093 6.333204052307238 2.4342161734869343 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
+              <geometry><box><size>1.0 1.0 4.9</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
+              <geometry><box><size>1.0 1.0 4.9</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_2'>
           <static>true</static>
-          <pose>2.575758177589666 1.5967562037909016 1.18014987387559 0.0 0.0 0.0</pose>
+          <pose>6.496214408770509 -8.115945356453548 2.3361751819445935 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_3'>
           <static>true</static>
-          <pose>-7.116713986931591 -6.687742775974648 1.2391824019163764 0.0 0.0 0.0</pose>
+          <pose>-6.226645284137842 -2.690444641756704 0.7208927558150258 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_4'>
           <static>true</static>
-          <pose>3.9968722825311502 5.590291711110595 1.0085416494624075 0.0 0.0 0.0</pose>
+          <pose>1.6699948744011301 8.785987039297034 1.5501532223064247 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+              <geometry><box><size>0.6 0.6 3.1</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+              <geometry><box><size>0.6 0.6 3.1</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_5'>
           <static>true</static>
-          <pose>9.712488056083778 -4.818048071777885 1.8246159552453571 0.0 0.0 0.0</pose>
+          <pose>-2.5697476934398544 -9.752611767992846 0.8140511366174596 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.6</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.6</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_6'>
-          <static>true</static>
-          <pose>9.62937475212021 -2.0211039219429905 1.5052906970454574 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.6 0.6 3.0</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.6 0.6 3.0</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_7'>
-          <static>true</static>
-          <pose>-8.269486231955899 -7.770923752439534 0.6795841818863457 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_8'>
-          <static>true</static>
-          <pose>2.707124111637862 6.238047823608213 1.6864037426739182 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_9'>
-          <static>true</static>
-          <pose>-9.289819364793395 0.9271669708161383 1.301965784619642 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_10'>
-          <static>true</static>
-          <pose>5.901749458420639 -2.9581012846726296 1.083045375546078 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_11'>
-          <static>true</static>
-          <pose>-7.766151456328572 6.871099322204476 2.394137653779774 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>1.0 1.0 4.8</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>1.0 1.0 4.8</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_12'>
-          <static>true</static>
-          <pose>-2.5697476934398544 -9.752611767992846 2.4270682786846183 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>1.0 1.0 4.9</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>1.0 1.0 4.9</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_13'>
           <static>true</static>
           <pose>-1.0678434415537357 6.0095284150113955 1.5901336881262735 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -271,7 +425,7 @@
           </link>
         </model>
         
-        <model name='box_14'>
+        <model name='box_7'>
           <static>true</static>
           <pose>-8.920757957097063 -6.1904445308899465 2.1276278695207567 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -284,9 +438,9 @@
           </link>
         </model>
         
-        <model name='box_15'>
+        <model name='box_8'>
           <static>true</static>
-          <pose>3.216887819167706 7.859685887105968 2.3527573111734568 0.0 0.0 0.0</pose>
+          <pose>9.07261011454694 -1.8462854264571291 2.3527573111734568 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
               <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
@@ -297,59 +451,59 @@
           </link>
         </model>
         
-        <model name='box_16'>
+        <model name='box_9'>
           <static>true</static>
-          <pose>5.346627622355669 9.48698957771288 1.9404115610900732 0.0 0.0 0.0</pose>
+          <pose>7.859685887105968 9.303150940286812 1.8640832330469725 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
-        <model name='box_17'>
+        <model name='box_10'>
           <static>true</static>
-          <pose>6.206284642247034 -8.798076602673003 1.3067496190076988 0.0 0.0 0.0</pose>
+          <pose>-5.207191207755502 -5.570344799140097 2.063746339595844 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
+              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
+              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
             </collision>
           </link>
         </model>
         
-        <model name='box_18'>
+        <model name='box_11'>
           <static>true</static>
-          <pose>-8.298590764995687 6.155548706947041 1.0789518854798779 0.0 0.0 0.0</pose>
+          <pose>-4.7152325091870235 -8.731980360532628 2.149694739031272 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
             </collision>
           </link>
         </model>
         
-        <model name='box_19'>
+        <model name='box_12'>
           <static>true</static>
-          <pose>8.29468680234924 -8.803567264907308 1.7300760216882671 0.0 0.0 0.0</pose>
+          <pose>8.29468680234924 -8.803567264907308 0.9912711729295726 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
             </collision>
           </link>
         </model>
         
-        <model name='box_20'>
+        <model name='box_13'>
           <static>true</static>
           <pose>9.730028828067919 -7.850209328498021 1.8614074006624772 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -362,7 +516,7 @@
           </link>
         </model>
         
-        <model name='box_21'>
+        <model name='box_14'>
           <static>true</static>
           <pose>0.8846470549237146 -2.7057964241523003 0.6833688689095113 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -375,7 +529,7 @@
           </link>
         </model>
         
-        <model name='box_22'>
+        <model name='box_15'>
           <static>true</static>
           <pose>9.224222803482306 5.7802022911248745 1.613460311774804 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -388,9 +542,9 @@
           </link>
         </model>
         
-        <model name='box_23'>
+        <model name='box_16'>
           <static>true</static>
-          <pose>-1.5230079438955464 -3.6270712463533723 2.0422446836136516 0.0 0.0 0.0</pose>
+          <pose>9.870080158653344 -5.630044373198022 2.0422446836136516 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
               <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
@@ -401,20 +555,20 @@
           </link>
         </model>
         
-        <model name='box_24'>
+        <model name='box_17'>
           <static>true</static>
-          <pose>-3.9622780453454016 -7.270398123574497 0.8769319897231724 0.0 0.0 0.0</pose>
+          <pose>-3.9622780453454016 -7.270398123574497 1.521139956446043 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 1.8</size></box></geometry>
+              <geometry><box><size>0.6 0.6 3.0</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 1.8</size></box></geometry>
+              <geometry><box><size>0.6 0.6 3.0</size></box></geometry>
             </collision>
           </link>
         </model>
         
-        <model name='box_25'>
+        <model name='box_18'>
           <static>true</static>
           <pose>-2.9042907860407734 5.547639892570285 1.6767148558940348 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -427,7 +581,7 @@
           </link>
         </model>
         
-        <model name='box_26'>
+        <model name='box_19'>
           <static>true</static>
           <pose>-4.436881322257671 -3.0333601132197785 1.2769921893758736 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -440,293 +594,215 @@
           </link>
         </model>
         
-        <model name='box_27'>
+        <model name='box_20'>
           <static>true</static>
-          <pose>4.611825320134042 -0.044639614715975995 2.300804974810538 0.0 0.0 0.0</pose>
+          <pose>-7.604619584830338 8.606836859754853 2.300804974810538 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
               <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
             </visual>
             <collision name='collision'>
               <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_21'>
+          <static>true</static>
+          <pose>-9.992342112650581 6.910356323276197 2.1473953591701704 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_22'>
+          <static>true</static>
+          <pose>6.830854837262702 -2.551350901670297 1.7499871876331614 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_23'>
+          <static>true</static>
+          <pose>4.279181179364365 -4.697746634977098 2.2917410193927177 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_24'>
+          <static>true</static>
+          <pose>-4.150390807384654 -1.487119759215492 0.9824806266217978 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_25'>
+          <static>true</static>
+          <pose>5.5426858449446 -6.449819053597727 1.8553961482076216 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_26'>
+          <static>true</static>
+          <pose>-3.385911935839962 -8.36740875169723 1.0121925223428074 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_27'>
+          <static>true</static>
+          <pose>-4.420446558513076 -8.496590002267153 0.67661586902068 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_28'>
           <static>true</static>
-          <pose>5.406587262351829 -6.370375817610878 2.4778145555553004 0.0 0.0 0.0</pose>
+          <pose>-2.694270809099459 8.264350846316361 0.8741983682391166 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>1.0 1.0 5.0</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>1.0 1.0 5.0</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_29'>
           <static>true</static>
-          <pose>-6.905097809173244 -1.8584208695706081 2.05099663828139 0.0 0.0 0.0</pose>
+          <pose>4.6236799973648495 9.970315345256683 1.436744847837589 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_30'>
           <static>true</static>
-          <pose>5.405200059429223 1.9998633347537194 1.7179577798564005 0.0 0.0 0.0</pose>
+          <pose>0.5089896215498051 -7.9087958711573485 0.7540307660756046 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.5</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.4</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.5</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_31'>
           <static>true</static>
-          <pose>-5.286727246696548 -1.2366221478767958 2.017657640345371 0.0 0.0 0.0</pose>
+          <pose>7.722685856559046 -5.594559477609731 1.1597144955071406 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.8 0.8 4.0</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.8 0.8 4.0</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_32'>
           <static>true</static>
-          <pose>6.922656449015307 1.5074933011830431 1.0350282427331057 0.0 0.0 0.0</pose>
+          <pose>-2.635151963481648 3.0565976085515167 1.8575242426525844 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_33'>
           <static>true</static>
-          <pose>0.9892691905798081 4.150524505839925 0.6432030781246536 0.0 0.0 0.0</pose>
+          <pose>0.08644828252731784 7.483674407713263 1.2269570049728509 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_34'>
           <static>true</static>
-          <pose>-4.150390807384654 -1.487119759215492 1.1090994704599593 0.0 0.0 0.0</pose>
+          <pose>0.39532976904093076 -1.016917107404069 0.740151290300049 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.5</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.5</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_35'>
           <static>true</static>
-          <pose>-5.739100714110967 3.378268802843028 1.8553961482076216 0.0 0.0 0.0</pose>
+          <pose>-1.5688875802047733 7.968950239639451 1.304758179662805 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.7</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_36'>
-          <static>true</static>
-          <pose>6.224319650663908 -1.084150776186183 1.4435041627558225 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_37'>
-          <static>true</static>
-          <pose>7.2717115970222 4.286351806243221 0.7145094570879984 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.4</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_38'>
-          <static>true</static>
-          <pose>8.513036261673577 9.227361522629018 1.437602295601763 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_39'>
-          <static>true</static>
-          <pose>-2.8835684768440313 -5.379342496539756 1.3300600335714927 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_40'>
-          <static>true</static>
-          <pose>0.8860986194090898 -9.609600823536335 2.235809156786974 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.9 0.9 4.5</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.9 0.9 4.5</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_41'>
-          <static>true</static>
-          <pose>9.412114151235226 -0.6066703012366137 1.1403145075221326 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_42'>
-          <static>true</static>
-          <pose>7.797979708858904 -1.1747941289060275 0.8816481856016545 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.4 0.4 1.8</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.4 0.4 1.8</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_43'>
-          <static>true</static>
-          <pose>-0.7667691863181325 -0.3075878402740919 2.147181728948834 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.9 0.9 4.3</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_44'>
-          <static>true</static>
-          <pose>5.13499992443376 6.879072443120112 2.029215848461478 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_45'>
-          <static>true</static>
-          <pose>7.169978653810386 -4.096170390835027 1.107601283397427 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_46'>
-          <static>true</static>
-          <pose>2.4837702490602727 -3.1438392777246538 1.5351187620016185 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.6 0.6 3.1</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.6 0.6 3.1</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_47'>
-          <static>true</static>
-          <pose>-6.542457861327609 -3.186725581669436 1.1855928652349232 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.4</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_48'>
-          <static>true</static>
-          <pose>-1.5688875802047733 7.968950239639451 2.340687479542332 0.0 0.0 0.0</pose>
-          <link name='link'>
-            <visual name='visual'>
-              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
-            </visual>
-            <collision name='collision'>
-              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
-            </collision>
-          </link>
-        </model>
-        
-        <model name='box_49'>
           <static>true</static>
           <pose>0.29132040618350885 5.164311891990403 1.7280035685678237 0.0 0.0 0.0</pose>
           <link name='link'>
@@ -739,138 +815,307 @@
           </link>
         </model>
         
-        <model name='box_50'>
+        <model name='box_37'>
           <static>true</static>
-          <pose>-8.832284904337055 -4.105067101020536 1.7411596141184562 0.0 0.0 0.0</pose>
+          <pose>6.08422300207749 3.1229938345606545 1.7411596141184562 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
               <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
             </visual>
             <collision name='collision'>
               <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_38'>
+          <static>true</static>
+          <pose>3.4481656491506136 7.748059444317306 1.5644774196247675 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.6 0.6 3.1</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.6 0.6 3.1</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_39'>
+          <static>true</static>
+          <pose>8.836898735436304 -0.13378018975006079 1.2658905264448983 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_40'>
+          <static>true</static>
+          <pose>-6.191932734555204 3.789184120478705 1.004411602054578 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.4 0.4 2.0</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_41'>
+          <static>true</static>
+          <pose>7.427017609678188 -6.678804403276919 0.6661223029539118 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.3 0.3 1.3</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_42'>
+          <static>true</static>
+          <pose>3.6087006293363455 -6.688696879934524 1.2562345838320201 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.5 0.5 2.5</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_43'>
+          <static>true</static>
+          <pose>2.5203814302419136 5.058119876167805 1.275469154089901 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_44'>
+          <static>true</static>
+          <pose>5.469070359507803 -2.0981634038261054 1.3874074861896704 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.6 0.6 2.8</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.6 0.6 2.8</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_45'>
+          <static>true</static>
+          <pose>-7.526767549669422 -1.5198766727426456 1.3726696062377994 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.5 0.5 2.7</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_46'>
+          <static>true</static>
+          <pose>8.06748468452864 1.1955075048306973 2.1042716796063043 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.8 0.8 4.2</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.8 0.8 4.2</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_47'>
+          <static>true</static>
+          <pose>-2.908422186573814 -2.6880447988505 1.9359369450125685 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_48'>
+          <static>true</static>
+          <pose>4.332847891267145 1.3657720170536116 2.075993086015833 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.8 0.8 4.2</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.8 0.8 4.2</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_49'>
+          <static>true</static>
+          <pose>-0.1681939303249571 8.710521706521238 2.3224873862819666 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.9 0.9 4.6</size></box></geometry>
+            </collision>
+          </link>
+        </model>
+        
+        <model name='box_50'>
+          <static>true</static>
+          <pose>-3.5764218224713513 -5.673003921341209 0.7789751695057059 0.0 0.0 0.0</pose>
+          <link name='link'>
+            <visual name='visual'>
+              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
+            </visual>
+            <collision name='collision'>
+              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_51'>
           <static>true</static>
-          <pose>-7.739243628221731 8.836898735436304 1.0988430226612804 0.0 0.0 0.0</pose>
+          <pose>-5.661119794653202 -0.2637094778911546 1.9366725244633822 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.8 0.8 3.9</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_52'>
           <static>true</static>
-          <pose>8.542428067088363 -6.191932734555204 1.0504512010228308 0.0 0.0 0.0</pose>
+          <pose>5.580270699038675 -9.707123937989985 2.071483598561213 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+              <geometry><box><size>0.8 0.8 4.1</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_53'>
           <static>true</static>
-          <pose>-9.561362101824942 7.427017609678188 1.1316322158838021 0.0 0.0 0.0</pose>
+          <pose>8.608777506501443 -6.295856414357461 0.781826553424077 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.5 0.5 2.3</size></box></geometry>
+              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_54'>
           <static>true</static>
-          <pose>-3.266831105791786 3.6087006293363455 0.7780527995579765 0.0 0.0 0.0</pose>
+          <pose>3.9824181642294008 -0.7902831459029613 1.2845867561104505 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.6</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_55'>
           <static>true</static>
-          <pose>-9.718042317679604 4.561396843715466 1.7623804149572568 0.0 0.0 0.0</pose>
+          <pose>-9.451029702715143 -2.8079435313202765 1.4319216578383793 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.7 0.7 3.5</size></box></geometry>
+              <geometry><box><size>0.6 0.6 2.9</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_56'>
           <static>true</static>
-          <pose>-1.8676534806435168 -9.279530098631842 0.9215240764117496 0.0 0.0 0.0</pose>
+          <pose>-4.042297463231401 0.8155415711279446 1.0693945798681803 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 1.8</size></box></geometry>
+              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 1.8</size></box></geometry>
+              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_57'>
           <static>true</static>
-          <pose>1.7233618990639847 -0.10802375326369784 1.0837679136142166 0.0 0.0 0.0</pose>
+          <pose>2.5250145846025713 -0.877988642047832 1.2894350547407518 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.2</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_58'>
           <static>true</static>
-          <pose>-2.0981634038261054 2.7733340389296863 1.0748137755587082 0.0 0.0 0.0</pose>
+          <pose>1.6683707647369879 -8.421109254262927 2.367874955630584 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.4 0.4 2.1</size></box></geometry>
+              <geometry><box><size>0.9 0.9 4.7</size></box></geometry>
             </collision>
           </link>
         </model>
         
         <model name='box_59'>
           <static>true</static>
-          <pose>6.5961680572788595 0.3353833222202809 0.8568655422184918 0.0 0.0 0.0</pose>
+          <pose>-9.910531490098144 -4.982606379257712 1.3096165712340686 0.0 0.0 0.0</pose>
           <link name='link'>
             <visual name='visual'>
-              <geometry><box><size>0.3 0.3 1.7</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </visual>
             <collision name='collision'>
-              <geometry><box><size>0.3 0.3 1.7</size></box></geometry>
+              <geometry><box><size>0.5 0.5 2.6</size></box></geometry>
             </collision>
           </link>
         </model>
          
           <model name="block_0">
-          <pose>0.46584575354005153 -6.478766974392995 2.072886380684259 0.0 0.0 0.4758051963257072</pose>
+          <pose>0.2676716941612316 -2.453312652198358 2.5787439410158144 0.0 0.0 0.681681758316396</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -944,7 +1189,7 @@
         </model>
          
           <model name="block_1">
-          <pose>-7.966322420776624 2.9173995653795437 2.726025497778018 0.0 0.0 0.3723067109905854</pose>
+          <pose>-6.520380543437144 -7.334092286172096 2.1705238088073133 0.0 0.0 0.3388013561797227</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1018,7 +1263,7 @@
         </model>
          
           <model name="block_2">
-          <pose>7.366158454200509 4.545103804521503 2.6572324684180275 0.0 0.0 -0.6328374479970973</pose>
+          <pose>-7.9423674870746925 4.720561036834045 1.7279745320079116 0.0 0.0 -0.7681001706630286</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1092,7 +1337,7 @@
         </model>
          
           <model name="block_3">
-          <pose>-5.207540539728932 -7.328188259558781 2.312115050754855 0.0 0.0 0.4168264345226773</pose>
+          <pose>3.2493265492802266 -2.719572027776545 2.3803640439407046 0.0 0.0 0.27923345189423227</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1166,7 +1411,7 @@
         </model>
          
           <model name="block_4">
-          <pose>-4.452852296556555 0.767999677677274 1.6152773990057887 0.0 0.0 -0.1741527715259948</pose>
+          <pose>-3.2332088696715555 7.761199078528476 2.6861782366465055 0.0 0.0 0.7250883818942665</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1240,7 +1485,7 @@
         </model>
          
           <model name="block_5">
-          <pose>0.04297894000272606 -2.3076103037217575 2.603817935311297 0.0 0.0 0.21650257043611484</pose>
+          <pose>-3.3730681460832397 -0.3945607675330294 2.6034318486926624 0.0 0.0 0.5931167138056229</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1314,7 +1559,7 @@
         </model>
          
           <model name="block_6">
-          <pose>-5.235819433589963 7.1168411689814395 2.5187340573118617 0.0 0.0 -0.8845326093498723</pose>
+          <pose>2.2097050010397457 -5.99910883110433 2.7003618714042497 0.0 0.0 0.23005960560701563</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1388,81 +1633,7 @@
         </model>
          
           <model name="block_7">
-          <pose>3.0166426016400383 -5.41857923511383 2.1882376159154515 0.0 0.0 -0.15704191477577287</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0 0.925 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>0 -0.925 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.675 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size> 0.15 1.7 0.15</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size> 0.15 1.7 0.15</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.675 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>0.15 1.7  0.15</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>0.15 1.7 0.15</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.925 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.925 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.925 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.925 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_8">
-          <pose>1.0055135585718808 7.827935874512471 1.977485140100624 0.0 0.0 0.7758206011200123</pose>
+          <pose>1.7852842797679482 3.747038738329886 2.694117116059652 0.0 0.0 1.0188189065664783</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1536,7 +1707,7 @@
         </model>
          
           <model name="block_9">
-          <pose>7.955834761445317 7.592025300314642 2.623305974139246 0.0 0.0 -0.23434031935982935</pose>
+          <pose>-5.027506293732216 3.9703982293137994 2.685640832245138 0.0 0.0 -0.047391793324885474</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">
@@ -1610,81 +1781,7 @@
         </model>
          
           <model name="block_10">
-          <pose>2.5422804858152155 3.4046814282387245 2.033698456733877 0.0 0.0 -0.824537604216381</pose>
-          <static>true</static>
-          <!-- 右侧垂直边 -->
-          <link name="right_vertical_edge">
-            <pose>0 0.925 0 0 0 0</pose> 
-            <visual name="right_visual">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry> 
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="right_collision">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 左侧垂直边 -->
-          <link name="left_vertical_edge">
-            <pose>0 -0.925 0 0 0 0</pose> 
-            <visual name="left_visual">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="left_collision">
-              <geometry><box><size>0.15 0.15 1.5</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 上侧水平边 -->
-          <link name="top_horizontal_edge">
-            <pose>0 0 0.675 0 0 0</pose>
-            <visual name="top_visual">
-              <geometry><box><size> 0.15 1.7 0.15</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="top_collision">
-              <geometry><box><size> 0.15 1.7 0.15</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 下侧水平边 -->
-          <link name="bottom_horizontal_edge">
-            <pose>0 0 -0.675 0 0 0</pose>
-            <visual name="bottom_visual">
-              <geometry><box><size>0.15 1.7  0.15</size></box></geometry>
-              <material>Gazebo/Blue</material>
-            </visual>
-            <collision name="bottom_collision">
-              <geometry><box><size>0.15 1.7 0.15</size></box></geometry>
-            </collision>
-          </link>
-          
-          <!-- 固定关节（不变） -->
-          <joint name="right-top_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="-0.925 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-top_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>top_horizontal_edge</child>
-            <origin xyz="0.925 0 0 0 0 0"/>
-          </joint>
-          <joint name="right-bottom_joint" type="fixed">
-            <parent>right_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="-0.925 0 0 0 0 0"/>
-          </joint>
-          <joint name="left-bottom_joint" type="fixed">
-            <parent>left_vertical_edge</parent>
-            <child>bottom_horizontal_edge</child>
-            <origin xyz="0.925 0 0 0 0 0"/>
-          </joint>
-        </model>
-         
-          <model name="block_11">
-          <pose>-1.9819805373230555 -7.144819104270383 1.7510989191855868 0.0 0.0 0.4926634673215956</pose>
+          <pose>-7.818290317421971 -3.7511447710484447 2.457978952658215 0.0 0.0 -0.808404403383588</pose>
           <static>true</static>
           <!-- 右侧垂直边 -->
           <link name="right_vertical_edge">

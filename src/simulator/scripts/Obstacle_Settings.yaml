@@ -87,7 +87,7 @@ dynamic_objects:
 
 static_objects:
   cross:  
-    num: 0
+    num: 5
     Base_length: 1
     Base_width:  0.2
     Base_height: 0.2
@@ -102,7 +102,7 @@ static_objects:
     calc_radius_expr: "np.sqrt((self.length/2)**2 + (self.length/2)**2) + 0.02"  # 等效半径计算表达式（字符串形式）
 
   box: # 3D
-    num: 60
+    num: 40
     Base_length: 0.5
     Base_width:  0.5
     Base_height: 2.5

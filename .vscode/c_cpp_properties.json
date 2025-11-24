@@ -14,7 +14,7 @@
                 "/home/arie/NavRL_ws/src/ros1/uav_simulator/include/**",
                 "/usr/include/**",
                 "${workspaceFolder}/src/simulator/include/**",
-                "${workspaceFolder}/src/planner/include/**"
+                "${workspaceFolder}/src/plan_env/include/**"
             ],
             "name": "ROS",
             "intelliSenseMode": "gcc-x64",

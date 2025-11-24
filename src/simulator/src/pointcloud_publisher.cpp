@@ -3,10 +3,10 @@
 PointCloudPublisher::PointCloudPublisher(): cloud_(new pcl::PointCloud<pcl::PointXYZ>) {
     // 获取参数
     ros::NodeHandle private_nh("~");    // 私有节点句柄
-    private_nh.param<std::string>("pcd_file", pcd_file_, "");       // PCD文件路径
-    private_nh.param<std::string>("topic_name", topic_name_, "/pointcloud_map");  // 发布话题名称
-    private_nh.param<std::string>("frame_id", frame_id_, "map");    // 点云坐标系
-    private_nh.param<double>("publish_rate", publish_rate_, 1.0);   // 发布频率（Hz）
+    private_nh.param<std::string>("pcd_file", pcd_file_, "");                       // PCD文件路径
+    private_nh.param<std::string>("topic_name", topic_name_, "/pointcloud_map");    // 发布话题名称
+    private_nh.param<std::string>("frame_id", frame_id_, "map");                    // 点云坐标系
+    private_nh.param<double>("publish_rate", publish_rate_, 1.0);                   // 发布频率（Hz）
 
     // 创建发布器
     pub_ = nh_.advertise<sensor_msgs::PointCloud2>(topic_name_, 10); 
@@ -20,12 +20,12 @@ PointCloudPublisher::PointCloudPublisher(): cloud_(new pcl::PointCloud<pcl::Poin
     }
     
     // 创建定时器
-    timer_ = nh_.createTimer(ros::Duration(1.0/publish_rate_), &PointCloudPublisher::timerCallback, this);
+    pcd_timer_ = nh_.createTimer(ros::Duration(1.0/publish_rate_), &PointCloudPublisher::timerCallback, this);
 }
 
 PointCloudPublisher::~PointCloudPublisher() {
     // 停止定时器
-    timer_.stop();
+    pcd_timer_.stop();
     ROS_INFO("PointCloudPublisher析构完成");
 }
 
@@ -71,7 +71,7 @@ void PointCloudPublisher::timerCallback(const ros::TimerEvent& event) {
     
     // 创建PointCloud2消息
     sensor_msgs::PointCloud2 msg;
-    pcl::toROSMsg(*cloud_, msg);
+    pcl::toROSMsg(*cloud_, msg);        // PCL转ROS消息
     msg.header.stamp = ros::Time::now();
     msg.header.frame_id = frame_id_;
     
@@ -93,14 +93,17 @@ void PointCloudPublisher::run() {
     // 立即发布一次点云数据
     timerCallback(ros::TimerEvent());
     ROS_INFO("pointcloud publisher started");
-    ros::spin();
+    
 }
 
 
 int main(int argc, char** argv) {
     ros::init(argc, argv, "pointcloud_publisher");
+    ros::NodeHandle nh("~");
+
     PointCloudPublisher publisher;
+
     publisher.run();
-    
+    ros::spin();
     return 0;
 }

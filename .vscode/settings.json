@@ -92,6 +92,12 @@
         "thread": "cpp",
         "typeindex": "cpp",
         "typeinfo": "cpp",
-        "variant": "cpp"
-    }
+        "variant": "cpp",
+        "hash_map": "cpp",
+        "hash_set": "cpp",
+        "core": "cpp",
+        "*.def": "cpp"
+    },
+    "trae.tab.enableRename": false,
+    "trae.tab.enableAutoImport": false
 }

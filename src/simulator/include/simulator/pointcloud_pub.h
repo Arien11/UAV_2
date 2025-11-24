@@ -13,7 +13,7 @@ class PointCloudPublisher {
 private:
     ros::NodeHandle nh_;
     ros::Publisher pub_;        // 点云话题发布器
-    ros::Timer timer_;          // 定时器周期发布点云话题
+    ros::Timer pcd_timer_;          // 定时器周期发布点云话题
 
     std::string pcd_file_;      // PCD文件路径
     std::string topic_name_;    // 发布的点云话题名称

@@ -2,7 +2,7 @@
 	"InstallScripts" : 
 	[
 		"/home/arie/map_generator/build/cmake_install.cmake",
-		"/home/arie/map_generator/build/planner/cmake_install.cmake",
+		"/home/arie/map_generator/build/plan_env/cmake_install.cmake",
 		"/home/arie/map_generator/build/simulator/cmake_install.cmake"
 	],
 	"Parallel" : false
