@@ -6,15 +6,11 @@
                 "limitSymbolsToIncludedHeaders": false
             },
             "includePath": [
-                "/home/arie/NavRL_ws/devel/include/**",
                 "/opt/ros/noetic/include/**",
-                "/home/arie/NavRL_ws/src/ros1/map_manager/include/**",
-                "/home/arie/NavRL_ws/src/ros1/navigation_runner/include/**",
-                "/home/arie/NavRL_ws/src/ros1/onboard_detector/include/**",
-                "/home/arie/NavRL_ws/src/ros1/uav_simulator/include/**",
                 "/usr/include/**",
                 "${workspaceFolder}/src/simulator/include/**",
-                "${workspaceFolder}/src/plan_env/include/**"
+                "${workspaceFolder}/src/plan_env/include/**",
+                "${workspaceFolder}/src/plan_search/include/**"
             ],
             "name": "ROS",
             "intelliSenseMode": "gcc-x64",

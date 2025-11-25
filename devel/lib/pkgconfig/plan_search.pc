@@ -1,0 +1,8 @@
+prefix=/home/arie/map_generator/devel
+
+Name: plan_search
+Description: Description of plan_search
+Version: 0.0.0
+Cflags: -I/home/arie/map_generator/src/plan_search/include
+Libs: -L${prefix}/lib -lplan_search
+Requires: roscpp rospy

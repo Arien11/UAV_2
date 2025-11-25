@@ -97,9 +97,13 @@
         "hash_set": "cpp",
         "core": "cpp",
         "*.def": "cpp",
-        "*.inc": "cpp"
+        "*.inc": "cpp",
+        "numbers": "cpp",
+        "eigen": "cpp",
+        "stdvector": "cpp",
+        "queue": "cpp"
     },
     "trae.tab.enableRename": false,
     "trae.tab.enableAutoImport": false,
-    "C_Cpp.errorSquiggles": "disabled"
+    "C_Cpp.errorSquiggles": "enabled"
 }

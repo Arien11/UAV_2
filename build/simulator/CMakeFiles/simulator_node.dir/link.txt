@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/simulator_node.dir/src/pointcloud_publisher.cpp.o -o /home/arie/map_generator/devel/lib/simulator/simulator_node

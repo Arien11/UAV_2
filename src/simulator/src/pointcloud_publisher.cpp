@@ -85,9 +85,6 @@ void PointCloudPublisher::run() {
     if (cloud_->empty()) {
         return;
     }
-    // 等待RViz启动完成
-    ros::Duration(2.0).sleep();
-    
     ROS_INFO("pointcloud publisher started, publish data to topic: %s", topic_name_.c_str());
     
     // 立即发布一次点云数据

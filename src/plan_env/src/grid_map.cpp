@@ -9,12 +9,33 @@ void GridMap::initMap(ros::NodeHandle& nh)
     // nh.param("map_size_x", size_x_, 100.0);
     // nh.param("map_size_y", size_y_, 100.0);
     // nh.param("map_size_z", size_z_, 10.0);
+    nh.param("use_Prebuild_Map", use_Prebuild_Map_, false);
+        
     cloud_sub_ = node_.subscribe("/pointcloud_map", 10, &GridMap::cloudCallback, this);
 
+    // ---- 可视化发布 ---- //
+    // map_pub_ = node_.advertise<sensor_msgs::PointCloud2>("/grid_map/occupancy", 10);
+    map_inf_pub_ = node_.advertise<sensor_msgs::PointCloud2>("/grid_map/occupancy_inflate", 10);
     // map_pub_ = node_.advertise<sensor_msgs::PointCloud2>("/grid_map/occupancy", 10);
 }
 
+void GridMap::resetBuffer(Eigen::Vector3d min_pos, Eigen::Vector3d max_pos)
+{
+    Eigen::Vector3i min_id, max_id;
+    posToIndex(min_pos, min_id);
+    posToIndex(max_pos, max_id);
 
+    boundIndex(min_id);
+    boundIndex(max_id);
+
+    // 重置占用缓冲区
+    for(int x = min_id(0); x <= max_id(0); ++x)
+        for(int y = min_id(1); y <= max_id(1); ++y)
+            for(int z = min_id(2); z <= max_id(2); ++z)
+            {
+                md_.occupancy_buffer_inflate_[toAddress(x, y, z)] = 0;
+            }
+}
 
 void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)          // 接收点云数据并对其进行处理
 {
@@ -25,13 +46,237 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)        
         std::cout << "no data!" << std::endl;
         return;
     }
-        
-
     if (isnan(md_.camera_pos_(0)) || isnan(md_.camera_pos_(1)) || isnan(md_.camera_pos_(2)))
         return;
-//   this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, md_.camera_pos_ + mp_.local_update_range_);
+    
+    std::cout << "have data!" << std::endl;
+    
+    this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, md_.camera_pos_ + mp_.local_update_range_);
     pcl::PointXYZ pt;
     Eigen::Vector3d p3d, p3d_inf;
-    std::cout << "have data!" << std::endl;
 
+    int inf_step = ceil(mp_.obstacles_inflation_ / mp_.resolution_);
+    int inf_step_z = 1;
+    double max_x, max_y, max_z, min_x, min_y, min_z;
+
+    // 边界重置
+    min_x = mp_.map_max_boundary_(0);
+    min_y = mp_.map_max_boundary_(1);
+    min_z = mp_.map_max_boundary_(2);
+
+    max_x = mp_.map_min_boundary_(0);
+    max_y = mp_.map_min_boundary_(1);
+    max_z = mp_.map_min_boundary_(2);
+
+    // 
+    for (size_t i = 0; i < latest_cloud.points.size(); ++i)
+    {
+        pt = latest_cloud.points[i];
+        p3d(0) = pt.x, p3d(1) = pt.y, p3d(2) = pt.z;
+
+        /* point inside update range */
+        Eigen::Vector3d dist = p3d - md_.camera_pos_;
+        Eigen::Vector3i inf_pt;
+
+        if (fabs(dist(0)) < mp_.local_update_range_(0) && fabs(dist(1)) < mp_.local_update_range_(1) &&
+            fabs(dist(2)) < mp_.local_update_range_(2))
+        {
+            /* inflate the point */
+            for (int x = -inf_step; x <= inf_step; ++x)
+                for (int y = -inf_step; y <= inf_step; ++y)
+                    for (int z = -inf_step_z; z <= inf_step_z; ++z)
+                    {
+                        p3d_inf(0) = pt.x + x * mp_.resolution_;
+                        p3d_inf(1) = pt.y + y * mp_.resolution_;
+                        p3d_inf(2) = pt.z + z * mp_.resolution_;
+
+                        max_x = max(max_x, p3d_inf(0));
+                        max_y = max(max_y, p3d_inf(1));
+                        max_z = max(max_z, p3d_inf(2));
+
+                        min_x = min(min_x, p3d_inf(0));
+                        min_y = min(min_y, p3d_inf(1));
+                        min_z = min(min_z, p3d_inf(2));
+
+                        posToIndex(p3d_inf, inf_pt);
+
+                        if (!isInMap(inf_pt))
+                            continue;
+
+                        int idx_inf = toAddress(inf_pt);
+
+                        md_.occupancy_buffer_inflate_[idx_inf] = 1;
+                    }
+        }
+    }
+    min_x = min(min_x, md_.camera_pos_(0));
+    min_y = min(min_y, md_.camera_pos_(1));
+    min_z = min(min_z, md_.camera_pos_(2));
+
+    max_x = max(max_x, md_.camera_pos_(0));
+    max_y = max(max_y, md_.camera_pos_(1));
+    max_z = max(max_z, md_.camera_pos_(2));
+
+    max_z = max(max_z, mp_.ground_height_);
+
+    posToIndex(Eigen::Vector3d(max_x, max_y, max_z), md_.local_bound_max_);
+    posToIndex(Eigen::Vector3d(min_x, min_y, min_z), md_.local_bound_min_);
+
+    boundIndex(md_.local_bound_min_);
+    boundIndex(md_.local_bound_max_);
+}
+
+void GridMap::updateOccupancyCallback(const ros::TimerEvent& /*event*/)
+{
+    if(!use_Prebuild_Map_)
+    {
+        // 1. 深度图像投影
+
+        // 2. 射线投影处理
+    }
+
+    // 3.清理和膨胀局部地图
+    clearAndInflateLocalMap();
+
+
+}
+
+void GridMap::clearAndInflateLocalMap()
+{
+    const int vec_margin = 5;
+
+    // =============== 设置边界框的外边距 =============== //
+    Eigen::Vector3i min_cut = md_.local_bound_min_ - Eigen::Vector3i(mp_.local_map_margin_, mp_.local_map_margin_, mp_.local_map_margin_);
+    Eigen::Vector3i max_cut = md_.local_bound_max_ + Eigen::Vector3i(mp_.local_map_margin_, mp_.local_map_margin_, mp_.local_map_margin_);
+
+    boundIndex(min_cut);
+    boundIndex(max_cut);
+
+    Eigen::Vector3i min_cut_m = min_cut - Eigen::Vector3i(vec_margin, vec_margin, vec_margin);
+    Eigen::Vector3i max_cut_m = max_cut + Eigen::Vector3i(vec_margin, vec_margin, vec_margin);
+
+    boundIndex(min_cut_m);
+    boundIndex(max_cut_m);
+
+    // =============== 清除边界框外部的栅格数据 =============== //
+    // for (int x = min_cut_m(0); x <= max_cut_m(0); ++x)
+    //     for (int y = min_cut_m(1); y <= max_cut_m(1); ++y)
+    //     {
+    //         for (int z = min_cut_m(2); z < min_cut(2); ++z)
+    //         {
+    //             int idx = toAddress(x, y, z);
+    //             md_.occupancy_buffer_[idx] = mp_.clamp_min_log_ - mp_.unknown_flag_;
+    //         }
+
+    //         for (int z = max_cut(2) + 1; z <= max_cut_m(2); ++z)
+    //         {
+    //             int idx = toAddress(x, y, z);
+    //             md_.occupancy_buffer_[idx] = mp_.clamp_min_log_ - mp_.unknown_flag_;
+    //         }
+    //     }
+    // for (int z = min_cut_m(2); z <= max_cut_m(2); ++z)
+    //     for (int x = min_cut_m(0); x <= max_cut_m(0); ++x)
+    //     {
+    //         for (int y = min_cut_m(1); y < min_cut(1); ++y)
+    //         {
+    //             int idx = toAddress(x, y, z);
+    //             md_.occupancy_buffer_[idx] = mp_.clamp_min_log_ - mp_.unknown_flag_;
+    //         }
+
+    //         for (int y = max_cut(1) + 1; y <= max_cut_m(1); ++y)
+    //         {
+    //             int idx = toAddress(x, y, z);
+    //             md_.occupancy_buffer_[idx] = mp_.clamp_min_log_ - mp_.unknown_flag_;
+    //         }
+    //     }
+    // for (int y = min_cut_m(1); y <= max_cut_m(1); ++y)
+    //     for (int z = min_cut_m(2); z <= max_cut_m(2); ++z)
+    //     {
+    //         for (int x = min_cut_m(0); x < min_cut(0); ++x)
+    //         {
+    //             int idx = toAddress(x, y, z);
+    //             md_.occupancy_buffer_[idx] = mp_.clamp_min_log_ - mp_.unknown_flag_;
+    //         }
+
+    //         for (int x = max_cut(0) + 1; x <= max_cut_m(0); ++x)
+    //         {
+    //             int idx = toAddress(x, y, z);
+    //             md_.occupancy_buffer_[idx] = mp_.clamp_min_log_ - mp_.unknown_flag_;
+    //         }
+    //     }
+
+}
+
+void GridMap::visCallback(const ros::TimerEvent& /*event*/)
+{
+    // publishMap();
+    publishMapInflate(true);
+}
+
+void GridMap::publishMap()
+{
+
+}
+
+void GridMap::publishMapInflate(bool all_info)          // 发布膨胀后的地图
+{
+    // 若无订阅,则返回
+    if(map_inf_pub_.getNumSubscribers() <= 0)
+        return;
+
+    pcl::PointXYZ pt;
+    pcl::PointCloud<pcl::PointXYZ> cloud;
+
+    // 局部范围
+    Eigen::Vector3i min_cut = md_.local_bound_min_;
+    Eigen::Vector3i max_cut = md_.local_bound_max_;
+
+
+    if(all_info)
+    {
+        int lmm = mp_.local_map_margin_;        
+        min_cut -= Eigen::Vector3i(lmm, lmm, lmm);
+        max_cut += Eigen::Vector3i(lmm, lmm, lmm);
+    }   
+
+
+    boundIndex(min_cut);
+    boundIndex(max_cut);
+
+    // 对局部进行膨胀
+    for(int x = min_cut(0); x<=max_cut(0); ++x)
+        for (int y = min_cut(1); y<=max_cut(1); ++y)
+            for(int z = min_cut(2); z<= max_cut(2); ++z)
+            {
+                // 跳过非障碍物点
+                if(md_.occupancy_buffer_inflate_[toAddress(x, y, z)] == 0)
+                    continue;
+
+                Eigen::Vector3d pos;
+                indexToPos(Eigen::Vector3i(x, y, z), pos);
+
+                if (pos(2) > mp_.visualization_truncate_height_)
+                    continue;
+
+                pt.x = pos(0);
+                pt.y = pos(1);
+                pt.z = pos(2);
+                cloud.push_back(pt);
+            }
+    cloud.width = cloud.points.size();
+    cloud.height = 1;
+    cloud.is_dense = true;
+    cloud.header.frame_id = mp_.frame_id_;
+    sensor_msgs::PointCloud2 cloud_msg;
+
+    pcl::toROSMsg(cloud, cloud_msg);
+    map_inf_pub_.publish(cloud_msg);
+
+    ROS_INFO("pub map");
+}
+
+
+void GridMap::getRegion(Eigen::Vector3d& ori, Eigen::Vector3d& size)
+{
+  ori = mp_.map_origin_, size = mp_.map_size_;
 }
