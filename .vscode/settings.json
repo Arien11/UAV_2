@@ -101,7 +101,8 @@
         "numbers": "cpp",
         "eigen": "cpp",
         "stdvector": "cpp",
-        "queue": "cpp"
+        "queue": "cpp",
+        "nonlinearoptimization": "cpp"
     },
     "trae.tab.enableRename": false,
     "trae.tab.enableAutoImport": false,

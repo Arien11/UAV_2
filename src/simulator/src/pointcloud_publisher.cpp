@@ -85,11 +85,11 @@ void PointCloudPublisher::run() {
     if (cloud_->empty()) {
         return;
     }
-    ROS_INFO("pointcloud publisher started, publish data to topic: %s", topic_name_.c_str());
+    ROS_INFO("publish data to topic: %s", topic_name_.c_str());
     
     // 立即发布一次点云数据
     timerCallback(ros::TimerEvent());
-    ROS_INFO("pointcloud publisher started");
+    // ROS_INFO("pointcloud publisher started");
     
 }
 

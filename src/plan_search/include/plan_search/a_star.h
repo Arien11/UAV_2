@@ -8,7 +8,7 @@
 
 #include <plan_env/grid_map.h>
 
-namespace path_searching
+namespace plan_search
 {
 
 #define inf (1 << 30);

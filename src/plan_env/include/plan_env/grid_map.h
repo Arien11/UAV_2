@@ -47,7 +47,7 @@ struct MappingParameters            // 配置参数
     char frame_id_;
 };
 
-struct MappingData                 // 过程数据
+struct MappingData                  // 过程数据
 {
     std::vector<double> occupancy_buffer_;
     std::vector<char> occupancy_buffer_inflate_;

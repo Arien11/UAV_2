@@ -4084,6 +4084,7 @@ test/CMakeFiles/_catkin_empty_exported_target.dir/clean:
 
 # All Build rule for target.
 test/CMakeFiles/test_1.dir/all: plan_env/CMakeFiles/plan_env.dir/all
+test/CMakeFiles/test_1.dir/all: plan_search/CMakeFiles/plan_search.dir/all
 test/CMakeFiles/test_1.dir/all: simulator/CMakeFiles/simulator.dir/all
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/depend
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/build
@@ -4092,7 +4093,7 @@ test/CMakeFiles/test_1.dir/all: simulator/CMakeFiles/simulator.dir/all
 
 # Build rule for subdir invocation for target.
 test/CMakeFiles/test_1.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 6
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test/CMakeFiles/test_1.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : test/CMakeFiles/test_1.dir/rule

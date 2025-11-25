@@ -59,15 +59,15 @@ safe_partial: 0.05
 dynamic_objects:
   cylinder: # 2D
     num: 0
-    range_x: [-10, 10]
-    range_y: [-10, 10]
+    range_x: [-40, 40]
+    range_y: [-20, 20]
     radius: [0.2, 0.5] 
     height: [3.0, 4.0] 
     velocity: [0.0, 1.0] 
   box: # 3D
     num: 0
-    range_x: [-10, 10]
-    range_y: [-10, 10]
+    range_x: [-40, 40]
+    range_y: [-20, 20]
     range_z: [0, 2]
     width_x: [0.2, 0.5]
     width_y: [0.2, 0.5]
@@ -87,14 +87,14 @@ dynamic_objects:
 
 static_objects:
   cross:  
-    num: 5
-    Base_length: 1
-    Base_width:  0.2
-    Base_height: 0.2
+    num: 30
+    Base_length: 2
+    Base_width:  0.4
+    Base_height: 0.4
     Param_ranges:  
       Scale_Ratio: [1.5, 3]
-      range_x: [-8, 8]
-      range_y: [-8, 8]
+      range_x: [-40, 40]
+      range_y: [-20, 20]
       radius: [0.2, 0.5] 
       Roll_Rotation: [0.0, 0.0]
       Yaw_Rotation: [-60, 60]
@@ -102,26 +102,26 @@ static_objects:
     calc_radius_expr: "np.sqrt((self.length/2)**2 + (self.length/2)**2) + 0.02"  # 等效半径计算表达式（字符串形式）
 
   box: # 3D
-    num: 40
+    num: 120
     Base_length: 0.5
     Base_width:  0.5
     Base_height: 2.5
     Param_ranges:  
       Scale_Ratio: [0.5, 2]
-      range_x: [-10, 10]
-      range_y: [-10, 10]
+      range_x: [-40, 40]
+      range_y: [-20, 20]
       range_z: [0.0, 0.0]
       Rotation: [-60, 60]
     calc_radius_expr: "np.sqrt((self.width /2)**2 + (self.width/2)**2) + 0.02"  # 等效半径计算表达式（字符串形式）
 
   block:  
-    num: 12  # 生成数量
+    num: 50  # 生成数量
     Base_length: 2.0
     Base_width:  0.15
     Base_height: 1.5
     Param_ranges:
-      range_x: [-8, 8]  
-      range_y: [-8, 8]  
+      range_x: [-40, 40]  
+      range_y: [-20, 20]  
       range_z: [0.8, 2]
       Yaw_Rotation: [-60, 60]
     calc_radius_expr: "np.sqrt((self.length/2)**2 + (self.width/2)**2) + 0.02"  # 等效半径计算表达式（字符串形式）

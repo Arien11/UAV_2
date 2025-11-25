@@ -750,6 +750,9 @@ plan_env_SOURCE_DIR:STATIC=/home/arie/map_generator/src/plan_env
 //Value Computed by CMake
 plan_search_BINARY_DIR:STATIC=/home/arie/map_generator/build/plan_search
 
+//The directory containing a CMake configuration file for plan_search.
+plan_search_DIR:PATH=/home/arie/map_generator/devel/share/plan_search/cmake
+
 //Value Computed by CMake
 plan_search_IS_TOP_LEVEL:STATIC=OFF
 

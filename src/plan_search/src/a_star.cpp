@@ -1,6 +1,6 @@
 #include "plan_search/a_star.h"
 
-namespace path_searching
+namespace plan_search
 {
 
 void Astar::setParam(ros::NodeHandle& nh)

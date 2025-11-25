@@ -17,6 +17,7 @@ find_package(catkin REQUIRED COMPONENTS
   tf2
 
   plan_env
+  plan_search
   simulator
 )
 
