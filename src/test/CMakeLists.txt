@@ -148,6 +148,9 @@ add_executable(test_1
 
 target_link_libraries(test_1
   ${catkin_LIBRARIES}
+  plan_search
+  plan_env
+  simulator
 )
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the

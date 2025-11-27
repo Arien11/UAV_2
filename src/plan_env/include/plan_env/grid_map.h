@@ -62,7 +62,6 @@ struct MappingData                  // 过程数据
     vector<Eigen::Vector3d> proj_points_;
     int proj_points_cnt;
 
-
 };
 
 
@@ -102,7 +101,8 @@ public:
     inline double getResolution();
 
     typedef std::shared_ptr<GridMap> Ptr;           //  外部使用的智能指针
-    
+    bool MapData_Init_flag;
+
 private:
     MappingParameters mp_;
     MappingData md_;
@@ -119,9 +119,9 @@ private:
     ros::Publisher map_pub_;    
     ros::Publisher map_inf_pub_;    
 
-
-    bool use_Prebuild_Map_;
     
+    bool use_Prebuild_Map_;
+
 
 };
 
@@ -158,6 +158,7 @@ inline void GridMap::indexToPos(const Eigen::Vector3i& id, Eigen::Vector3d& pos)
 
 inline bool GridMap::isInMap(const Eigen::Vector3d& pos)
 {
+  // std::cout << "pos: " << pos.transpose() << std::endl;
   if (pos(0) < mp_.map_min_boundary_(0) + 1e-4 || pos(1) < mp_.map_min_boundary_(1) + 1e-4 ||
       pos(2) < mp_.map_min_boundary_(2) + 1e-4)
   {

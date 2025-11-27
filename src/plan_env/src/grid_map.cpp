@@ -4,11 +4,12 @@ void GridMap::initMap(ros::NodeHandle& nh)
 {
     double x_size, y_size, z_size;
     nh.param("grid_map/resolution", mp_.resolution_, 0.1);
-    nh.param("grid_map/map_size_x", x_size, 40.0);
-    nh.param("grid_map/map_size_y", y_size, 20.0);
-    nh.param("grid_map/map_size_z", z_size, 5.0);
+    nh.param("grid_map/map_size_x", x_size, 80.0);
+    nh.param("grid_map/map_size_y", y_size, 40.0);
+    nh.param("grid_map/map_size_z", z_size, 6.0);
     nh.param("use_Prebuild_Map", use_Prebuild_Map_, false);   
     nh.param("grid_map/ground_height", mp_.ground_height_, -0.01);                    // 初始距离地面高度
+
 
     mp_.resolution_inv_ = 1 / mp_.resolution_;
     mp_.map_origin_ = Eigen::Vector3d(-x_size / 2.0, -y_size / 2.0, mp_.ground_height_);
@@ -16,11 +17,14 @@ void GridMap::initMap(ros::NodeHandle& nh)
     mp_.map_min_boundary_ = mp_.map_origin_;                        // -x_size / 2.0, -y_size / 2.0, mp_.ground_height_
     mp_.map_max_boundary_ = mp_.map_origin_ + mp_.map_size_;        // x_size / 2.0, y_size / 2.0, mp_.ground_height_+ z_size
 
+    std::cout << "map_min_boundaryL: " << mp_.map_min_boundary_(0) << ", " << mp_.map_min_boundary_(1) << ", " << mp_.map_min_boundary_(2) << std::endl;
+    std::cout << "map_max_boundary: " << mp_.map_max_boundary_(0) << ", " << mp_.map_max_boundary_(1) << ", " << mp_.map_max_boundary_(2) << std::endl;
+
     for (int i = 0; i < 3; ++i)
         mp_.map_voxel_num_(i) = ceil(mp_.map_size_(i) / mp_.resolution_);
     int buffer_size = mp_.map_voxel_num_(0) * mp_.map_voxel_num_(1) * mp_.map_voxel_num_(2);
     md_.occupancy_buffer_inflate_ = vector<char>(buffer_size, 0);
-    
+    MapData_Init_flag = false;
     cloud_sub_ = node_.subscribe("/pointcloud_map", 10, &GridMap::cloudCallback, this);
 
     // ---- 可视化发布 ---- //
@@ -59,7 +63,7 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)        
     if (isnan(md_.camera_pos_(0)) || isnan(md_.camera_pos_(1)) || isnan(md_.camera_pos_(2)))
         return;
     
-    std::cout << "have data!" << std::endl;
+    // std::cout << "have data!" << std::endl;
     
     this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, md_.camera_pos_ + mp_.local_update_range_);
     pcl::PointXYZ pt;
@@ -80,30 +84,37 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)        
 
     // 遍历点云数据，我要做的是对障碍物作出标记，点云每个点本身就是障碍物的位置，只需要将点云坐标转换为栅格地图索引就可以了
     // 测试环节，我要做的是对全局范围内的障碍物作出标记，
-    for (size_t i = 0; i < latest_cloud.points.size(); ++i)
+    if(!MapData_Init_flag)
     {
-
-        pt = latest_cloud.points[i];
-        Eigen::Vector3d obstacle_pos(pt.x, pt.y, pt.z);
-        // p3d(0) = pt.x, p3d(1) = pt.y, p3d(2) = pt.z;
-        // std::cout << "point: " << pt.x << " " << pt.y << " " << pt.z << std::endl;
-        /* point inside update range */
-        // Eigen::Vector3d dist = p3d - md_.camera_pos_;
-        // Eigen::Vector3i inf_pt;
-
-        if(!isInMap(obstacle_pos))
+        std::cout << "gloabl buffer init" << std::endl;
+        for (size_t i = 0; i < latest_cloud.points.size(); ++i)
         {
-            continue;
+            pt = latest_cloud.points[i];
+            Eigen::Vector3d obstacle_pos(pt.x, pt.y, pt.z);
+            // p3d(0) = pt.x, p3d(1) = pt.y, p3d(2) = pt.z;
+            // std::cout << "point: " << pt.x << " " << pt.y << " " << pt.z << std::endl;
+            /* point inside update range */
+            // Eigen::Vector3d dist = p3d - md_.camera_pos_;
+            // Eigen::Vector3i inf_pt;
+
+            if(!isInMap(obstacle_pos))
+            {
+                continue;
+            }
+
+            // 将障碍物位置转换为栅格索引
+            Eigen::Vector3i obstacle_idx;
+            posToIndex(obstacle_pos, obstacle_idx);    
+
+            int address = toAddress(obstacle_idx);
+            md_.occupancy_buffer_inflate_[address] = 1;
+            // obstacle_count++;
         }
+        MapData_Init_flag = true;
+        std::cout << "gloabl buffer init completed" << std::endl;
+    }
 
-        // 将障碍物位置转换为栅格索引
-        Eigen::Vector3i obstacle_idx;
-        posToIndex(obstacle_pos, obstacle_idx);    
-
-        int address = toAddress(obstacle_idx);
-        md_.occupancy_buffer_inflate_[address] = 1;
-        // obstacle_count++;
-        
+    
     //     if (fabs(dist(0)) < mp_.local_update_range_(0) && fabs(dist(1)) < mp_.local_update_range_(1) &&
     //         fabs(dist(2)) < mp_.local_update_range_(2))
     //     {
@@ -150,7 +161,7 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)        
 
     // boundIndex(md_.local_bound_min_);
     // boundIndex(md_.local_bound_max_);
-    }
+    
 }
 
 void GridMap::updateOccupancyCallback(const ros::TimerEvent& /*event*/)

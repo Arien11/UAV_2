@@ -7,7 +7,7 @@ void Astar::setParam(ros::NodeHandle& nh)
 {
   nh.param("astar/resolution", resolution_, 0.1);
   nh.param("astar/lambda_heu", lambda_, 1.0);
-  nh.param("astar/allocated_node_num", allocated_node_num_, 100000);
+  nh.param("astar/allocated_node_num", allocated_node_num_, 300000);
 }
 
 void Astar::init()

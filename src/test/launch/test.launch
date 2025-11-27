@@ -1,7 +1,11 @@
 <launch>
-    <!-- 启动roscore（如果未运行） -->
-    <node pkg="roscore" type="roscore" name="roscore" if="$(eval env('ROS_MASTER_URI') == '')"/>
-    
     <!-- 启动test_1节点 -->
     <node pkg="test" type="test_1" name="test_1" output="screen"/>
+    
+    <!-- 启动RViz -->
+    <node name="rviz" pkg="rviz" type="rviz" args="-d $(find simulator)/rviz/simulator.rviz" />
+    
+    <!-- 静态TF变换 -->
+    <node pkg="tf" type="static_transform_publisher" name="map_to_world" 
+          args="0 0 0 0 0 0 world map 100" />
 </launch>

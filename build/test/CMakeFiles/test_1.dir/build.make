@@ -127,8 +127,6 @@ test_1_EXTERNAL_OBJECTS =
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libboost_program_options.so.1.71.0
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libtinyxml2.so
 /home/arie/map_generator/devel/lib/test/test_1: /opt/ros/noetic/lib/librosconsole_bridge.so
-/home/arie/map_generator/devel/lib/test/test_1: /home/arie/map_generator/devel/lib/libplan_search.so
-/home/arie/map_generator/devel/lib/test/test_1: /home/arie/map_generator/devel/lib/libsimulator.so
 /home/arie/map_generator/devel/lib/test/test_1: /opt/ros/noetic/lib/libroscpp.so
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libpthread.so
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libboost_chrono.so.1.71.0
@@ -147,7 +145,9 @@ test_1_EXTERNAL_OBJECTS =
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libboost_system.so.1.71.0
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libboost_thread.so.1.71.0
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.0.4
+/home/arie/map_generator/devel/lib/test/test_1: /home/arie/map_generator/devel/lib/libplan_search.so
 /home/arie/map_generator/devel/lib/test/test_1: /home/arie/map_generator/devel/lib/libplan_env.so
+/home/arie/map_generator/devel/lib/test/test_1: /home/arie/map_generator/devel/lib/libsimulator.so
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libpcl_apps.so
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libpcl_surface.so
 /home/arie/map_generator/devel/lib/test/test_1: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so
