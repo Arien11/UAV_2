@@ -237,201 +237,6 @@ doxygen/fast:
 .PHONY : doxygen/fast
 
 #=============================================================================
-# Target rules for targets named roscpp_generate_messages_cpp
-
-# Build rule for target.
-roscpp_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_cpp
-.PHONY : roscpp_generate_messages_cpp
-
-# fast build rule for target.
-roscpp_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make control/CMakeFiles/roscpp_generate_messages_cpp.dir/build
-.PHONY : roscpp_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named roscpp_generate_messages_eus
-
-# Build rule for target.
-roscpp_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_eus
-.PHONY : roscpp_generate_messages_eus
-
-# fast build rule for target.
-roscpp_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/roscpp_generate_messages_eus.dir/build.make control/CMakeFiles/roscpp_generate_messages_eus.dir/build
-.PHONY : roscpp_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named roscpp_generate_messages_lisp
-
-# Build rule for target.
-roscpp_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_lisp
-.PHONY : roscpp_generate_messages_lisp
-
-# fast build rule for target.
-roscpp_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/roscpp_generate_messages_lisp.dir/build.make control/CMakeFiles/roscpp_generate_messages_lisp.dir/build
-.PHONY : roscpp_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named roscpp_generate_messages_nodejs
-
-# Build rule for target.
-roscpp_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_nodejs
-.PHONY : roscpp_generate_messages_nodejs
-
-# fast build rule for target.
-roscpp_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make control/CMakeFiles/roscpp_generate_messages_nodejs.dir/build
-.PHONY : roscpp_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named roscpp_generate_messages_py
-
-# Build rule for target.
-roscpp_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_py
-.PHONY : roscpp_generate_messages_py
-
-# fast build rule for target.
-roscpp_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/roscpp_generate_messages_py.dir/build.make control/CMakeFiles/roscpp_generate_messages_py.dir/build
-.PHONY : roscpp_generate_messages_py/fast
-
-#=============================================================================
-# Target rules for targets named rosgraph_msgs_generate_messages_cpp
-
-# Build rule for target.
-rosgraph_msgs_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_cpp
-.PHONY : rosgraph_msgs_generate_messages_cpp
-
-# fast build rule for target.
-rosgraph_msgs_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make control/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build
-.PHONY : rosgraph_msgs_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named rosgraph_msgs_generate_messages_eus
-
-# Build rule for target.
-rosgraph_msgs_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_eus
-.PHONY : rosgraph_msgs_generate_messages_eus
-
-# fast build rule for target.
-rosgraph_msgs_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make control/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build
-.PHONY : rosgraph_msgs_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named rosgraph_msgs_generate_messages_lisp
-
-# Build rule for target.
-rosgraph_msgs_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_lisp
-.PHONY : rosgraph_msgs_generate_messages_lisp
-
-# fast build rule for target.
-rosgraph_msgs_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build.make control/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build
-.PHONY : rosgraph_msgs_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named rosgraph_msgs_generate_messages_nodejs
-
-# Build rule for target.
-rosgraph_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_nodejs
-.PHONY : rosgraph_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-rosgraph_msgs_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build.make control/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build
-.PHONY : rosgraph_msgs_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named rosgraph_msgs_generate_messages_py
-
-# Build rule for target.
-rosgraph_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_py
-.PHONY : rosgraph_msgs_generate_messages_py
-
-# fast build rule for target.
-rosgraph_msgs_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make control/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build
-.PHONY : rosgraph_msgs_generate_messages_py/fast
-
-#=============================================================================
-# Target rules for targets named std_msgs_generate_messages_cpp
-
-# Build rule for target.
-std_msgs_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_cpp
-.PHONY : std_msgs_generate_messages_cpp
-
-# fast build rule for target.
-std_msgs_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make control/CMakeFiles/std_msgs_generate_messages_cpp.dir/build
-.PHONY : std_msgs_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named std_msgs_generate_messages_eus
-
-# Build rule for target.
-std_msgs_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_eus
-.PHONY : std_msgs_generate_messages_eus
-
-# fast build rule for target.
-std_msgs_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/std_msgs_generate_messages_eus.dir/build.make control/CMakeFiles/std_msgs_generate_messages_eus.dir/build
-.PHONY : std_msgs_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named std_msgs_generate_messages_lisp
-
-# Build rule for target.
-std_msgs_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_lisp
-.PHONY : std_msgs_generate_messages_lisp
-
-# fast build rule for target.
-std_msgs_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make control/CMakeFiles/std_msgs_generate_messages_lisp.dir/build
-.PHONY : std_msgs_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named std_msgs_generate_messages_nodejs
-
-# Build rule for target.
-std_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_nodejs
-.PHONY : std_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-std_msgs_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make control/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build
-.PHONY : std_msgs_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named std_msgs_generate_messages_py
-
-# Build rule for target.
-std_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_py
-.PHONY : std_msgs_generate_messages_py
-
-# fast build rule for target.
-std_msgs_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/std_msgs_generate_messages_py.dir/build.make control/CMakeFiles/std_msgs_generate_messages_py.dir/build
-.PHONY : std_msgs_generate_messages_py/fast
-
-#=============================================================================
 # Target rules for targets named geometry_msgs_generate_messages_cpp
 
 # Build rule for target.
@@ -441,7 +246,7 @@ geometry_msgs_generate_messages_cpp: cmake_check_build_system
 
 # fast build rule for target.
 geometry_msgs_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build.make control/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build.make control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/build
 .PHONY : geometry_msgs_generate_messages_cpp/fast
 
 #=============================================================================
@@ -454,7 +259,7 @@ geometry_msgs_generate_messages_eus: cmake_check_build_system
 
 # fast build rule for target.
 geometry_msgs_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make control/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build
 .PHONY : geometry_msgs_generate_messages_eus/fast
 
 #=============================================================================
@@ -467,7 +272,7 @@ geometry_msgs_generate_messages_lisp: cmake_check_build_system
 
 # fast build rule for target.
 geometry_msgs_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make control/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build
 .PHONY : geometry_msgs_generate_messages_lisp/fast
 
 #=============================================================================
@@ -480,7 +285,7 @@ geometry_msgs_generate_messages_nodejs: cmake_check_build_system
 
 # fast build rule for target.
 geometry_msgs_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make control/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build
 .PHONY : geometry_msgs_generate_messages_nodejs/fast
 
 #=============================================================================
@@ -493,73 +298,463 @@ geometry_msgs_generate_messages_py: cmake_check_build_system
 
 # fast build rule for target.
 geometry_msgs_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make control/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make control/utils/mavros_msgs/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
 .PHONY : geometry_msgs_generate_messages_py/fast
 
 #=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_cpp
+# Target rules for targets named std_msgs_generate_messages_cpp
 
 # Build rule for target.
-tf2_msgs_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_cpp
-.PHONY : tf2_msgs_generate_messages_cpp
+std_msgs_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_cpp
+.PHONY : std_msgs_generate_messages_cpp
 
 # fast build rule for target.
-tf2_msgs_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/build.make control/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/build
-.PHONY : tf2_msgs_generate_messages_cpp/fast
+std_msgs_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_cpp.dir/build
+.PHONY : std_msgs_generate_messages_cpp/fast
 
 #=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_eus
+# Target rules for targets named std_msgs_generate_messages_eus
 
 # Build rule for target.
-tf2_msgs_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_eus
-.PHONY : tf2_msgs_generate_messages_eus
+std_msgs_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_eus
+.PHONY : std_msgs_generate_messages_eus
 
 # fast build rule for target.
-tf2_msgs_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/tf2_msgs_generate_messages_eus.dir/build.make control/CMakeFiles/tf2_msgs_generate_messages_eus.dir/build
-.PHONY : tf2_msgs_generate_messages_eus/fast
+std_msgs_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_eus.dir/build.make control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_eus.dir/build
+.PHONY : std_msgs_generate_messages_eus/fast
 
 #=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_lisp
+# Target rules for targets named std_msgs_generate_messages_lisp
 
 # Build rule for target.
-tf2_msgs_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_lisp
-.PHONY : tf2_msgs_generate_messages_lisp
+std_msgs_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_lisp
+.PHONY : std_msgs_generate_messages_lisp
 
 # fast build rule for target.
-tf2_msgs_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build.make control/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build
-.PHONY : tf2_msgs_generate_messages_lisp/fast
+std_msgs_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_lisp.dir/build
+.PHONY : std_msgs_generate_messages_lisp/fast
 
 #=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_nodejs
+# Target rules for targets named std_msgs_generate_messages_nodejs
 
 # Build rule for target.
-tf2_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_nodejs
-.PHONY : tf2_msgs_generate_messages_nodejs
+std_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_nodejs
+.PHONY : std_msgs_generate_messages_nodejs
 
 # fast build rule for target.
-tf2_msgs_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build.make control/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build
-.PHONY : tf2_msgs_generate_messages_nodejs/fast
+std_msgs_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build
+.PHONY : std_msgs_generate_messages_nodejs/fast
 
 #=============================================================================
-# Target rules for targets named tf2_msgs_generate_messages_py
+# Target rules for targets named std_msgs_generate_messages_py
 
 # Build rule for target.
-tf2_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_py
-.PHONY : tf2_msgs_generate_messages_py
+std_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 std_msgs_generate_messages_py
+.PHONY : std_msgs_generate_messages_py
 
 # fast build rule for target.
-tf2_msgs_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/tf2_msgs_generate_messages_py.dir/build.make control/CMakeFiles/tf2_msgs_generate_messages_py.dir/build
-.PHONY : tf2_msgs_generate_messages_py/fast
+std_msgs_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_py.dir/build.make control/utils/mavros_msgs/CMakeFiles/std_msgs_generate_messages_py.dir/build
+.PHONY : std_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_generate_messages
+
+# Build rule for target.
+mavros_msgs_generate_messages: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_generate_messages
+.PHONY : mavros_msgs_generate_messages
+
+# fast build rule for target.
+mavros_msgs_generate_messages/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages.dir/build
+.PHONY : mavros_msgs_generate_messages/fast
+
+#=============================================================================
+# Target rules for targets named _mavros_msgs_generate_messages_check_deps_AttitudeTarget
+
+# Build rule for target.
+_mavros_msgs_generate_messages_check_deps_AttitudeTarget: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _mavros_msgs_generate_messages_check_deps_AttitudeTarget
+.PHONY : _mavros_msgs_generate_messages_check_deps_AttitudeTarget
+
+# fast build rule for target.
+_mavros_msgs_generate_messages_check_deps_AttitudeTarget/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_AttitudeTarget.dir/build.make control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_AttitudeTarget.dir/build
+.PHONY : _mavros_msgs_generate_messages_check_deps_AttitudeTarget/fast
+
+#=============================================================================
+# Target rules for targets named _mavros_msgs_generate_messages_check_deps_State
+
+# Build rule for target.
+_mavros_msgs_generate_messages_check_deps_State: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _mavros_msgs_generate_messages_check_deps_State
+.PHONY : _mavros_msgs_generate_messages_check_deps_State
+
+# fast build rule for target.
+_mavros_msgs_generate_messages_check_deps_State/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_State.dir/build.make control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_State.dir/build
+.PHONY : _mavros_msgs_generate_messages_check_deps_State/fast
+
+#=============================================================================
+# Target rules for targets named _mavros_msgs_generate_messages_check_deps_CommandBool
+
+# Build rule for target.
+_mavros_msgs_generate_messages_check_deps_CommandBool: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _mavros_msgs_generate_messages_check_deps_CommandBool
+.PHONY : _mavros_msgs_generate_messages_check_deps_CommandBool
+
+# fast build rule for target.
+_mavros_msgs_generate_messages_check_deps_CommandBool/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_CommandBool.dir/build.make control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_CommandBool.dir/build
+.PHONY : _mavros_msgs_generate_messages_check_deps_CommandBool/fast
+
+#=============================================================================
+# Target rules for targets named _mavros_msgs_generate_messages_check_deps_SetMode
+
+# Build rule for target.
+_mavros_msgs_generate_messages_check_deps_SetMode: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _mavros_msgs_generate_messages_check_deps_SetMode
+.PHONY : _mavros_msgs_generate_messages_check_deps_SetMode
+
+# fast build rule for target.
+_mavros_msgs_generate_messages_check_deps_SetMode/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/build.make control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/build
+.PHONY : _mavros_msgs_generate_messages_check_deps_SetMode/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_generate_messages_cpp
+
+# Build rule for target.
+mavros_msgs_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_generate_messages_cpp
+.PHONY : mavros_msgs_generate_messages_cpp
+
+# fast build rule for target.
+mavros_msgs_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/build
+.PHONY : mavros_msgs_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_gencpp
+
+# Build rule for target.
+mavros_msgs_gencpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_gencpp
+.PHONY : mavros_msgs_gencpp
+
+# fast build rule for target.
+mavros_msgs_gencpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_gencpp.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_gencpp.dir/build
+.PHONY : mavros_msgs_gencpp/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_generate_messages_eus
+
+# Build rule for target.
+mavros_msgs_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_generate_messages_eus
+.PHONY : mavros_msgs_generate_messages_eus
+
+# fast build rule for target.
+mavros_msgs_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_eus.dir/build
+.PHONY : mavros_msgs_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_geneus
+
+# Build rule for target.
+mavros_msgs_geneus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_geneus
+.PHONY : mavros_msgs_geneus
+
+# fast build rule for target.
+mavros_msgs_geneus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_geneus.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_geneus.dir/build
+.PHONY : mavros_msgs_geneus/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_generate_messages_lisp
+
+# Build rule for target.
+mavros_msgs_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_generate_messages_lisp
+.PHONY : mavros_msgs_generate_messages_lisp
+
+# fast build rule for target.
+mavros_msgs_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build
+.PHONY : mavros_msgs_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_genlisp
+
+# Build rule for target.
+mavros_msgs_genlisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_genlisp
+.PHONY : mavros_msgs_genlisp
+
+# fast build rule for target.
+mavros_msgs_genlisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genlisp.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genlisp.dir/build
+.PHONY : mavros_msgs_genlisp/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_generate_messages_nodejs
+
+# Build rule for target.
+mavros_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_generate_messages_nodejs
+.PHONY : mavros_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+mavros_msgs_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build
+.PHONY : mavros_msgs_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_gennodejs
+
+# Build rule for target.
+mavros_msgs_gennodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_gennodejs
+.PHONY : mavros_msgs_gennodejs
+
+# fast build rule for target.
+mavros_msgs_gennodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_gennodejs.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_gennodejs.dir/build
+.PHONY : mavros_msgs_gennodejs/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_generate_messages_py
+
+# Build rule for target.
+mavros_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_generate_messages_py
+.PHONY : mavros_msgs_generate_messages_py
+
+# fast build rule for target.
+mavros_msgs_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/build
+.PHONY : mavros_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named mavros_msgs_genpy
+
+# Build rule for target.
+mavros_msgs_genpy: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mavros_msgs_genpy
+.PHONY : mavros_msgs_genpy
+
+# fast build rule for target.
+mavros_msgs_genpy/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genpy.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genpy.dir/build
+.PHONY : mavros_msgs_genpy/fast
+
+#=============================================================================
+# Target rules for targets named roscpp_generate_messages_cpp
+
+# Build rule for target.
+roscpp_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_cpp
+.PHONY : roscpp_generate_messages_cpp
+
+# fast build rule for target.
+roscpp_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_cpp.dir/build
+.PHONY : roscpp_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named roscpp_generate_messages_eus
+
+# Build rule for target.
+roscpp_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_eus
+.PHONY : roscpp_generate_messages_eus
+
+# fast build rule for target.
+roscpp_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_eus.dir/build
+.PHONY : roscpp_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named roscpp_generate_messages_lisp
+
+# Build rule for target.
+roscpp_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_lisp
+.PHONY : roscpp_generate_messages_lisp
+
+# fast build rule for target.
+roscpp_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_lisp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_lisp.dir/build
+.PHONY : roscpp_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named roscpp_generate_messages_nodejs
+
+# Build rule for target.
+roscpp_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_nodejs
+.PHONY : roscpp_generate_messages_nodejs
+
+# fast build rule for target.
+roscpp_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_nodejs.dir/build
+.PHONY : roscpp_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named roscpp_generate_messages_py
+
+# Build rule for target.
+roscpp_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 roscpp_generate_messages_py
+.PHONY : roscpp_generate_messages_py
+
+# fast build rule for target.
+roscpp_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/roscpp_generate_messages_py.dir/build
+.PHONY : roscpp_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named rosgraph_msgs_generate_messages_cpp
+
+# Build rule for target.
+rosgraph_msgs_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_cpp
+.PHONY : rosgraph_msgs_generate_messages_cpp
+
+# fast build rule for target.
+rosgraph_msgs_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build
+.PHONY : rosgraph_msgs_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named rosgraph_msgs_generate_messages_eus
+
+# Build rule for target.
+rosgraph_msgs_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_eus
+.PHONY : rosgraph_msgs_generate_messages_eus
+
+# fast build rule for target.
+rosgraph_msgs_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build
+.PHONY : rosgraph_msgs_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named rosgraph_msgs_generate_messages_lisp
+
+# Build rule for target.
+rosgraph_msgs_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_lisp
+.PHONY : rosgraph_msgs_generate_messages_lisp
+
+# fast build rule for target.
+rosgraph_msgs_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_lisp.dir/build
+.PHONY : rosgraph_msgs_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named rosgraph_msgs_generate_messages_nodejs
+
+# Build rule for target.
+rosgraph_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_nodejs
+.PHONY : rosgraph_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+rosgraph_msgs_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build
+.PHONY : rosgraph_msgs_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named rosgraph_msgs_generate_messages_py
+
+# Build rule for target.
+rosgraph_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rosgraph_msgs_generate_messages_py
+.PHONY : rosgraph_msgs_generate_messages_py
+
+# fast build rule for target.
+rosgraph_msgs_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build
+.PHONY : rosgraph_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named nav_msgs_generate_messages_cpp
+
+# Build rule for target.
+nav_msgs_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_cpp
+.PHONY : nav_msgs_generate_messages_cpp
+
+# fast build rule for target.
+nav_msgs_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build
+.PHONY : nav_msgs_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named nav_msgs_generate_messages_eus
+
+# Build rule for target.
+nav_msgs_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_eus
+.PHONY : nav_msgs_generate_messages_eus
+
+# fast build rule for target.
+nav_msgs_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_eus.dir/build
+.PHONY : nav_msgs_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named nav_msgs_generate_messages_lisp
+
+# Build rule for target.
+nav_msgs_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_lisp
+.PHONY : nav_msgs_generate_messages_lisp
+
+# fast build rule for target.
+nav_msgs_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_lisp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_lisp.dir/build
+.PHONY : nav_msgs_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named nav_msgs_generate_messages_nodejs
+
+# Build rule for target.
+nav_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_nodejs
+.PHONY : nav_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+nav_msgs_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_nodejs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_nodejs.dir/build
+.PHONY : nav_msgs_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named nav_msgs_generate_messages_py
+
+# Build rule for target.
+nav_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_py
+.PHONY : nav_msgs_generate_messages_py
+
+# fast build rule for target.
+nav_msgs_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/nav_msgs_generate_messages_py.dir/build
+.PHONY : nav_msgs_generate_messages_py/fast
 
 #=============================================================================
 # Target rules for targets named actionlib_msgs_generate_messages_cpp
@@ -571,7 +766,7 @@ actionlib_msgs_generate_messages_cpp: cmake_check_build_system
 
 # fast build rule for target.
 actionlib_msgs_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/actionlib_msgs_generate_messages_cpp.dir/build.make control/CMakeFiles/actionlib_msgs_generate_messages_cpp.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_cpp.dir/build
 .PHONY : actionlib_msgs_generate_messages_cpp/fast
 
 #=============================================================================
@@ -584,7 +779,7 @@ actionlib_msgs_generate_messages_eus: cmake_check_build_system
 
 # fast build rule for target.
 actionlib_msgs_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/actionlib_msgs_generate_messages_eus.dir/build.make control/CMakeFiles/actionlib_msgs_generate_messages_eus.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_eus.dir/build
 .PHONY : actionlib_msgs_generate_messages_eus/fast
 
 #=============================================================================
@@ -597,7 +792,7 @@ actionlib_msgs_generate_messages_lisp: cmake_check_build_system
 
 # fast build rule for target.
 actionlib_msgs_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/actionlib_msgs_generate_messages_lisp.dir/build.make control/CMakeFiles/actionlib_msgs_generate_messages_lisp.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_lisp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_lisp.dir/build
 .PHONY : actionlib_msgs_generate_messages_lisp/fast
 
 #=============================================================================
@@ -610,7 +805,7 @@ actionlib_msgs_generate_messages_nodejs: cmake_check_build_system
 
 # fast build rule for target.
 actionlib_msgs_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/actionlib_msgs_generate_messages_nodejs.dir/build.make control/CMakeFiles/actionlib_msgs_generate_messages_nodejs.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_nodejs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_nodejs.dir/build
 .PHONY : actionlib_msgs_generate_messages_nodejs/fast
 
 #=============================================================================
@@ -623,8 +818,359 @@ actionlib_msgs_generate_messages_py: cmake_check_build_system
 
 # fast build rule for target.
 actionlib_msgs_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f control/CMakeFiles/actionlib_msgs_generate_messages_py.dir/build.make control/CMakeFiles/actionlib_msgs_generate_messages_py.dir/build
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/actionlib_msgs_generate_messages_py.dir/build
 .PHONY : actionlib_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_generate_messages
+
+# Build rule for target.
+quadrotor_msgs_generate_messages: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_generate_messages
+.PHONY : quadrotor_msgs_generate_messages
+
+# fast build rule for target.
+quadrotor_msgs_generate_messages/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages.dir/build
+.PHONY : quadrotor_msgs_generate_messages/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_AuxCommand
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_AuxCommand: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_AuxCommand
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_AuxCommand
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_AuxCommand/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_AuxCommand.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_AuxCommand.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_AuxCommand/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_Corrections
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Corrections: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_Corrections
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Corrections
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Corrections/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Corrections.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Corrections.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Corrections/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_Gains
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Gains: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_Gains
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Gains
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Gains/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Gains.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Gains.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Gains/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_OutputData
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_OutputData: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_OutputData
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_OutputData
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_OutputData/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_OutputData.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_OutputData.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_OutputData/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_PositionCommand
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_PositionCommand: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_PositionCommand
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_PositionCommand
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_PositionCommand/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_PositionCommand.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_PositionCommand.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_PositionCommand/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_PPROutputData
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_PPROutputData: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_PPROutputData
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_PPROutputData
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_PPROutputData/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_PPROutputData.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_PPROutputData.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_PPROutputData/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_Serial
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Serial: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_Serial
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Serial
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Serial/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Serial.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Serial.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Serial/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_SO3Command
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_SO3Command: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_SO3Command
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_SO3Command
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_SO3Command/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SO3Command.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SO3Command.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_SO3Command/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_StatusData
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_StatusData: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_StatusData
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_StatusData
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_StatusData/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_StatusData.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_StatusData.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_StatusData/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_TRPYCommand
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_TRPYCommand: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_TRPYCommand
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_TRPYCommand
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_TRPYCommand/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_TRPYCommand.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_TRPYCommand.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_TRPYCommand/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_Odometry
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Odometry: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_Odometry
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Odometry
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_Odometry/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Odometry.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_Odometry.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_Odometry/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_LQRTrajectory
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_LQRTrajectory: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_LQRTrajectory
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_LQRTrajectory
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_LQRTrajectory/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_LQRTrajectory.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_LQRTrajectory.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_LQRTrajectory/fast
+
+#=============================================================================
+# Target rules for targets named _quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand
+
+# Build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand
+
+# fast build rule for target.
+_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/build
+.PHONY : _quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_generate_messages_cpp
+
+# Build rule for target.
+quadrotor_msgs_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_generate_messages_cpp
+.PHONY : quadrotor_msgs_generate_messages_cpp
+
+# fast build rule for target.
+quadrotor_msgs_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/build
+.PHONY : quadrotor_msgs_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_gencpp
+
+# Build rule for target.
+quadrotor_msgs_gencpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_gencpp
+.PHONY : quadrotor_msgs_gencpp
+
+# fast build rule for target.
+quadrotor_msgs_gencpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gencpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gencpp.dir/build
+.PHONY : quadrotor_msgs_gencpp/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_generate_messages_eus
+
+# Build rule for target.
+quadrotor_msgs_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_generate_messages_eus
+.PHONY : quadrotor_msgs_generate_messages_eus
+
+# fast build rule for target.
+quadrotor_msgs_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/build
+.PHONY : quadrotor_msgs_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_geneus
+
+# Build rule for target.
+quadrotor_msgs_geneus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_geneus
+.PHONY : quadrotor_msgs_geneus
+
+# fast build rule for target.
+quadrotor_msgs_geneus/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_geneus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_geneus.dir/build
+.PHONY : quadrotor_msgs_geneus/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_generate_messages_lisp
+
+# Build rule for target.
+quadrotor_msgs_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_generate_messages_lisp
+.PHONY : quadrotor_msgs_generate_messages_lisp
+
+# fast build rule for target.
+quadrotor_msgs_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_lisp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_lisp.dir/build
+.PHONY : quadrotor_msgs_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_genlisp
+
+# Build rule for target.
+quadrotor_msgs_genlisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_genlisp
+.PHONY : quadrotor_msgs_genlisp
+
+# fast build rule for target.
+quadrotor_msgs_genlisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genlisp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genlisp.dir/build
+.PHONY : quadrotor_msgs_genlisp/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_generate_messages_nodejs
+
+# Build rule for target.
+quadrotor_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_generate_messages_nodejs
+.PHONY : quadrotor_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+quadrotor_msgs_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_nodejs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_nodejs.dir/build
+.PHONY : quadrotor_msgs_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_gennodejs
+
+# Build rule for target.
+quadrotor_msgs_gennodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_gennodejs
+.PHONY : quadrotor_msgs_gennodejs
+
+# fast build rule for target.
+quadrotor_msgs_gennodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gennodejs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gennodejs.dir/build
+.PHONY : quadrotor_msgs_gennodejs/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_generate_messages_py
+
+# Build rule for target.
+quadrotor_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_generate_messages_py
+.PHONY : quadrotor_msgs_generate_messages_py
+
+# fast build rule for target.
+quadrotor_msgs_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/build
+.PHONY : quadrotor_msgs_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_msgs_genpy
+
+# Build rule for target.
+quadrotor_msgs_genpy: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_msgs_genpy
+.PHONY : quadrotor_msgs_genpy
+
+# fast build rule for target.
+quadrotor_msgs_genpy/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genpy.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genpy.dir/build
+.PHONY : quadrotor_msgs_genpy/fast
+
+#=============================================================================
+# Target rules for targets named decode_msgs
+
+# Build rule for target.
+decode_msgs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 decode_msgs
+.PHONY : decode_msgs
+
+# fast build rule for target.
+decode_msgs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/build
+.PHONY : decode_msgs/fast
+
+#=============================================================================
+# Target rules for targets named encode_msgs
+
+# Build rule for target.
+encode_msgs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 encode_msgs
+.PHONY : encode_msgs
+
+# fast build rule for target.
+encode_msgs/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/build
+.PHONY : encode_msgs/fast
 
 #=============================================================================
 # Target rules for targets named rviz_generate_messages_cpp
@@ -822,6 +1368,71 @@ actionlib_generate_messages_py/fast:
 .PHONY : actionlib_generate_messages_py/fast
 
 #=============================================================================
+# Target rules for targets named tf2_msgs_generate_messages_cpp
+
+# Build rule for target.
+tf2_msgs_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_cpp
+.PHONY : tf2_msgs_generate_messages_cpp
+
+# fast build rule for target.
+tf2_msgs_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/build
+.PHONY : tf2_msgs_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named tf2_msgs_generate_messages_eus
+
+# Build rule for target.
+tf2_msgs_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_eus
+.PHONY : tf2_msgs_generate_messages_eus
+
+# fast build rule for target.
+tf2_msgs_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/tf2_msgs_generate_messages_eus.dir/build.make plan_env/CMakeFiles/tf2_msgs_generate_messages_eus.dir/build
+.PHONY : tf2_msgs_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named tf2_msgs_generate_messages_lisp
+
+# Build rule for target.
+tf2_msgs_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_lisp
+.PHONY : tf2_msgs_generate_messages_lisp
+
+# fast build rule for target.
+tf2_msgs_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build
+.PHONY : tf2_msgs_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named tf2_msgs_generate_messages_nodejs
+
+# Build rule for target.
+tf2_msgs_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_nodejs
+.PHONY : tf2_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+tf2_msgs_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build
+.PHONY : tf2_msgs_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named tf2_msgs_generate_messages_py
+
+# Build rule for target.
+tf2_msgs_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tf2_msgs_generate_messages_py
+.PHONY : tf2_msgs_generate_messages_py
+
+# fast build rule for target.
+tf2_msgs_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/tf2_msgs_generate_messages_py.dir/build.make plan_env/CMakeFiles/tf2_msgs_generate_messages_py.dir/build
+.PHONY : tf2_msgs_generate_messages_py/fast
+
+#=============================================================================
 # Target rules for targets named visualization_msgs_generate_messages_cpp
 
 # Build rule for target.
@@ -1017,71 +1628,6 @@ map_msgs_generate_messages_py/fast:
 .PHONY : map_msgs_generate_messages_py/fast
 
 #=============================================================================
-# Target rules for targets named nav_msgs_generate_messages_cpp
-
-# Build rule for target.
-nav_msgs_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_cpp
-.PHONY : nav_msgs_generate_messages_cpp
-
-# fast build rule for target.
-nav_msgs_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build.make plan_env/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build
-.PHONY : nav_msgs_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named nav_msgs_generate_messages_eus
-
-# Build rule for target.
-nav_msgs_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_eus
-.PHONY : nav_msgs_generate_messages_eus
-
-# fast build rule for target.
-nav_msgs_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nav_msgs_generate_messages_eus.dir/build.make plan_env/CMakeFiles/nav_msgs_generate_messages_eus.dir/build
-.PHONY : nav_msgs_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named nav_msgs_generate_messages_lisp
-
-# Build rule for target.
-nav_msgs_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_lisp
-.PHONY : nav_msgs_generate_messages_lisp
-
-# fast build rule for target.
-nav_msgs_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nav_msgs_generate_messages_lisp.dir/build.make plan_env/CMakeFiles/nav_msgs_generate_messages_lisp.dir/build
-.PHONY : nav_msgs_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named nav_msgs_generate_messages_nodejs
-
-# Build rule for target.
-nav_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_nodejs
-.PHONY : nav_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-nav_msgs_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nav_msgs_generate_messages_nodejs.dir/build.make plan_env/CMakeFiles/nav_msgs_generate_messages_nodejs.dir/build
-.PHONY : nav_msgs_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named nav_msgs_generate_messages_py
-
-# Build rule for target.
-nav_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nav_msgs_generate_messages_py
-.PHONY : nav_msgs_generate_messages_py
-
-# fast build rule for target.
-nav_msgs_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f plan_env/CMakeFiles/nav_msgs_generate_messages_py.dir/build.make plan_env/CMakeFiles/nav_msgs_generate_messages_py.dir/build
-.PHONY : nav_msgs_generate_messages_py/fast
-
-#=============================================================================
 # Target rules for targets named std_srvs_generate_messages_cpp
 
 # Build rule for target.
@@ -1171,6 +1717,318 @@ plan_search: cmake_check_build_system
 plan_search/fast:
 	$(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/build
 .PHONY : plan_search/fast
+
+#=============================================================================
+# Target rules for targets named nodelet_generate_messages_cpp
+
+# Build rule for target.
+nodelet_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_cpp
+.PHONY : nodelet_generate_messages_cpp
+
+# fast build rule for target.
+nodelet_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/nodelet_generate_messages_cpp.dir/build.make control/so3_control/CMakeFiles/nodelet_generate_messages_cpp.dir/build
+.PHONY : nodelet_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named nodelet_generate_messages_eus
+
+# Build rule for target.
+nodelet_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_eus
+.PHONY : nodelet_generate_messages_eus
+
+# fast build rule for target.
+nodelet_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/nodelet_generate_messages_eus.dir/build.make control/so3_control/CMakeFiles/nodelet_generate_messages_eus.dir/build
+.PHONY : nodelet_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named nodelet_generate_messages_lisp
+
+# Build rule for target.
+nodelet_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_lisp
+.PHONY : nodelet_generate_messages_lisp
+
+# fast build rule for target.
+nodelet_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/nodelet_generate_messages_lisp.dir/build.make control/so3_control/CMakeFiles/nodelet_generate_messages_lisp.dir/build
+.PHONY : nodelet_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named nodelet_generate_messages_nodejs
+
+# Build rule for target.
+nodelet_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_nodejs
+.PHONY : nodelet_generate_messages_nodejs
+
+# fast build rule for target.
+nodelet_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/nodelet_generate_messages_nodejs.dir/build.make control/so3_control/CMakeFiles/nodelet_generate_messages_nodejs.dir/build
+.PHONY : nodelet_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named nodelet_generate_messages_py
+
+# Build rule for target.
+nodelet_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_py
+.PHONY : nodelet_generate_messages_py
+
+# fast build rule for target.
+nodelet_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/nodelet_generate_messages_py.dir/build.make control/so3_control/CMakeFiles/nodelet_generate_messages_py.dir/build
+.PHONY : nodelet_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named bond_generate_messages_cpp
+
+# Build rule for target.
+bond_generate_messages_cpp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_cpp
+.PHONY : bond_generate_messages_cpp
+
+# fast build rule for target.
+bond_generate_messages_cpp/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/bond_generate_messages_cpp.dir/build.make control/so3_control/CMakeFiles/bond_generate_messages_cpp.dir/build
+.PHONY : bond_generate_messages_cpp/fast
+
+#=============================================================================
+# Target rules for targets named bond_generate_messages_eus
+
+# Build rule for target.
+bond_generate_messages_eus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_eus
+.PHONY : bond_generate_messages_eus
+
+# fast build rule for target.
+bond_generate_messages_eus/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/bond_generate_messages_eus.dir/build.make control/so3_control/CMakeFiles/bond_generate_messages_eus.dir/build
+.PHONY : bond_generate_messages_eus/fast
+
+#=============================================================================
+# Target rules for targets named bond_generate_messages_lisp
+
+# Build rule for target.
+bond_generate_messages_lisp: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_lisp
+.PHONY : bond_generate_messages_lisp
+
+# fast build rule for target.
+bond_generate_messages_lisp/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/bond_generate_messages_lisp.dir/build.make control/so3_control/CMakeFiles/bond_generate_messages_lisp.dir/build
+.PHONY : bond_generate_messages_lisp/fast
+
+#=============================================================================
+# Target rules for targets named bond_generate_messages_nodejs
+
+# Build rule for target.
+bond_generate_messages_nodejs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_nodejs
+.PHONY : bond_generate_messages_nodejs
+
+# fast build rule for target.
+bond_generate_messages_nodejs/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/bond_generate_messages_nodejs.dir/build.make control/so3_control/CMakeFiles/bond_generate_messages_nodejs.dir/build
+.PHONY : bond_generate_messages_nodejs/fast
+
+#=============================================================================
+# Target rules for targets named bond_generate_messages_py
+
+# Build rule for target.
+bond_generate_messages_py: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_py
+.PHONY : bond_generate_messages_py
+
+# fast build rule for target.
+bond_generate_messages_py/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/bond_generate_messages_py.dir/build.make control/so3_control/CMakeFiles/bond_generate_messages_py.dir/build
+.PHONY : bond_generate_messages_py/fast
+
+#=============================================================================
+# Target rules for targets named SO3Control
+
+# Build rule for target.
+SO3Control: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 SO3Control
+.PHONY : SO3Control
+
+# fast build rule for target.
+SO3Control/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/SO3Control.dir/build.make control/so3_control/CMakeFiles/SO3Control.dir/build
+.PHONY : SO3Control/fast
+
+#=============================================================================
+# Target rules for targets named so3_control_nodelet
+
+# Build rule for target.
+so3_control_nodelet: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 so3_control_nodelet
+.PHONY : so3_control_nodelet
+
+# fast build rule for target.
+so3_control_nodelet/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/so3_control_nodelet.dir/build.make control/so3_control/CMakeFiles/so3_control_nodelet.dir/build
+.PHONY : so3_control_nodelet/fast
+
+#=============================================================================
+# Target rules for targets named control_example
+
+# Build rule for target.
+control_example: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control_example
+.PHONY : control_example
+
+# fast build rule for target.
+control_example/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/control_example.dir/build.make control/so3_control/CMakeFiles/control_example.dir/build
+.PHONY : control_example/fast
+
+#=============================================================================
+# Target rules for targets named network_control_node
+
+# Build rule for target.
+network_control_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 network_control_node
+.PHONY : network_control_node
+
+# fast build rule for target.
+network_control_node/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/network_control_node.dir/build.make control/so3_control/CMakeFiles/network_control_node.dir/build
+.PHONY : network_control_node/fast
+
+#=============================================================================
+# Target rules for targets named uav_utils-test
+
+# Build rule for target.
+uav_utils-test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 uav_utils-test
+.PHONY : uav_utils-test
+
+# fast build rule for target.
+uav_utils-test/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/uav_utils-test.dir/build.make control/utils/uav_utils/CMakeFiles/uav_utils-test.dir/build
+.PHONY : uav_utils-test/fast
+
+#=============================================================================
+# Target rules for targets named run_tests_uav_utils
+
+# Build rule for target.
+run_tests_uav_utils: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 run_tests_uav_utils
+.PHONY : run_tests_uav_utils
+
+# fast build rule for target.
+run_tests_uav_utils/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/run_tests_uav_utils.dir/build.make control/utils/uav_utils/CMakeFiles/run_tests_uav_utils.dir/build
+.PHONY : run_tests_uav_utils/fast
+
+#=============================================================================
+# Target rules for targets named _run_tests_uav_utils
+
+# Build rule for target.
+_run_tests_uav_utils: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _run_tests_uav_utils
+.PHONY : _run_tests_uav_utils
+
+# fast build rule for target.
+_run_tests_uav_utils/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/_run_tests_uav_utils.dir/build.make control/utils/uav_utils/CMakeFiles/_run_tests_uav_utils.dir/build
+.PHONY : _run_tests_uav_utils/fast
+
+#=============================================================================
+# Target rules for targets named run_tests_uav_utils_gtest
+
+# Build rule for target.
+run_tests_uav_utils_gtest: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 run_tests_uav_utils_gtest
+.PHONY : run_tests_uav_utils_gtest
+
+# fast build rule for target.
+run_tests_uav_utils_gtest/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/run_tests_uav_utils_gtest.dir/build.make control/utils/uav_utils/CMakeFiles/run_tests_uav_utils_gtest.dir/build
+.PHONY : run_tests_uav_utils_gtest/fast
+
+#=============================================================================
+# Target rules for targets named _run_tests_uav_utils_gtest
+
+# Build rule for target.
+_run_tests_uav_utils_gtest: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _run_tests_uav_utils_gtest
+.PHONY : _run_tests_uav_utils_gtest
+
+# fast build rule for target.
+_run_tests_uav_utils_gtest/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/_run_tests_uav_utils_gtest.dir/build.make control/utils/uav_utils/CMakeFiles/_run_tests_uav_utils_gtest.dir/build
+.PHONY : _run_tests_uav_utils_gtest/fast
+
+#=============================================================================
+# Target rules for targets named run_tests_uav_utils_gtest_uav_utils-test
+
+# Build rule for target.
+run_tests_uav_utils_gtest_uav_utils-test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 run_tests_uav_utils_gtest_uav_utils-test
+.PHONY : run_tests_uav_utils_gtest_uav_utils-test
+
+# fast build rule for target.
+run_tests_uav_utils_gtest_uav_utils-test/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/run_tests_uav_utils_gtest_uav_utils-test.dir/build.make control/utils/uav_utils/CMakeFiles/run_tests_uav_utils_gtest_uav_utils-test.dir/build
+.PHONY : run_tests_uav_utils_gtest_uav_utils-test/fast
+
+#=============================================================================
+# Target rules for targets named _run_tests_uav_utils_gtest_uav_utils-test
+
+# Build rule for target.
+_run_tests_uav_utils_gtest_uav_utils-test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _run_tests_uav_utils_gtest_uav_utils-test
+.PHONY : _run_tests_uav_utils_gtest_uav_utils-test
+
+# fast build rule for target.
+_run_tests_uav_utils_gtest_uav_utils-test/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/_run_tests_uav_utils_gtest_uav_utils-test.dir/build.make control/utils/uav_utils/CMakeFiles/_run_tests_uav_utils_gtest_uav_utils-test.dir/build
+.PHONY : _run_tests_uav_utils_gtest_uav_utils-test/fast
+
+#=============================================================================
+# Target rules for targets named clean_test_results_uav_utils
+
+# Build rule for target.
+clean_test_results_uav_utils: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 clean_test_results_uav_utils
+.PHONY : clean_test_results_uav_utils
+
+# fast build rule for target.
+clean_test_results_uav_utils/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/uav_utils/CMakeFiles/clean_test_results_uav_utils.dir/build.make control/utils/uav_utils/CMakeFiles/clean_test_results_uav_utils.dir/build
+.PHONY : clean_test_results_uav_utils/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_dynamics
+
+# Build rule for target.
+quadrotor_dynamics: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_dynamics
+.PHONY : quadrotor_dynamics
+
+# fast build rule for target.
+quadrotor_dynamics/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/build
+.PHONY : quadrotor_dynamics/fast
+
+#=============================================================================
+# Target rules for targets named quadrotor_simulator_so3
+
+# Build rule for target.
+quadrotor_simulator_so3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 quadrotor_simulator_so3
+.PHONY : quadrotor_simulator_so3
+
+# fast build rule for target.
+quadrotor_simulator_so3/fast:
+	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/build
+.PHONY : quadrotor_simulator_so3/fast
 
 #=============================================================================
 # Target rules for targets named gazebo_ros_gencfg
@@ -1472,136 +2330,6 @@ pcl_ros_gencfg/fast:
 .PHONY : pcl_ros_gencfg/fast
 
 #=============================================================================
-# Target rules for targets named nodelet_generate_messages_cpp
-
-# Build rule for target.
-nodelet_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_cpp
-.PHONY : nodelet_generate_messages_cpp
-
-# fast build rule for target.
-nodelet_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_cpp.dir/build
-.PHONY : nodelet_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named nodelet_generate_messages_eus
-
-# Build rule for target.
-nodelet_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_eus
-.PHONY : nodelet_generate_messages_eus
-
-# fast build rule for target.
-nodelet_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_eus.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_eus.dir/build
-.PHONY : nodelet_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named nodelet_generate_messages_lisp
-
-# Build rule for target.
-nodelet_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_lisp
-.PHONY : nodelet_generate_messages_lisp
-
-# fast build rule for target.
-nodelet_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_lisp.dir/build
-.PHONY : nodelet_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named nodelet_generate_messages_nodejs
-
-# Build rule for target.
-nodelet_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_nodejs
-.PHONY : nodelet_generate_messages_nodejs
-
-# fast build rule for target.
-nodelet_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_nodejs.dir/build
-.PHONY : nodelet_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named nodelet_generate_messages_py
-
-# Build rule for target.
-nodelet_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_generate_messages_py
-.PHONY : nodelet_generate_messages_py
-
-# fast build rule for target.
-nodelet_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_generate_messages_py.dir/build.make simulator/CMakeFiles/nodelet_generate_messages_py.dir/build
-.PHONY : nodelet_generate_messages_py/fast
-
-#=============================================================================
-# Target rules for targets named bond_generate_messages_cpp
-
-# Build rule for target.
-bond_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_cpp
-.PHONY : bond_generate_messages_cpp
-
-# fast build rule for target.
-bond_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_cpp.dir/build.make simulator/CMakeFiles/bond_generate_messages_cpp.dir/build
-.PHONY : bond_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named bond_generate_messages_eus
-
-# Build rule for target.
-bond_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_eus
-.PHONY : bond_generate_messages_eus
-
-# fast build rule for target.
-bond_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_eus.dir/build.make simulator/CMakeFiles/bond_generate_messages_eus.dir/build
-.PHONY : bond_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named bond_generate_messages_lisp
-
-# Build rule for target.
-bond_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_lisp
-.PHONY : bond_generate_messages_lisp
-
-# fast build rule for target.
-bond_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_lisp.dir/build.make simulator/CMakeFiles/bond_generate_messages_lisp.dir/build
-.PHONY : bond_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named bond_generate_messages_nodejs
-
-# Build rule for target.
-bond_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_nodejs
-.PHONY : bond_generate_messages_nodejs
-
-# fast build rule for target.
-bond_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/bond_generate_messages_nodejs.dir/build
-.PHONY : bond_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named bond_generate_messages_py
-
-# Build rule for target.
-bond_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bond_generate_messages_py
-.PHONY : bond_generate_messages_py
-
-# fast build rule for target.
-bond_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/bond_generate_messages_py.dir/build.make simulator/CMakeFiles/bond_generate_messages_py.dir/build
-.PHONY : bond_generate_messages_py/fast
-
-#=============================================================================
 # Target rules for targets named nodelet_topic_tools_gencfg
 
 # Build rule for target.
@@ -1732,6 +2460,27 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... _catkin_empty_exported_target"
+	@echo "... _mavros_msgs_generate_messages_check_deps_AttitudeTarget"
+	@echo "... _mavros_msgs_generate_messages_check_deps_CommandBool"
+	@echo "... _mavros_msgs_generate_messages_check_deps_SetMode"
+	@echo "... _mavros_msgs_generate_messages_check_deps_State"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_AuxCommand"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_Corrections"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_Gains"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_LQRTrajectory"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_Odometry"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_OutputData"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_PPROutputData"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_PositionCommand"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_SO3Command"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_Serial"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_StatusData"
+	@echo "... _quadrotor_msgs_generate_messages_check_deps_TRPYCommand"
+	@echo "... _run_tests_uav_utils"
+	@echo "... _run_tests_uav_utils_gtest"
+	@echo "... _run_tests_uav_utils_gtest_uav_utils-test"
 	@echo "... actionlib_generate_messages_cpp"
 	@echo "... actionlib_generate_messages_eus"
 	@echo "... actionlib_generate_messages_lisp"
@@ -1748,6 +2497,7 @@ help:
 	@echo "... bond_generate_messages_nodejs"
 	@echo "... bond_generate_messages_py"
 	@echo "... clean_test_results"
+	@echo "... clean_test_results_uav_utils"
 	@echo "... download_extra_data"
 	@echo "... doxygen"
 	@echo "... dynamic_reconfigure_gencfg"
@@ -1772,6 +2522,17 @@ help:
 	@echo "... map_msgs_generate_messages_lisp"
 	@echo "... map_msgs_generate_messages_nodejs"
 	@echo "... map_msgs_generate_messages_py"
+	@echo "... mavros_msgs_gencpp"
+	@echo "... mavros_msgs_generate_messages"
+	@echo "... mavros_msgs_generate_messages_cpp"
+	@echo "... mavros_msgs_generate_messages_eus"
+	@echo "... mavros_msgs_generate_messages_lisp"
+	@echo "... mavros_msgs_generate_messages_nodejs"
+	@echo "... mavros_msgs_generate_messages_py"
+	@echo "... mavros_msgs_geneus"
+	@echo "... mavros_msgs_genlisp"
+	@echo "... mavros_msgs_gennodejs"
+	@echo "... mavros_msgs_genpy"
 	@echo "... nav_msgs_generate_messages_cpp"
 	@echo "... nav_msgs_generate_messages_eus"
 	@echo "... nav_msgs_generate_messages_lisp"
@@ -1789,6 +2550,17 @@ help:
 	@echo "... pcl_msgs_generate_messages_nodejs"
 	@echo "... pcl_msgs_generate_messages_py"
 	@echo "... pcl_ros_gencfg"
+	@echo "... quadrotor_msgs_gencpp"
+	@echo "... quadrotor_msgs_generate_messages"
+	@echo "... quadrotor_msgs_generate_messages_cpp"
+	@echo "... quadrotor_msgs_generate_messages_eus"
+	@echo "... quadrotor_msgs_generate_messages_lisp"
+	@echo "... quadrotor_msgs_generate_messages_nodejs"
+	@echo "... quadrotor_msgs_generate_messages_py"
+	@echo "... quadrotor_msgs_geneus"
+	@echo "... quadrotor_msgs_genlisp"
+	@echo "... quadrotor_msgs_gennodejs"
+	@echo "... quadrotor_msgs_genpy"
 	@echo "... roscpp_generate_messages_cpp"
 	@echo "... roscpp_generate_messages_eus"
 	@echo "... roscpp_generate_messages_lisp"
@@ -1800,6 +2572,9 @@ help:
 	@echo "... rosgraph_msgs_generate_messages_nodejs"
 	@echo "... rosgraph_msgs_generate_messages_py"
 	@echo "... run_tests"
+	@echo "... run_tests_uav_utils"
+	@echo "... run_tests_uav_utils_gtest"
+	@echo "... run_tests_uav_utils_gtest_uav_utils-test"
 	@echo "... rviz_generate_messages_cpp"
 	@echo "... rviz_generate_messages_eus"
 	@echo "... rviz_generate_messages_lisp"
@@ -1846,10 +2621,19 @@ help:
 	@echo "... visualization_msgs_generate_messages_lisp"
 	@echo "... visualization_msgs_generate_messages_nodejs"
 	@echo "... visualization_msgs_generate_messages_py"
+	@echo "... SO3Control"
+	@echo "... control_example"
+	@echo "... decode_msgs"
+	@echo "... encode_msgs"
+	@echo "... network_control_node"
 	@echo "... plan_env"
 	@echo "... plan_search"
+	@echo "... quadrotor_dynamics"
+	@echo "... quadrotor_simulator_so3"
 	@echo "... simulator"
+	@echo "... so3_control_nodelet"
 	@echo "... test_1"
+	@echo "... uav_utils-test"
 .PHONY : help
 
 

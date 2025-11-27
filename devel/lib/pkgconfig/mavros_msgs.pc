@@ -1,0 +1,8 @@
+prefix=/home/arie/map_generator/devel
+
+Name: mavros_msgs
+Description: Description of mavros_msgs
+Version: 1.16.0
+Cflags: -I/home/arie/map_generator/devel/include -I/home/arie/map_generator/src/control/utils/mavros_msgs/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs message_runtime std_msgs

@@ -150,9 +150,14 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/arie/map_generator/build/control/cmake_install.cmake")
+  include("/home/arie/map_generator/build/control/utils/mavros_msgs/cmake_install.cmake")
+  include("/home/arie/map_generator/build/control/utils/quadrotor_msgs/cmake_install.cmake")
+  include("/home/arie/map_generator/build/control/utils/cmake_utils/cmake_install.cmake")
   include("/home/arie/map_generator/build/plan_env/cmake_install.cmake")
   include("/home/arie/map_generator/build/plan_search/cmake_install.cmake")
+  include("/home/arie/map_generator/build/control/so3_control/cmake_install.cmake")
+  include("/home/arie/map_generator/build/control/utils/uav_utils/cmake_install.cmake")
+  include("/home/arie/map_generator/build/control/so3_quadrotor_simulator/cmake_install.cmake")
   include("/home/arie/map_generator/build/simulator/cmake_install.cmake")
   include("/home/arie/map_generator/build/test/cmake_install.cmake")
 

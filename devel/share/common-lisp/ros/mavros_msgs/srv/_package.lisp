@@ -1,0 +1,15 @@
+(cl:defpackage mavros_msgs-srv
+  (:use )
+  (:export
+   "COMMANDBOOL"
+   "<COMMANDBOOL-REQUEST>"
+   "COMMANDBOOL-REQUEST"
+   "<COMMANDBOOL-RESPONSE>"
+   "COMMANDBOOL-RESPONSE"
+   "SETMODE"
+   "<SETMODE-REQUEST>"
+   "SETMODE-REQUEST"
+   "<SETMODE-RESPONSE>"
+   "SETMODE-RESPONSE"
+  ))
+

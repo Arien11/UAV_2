@@ -1,2 +1,2 @@
-control:plan_env:plan_search:simulator:test
+control/so3_control:control/so3_quadrotor_simulator:control/utils/cmake_utils:control/utils/mavros_msgs:control/utils/quadrotor_msgs:control/utils/uav_utils:plan_env:plan_search:simulator:test
 -DCATKIN_DEVEL_PREFIX=/home/arie/map_generator/devel -DCMAKE_INSTALL_PREFIX=/home/arie/map_generator/install -G Unix Makefiles
