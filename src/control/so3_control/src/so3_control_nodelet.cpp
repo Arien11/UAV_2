@@ -91,8 +91,8 @@ SO3ControlNodelet::publishSO3Command(void)
   so3_command->orientation.w   = orientation.w();
   for (int i = 0; i < 3; i++) // 姿态控制器的增益参数
   {
-    so3_command->kR[i]  = kR_[i];
-    so3_command->kOm[i] = kOm_[i];
+    so3_command->kR[i]  = kR_[i];     // 旋转矩阵的增益参数
+    so3_command->kOm[i] = kOm_[i];    // 角速度的增益参数
   }
   so3_command->aux.current_yaw          = current_yaw_;
   so3_command->aux.kf_correction        = corrections_[0];

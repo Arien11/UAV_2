@@ -34,6 +34,20 @@ SO3Control::setVelocity(const Eigen::Vector3d& velocity)
   vel_ = velocity;
 }
 
+
+
+/**
+ * @brief 计算SO3控制器的控制输出，其中包括推力和姿态
+ * 该函数根据输入的期望位置、速度、加速度和偏航角度，计算出所需的推力和姿态控制输出。
+ * 
+ * @param des_pos 世界坐标系下的期望位置 [x, y, z] 
+ * @param des_vel 世界坐标系下的期望速度 [vx, vy, vz] 
+ * @param des_acc 世界坐标系下的期望加速度 [ax, ay, az] 
+ * @param des_yaw 期望偏航角度（弧度）
+ * @param des_yaw_dot 期望偏航角速度（未使用）
+ * @param kx 位置反馈增益 [kx_x, kx_y, kx_z] 
+ * @param kv 速度反馈增益 [kv_x, kv_y, kv_z] 
+ */
 void
 SO3Control::calculateControl(const Eigen::Vector3d& des_pos,
                              const Eigen::Vector3d& des_vel,

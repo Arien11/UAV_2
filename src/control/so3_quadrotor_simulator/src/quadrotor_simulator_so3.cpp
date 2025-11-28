@@ -47,27 +47,30 @@ void odomToMesh(const nav_msgs::Odometry& odom_msg,
 static Control
 getControl(const QuadrotorSimulator::Quadrotor& quad, const Command& cmd)
 {
-  const double _kf = quad.getPropellerThrustCoefficient();   // N/(rpm)^2  转子增益参数
-  const double _km = quad.getPropellerMomentCoefficient();   // Nm/(rpm)^2 力矩增益参数
+  const double _kf = quad.getPropellerThrustCoefficient();            // N/(rpm)^2  转子增益参数
+  const double _km = quad.getPropellerMomentCoefficient();            // Nm/(rpm)^2 力矩增益参数
   const double kf  = _kf - cmd.corrections[0];
   const double km  = _km / _kf * kf;
 
-  const double          d       = quad.getArmLength();
-  const Eigen::Matrix3f J       = quad.getInertia().cast<float>();
-  const float           I[3][3] = { { J(0, 0), J(0, 1), J(0, 2) },
+  const double          d       = quad.getArmLength();                // 四旋翼飞行器臂长
+  const Eigen::Matrix3f J       = quad.getInertia().cast<float>();    // 四旋翼飞行器惯性矩阵
+  const float           I[3][3] = { { J(0, 0), J(0, 1), J(0, 2) },    
                           { J(1, 0), J(1, 1), J(1, 2) },
                           { J(2, 0), J(2, 1), J(2, 2) } };
-  const QuadrotorSimulator::Quadrotor::State state = quad.getState();
+  const QuadrotorSimulator::Quadrotor::State state = quad.getState(); // 获取当前四旋翼飞行器状态
 
+  // =============== 姿态误差计算 =============== //
   // Rotation, may use external yaw
   Eigen::Vector3d _ypr = uav_utils::R_to_ypr(state.R);
   Eigen::Vector3d ypr  = _ypr;
   if (cmd.use_external_yaw)
     ypr[0] = cmd.current_yaw;
+  // ---- 期望旋转矩阵R计算(欧拉角转旋转矩阵) ---- //
   Eigen::Matrix3d R;
+  // z轴转了ypr[0](yaw)度，y轴转了ypr[1](pitch)度，x轴转了ypr[2](roll)度
   R = Eigen::AngleAxisd(ypr[0], Eigen::Vector3d::UnitZ()) *
       Eigen::AngleAxisd(ypr[1], Eigen::Vector3d::UnitY()) *
-      Eigen::AngleAxisd(ypr[2], Eigen::Vector3d::UnitX());
+      Eigen::AngleAxisd(ypr[2], Eigen::Vector3d::UnitX());          
   float R11 = R(0, 0);
   float R12 = R(0, 1);
   float R13 = R(0, 2);
@@ -92,8 +95,10 @@ getControl(const QuadrotorSimulator::Quadrotor& quad, const Command& cmd)
   float Om2 = state.omega(1);
   float Om3 = state.omega(2);
 
+  // ---- 期望旋转矩阵Rd计算(四元数转旋转矩阵) ---- //
+  // 四元数(w² + x² + y² + z²) = 1
   float Rd11 =
-    cmd.qw * cmd.qw + cmd.qx * cmd.qx - cmd.qy * cmd.qy - cmd.qz * cmd.qz;
+    cmd.qw * cmd.qw + cmd.qx * cmd.qx - cmd.qy * cmd.qy - cmd.qz * cmd.qz;  //  (w² + x² + y² + z²) - 2*(y² + z²) = 1 - 2*(y² + z²) = w² + x² - y² - z²
   float Rd12 = 2 * (cmd.qx * cmd.qy - cmd.qw * cmd.qz);
   float Rd13 = 2 * (cmd.qx * cmd.qz + cmd.qw * cmd.qy);
   float Rd21 = 2 * (cmd.qx * cmd.qy + cmd.qw * cmd.qz);
@@ -113,17 +118,21 @@ getControl(const QuadrotorSimulator::Quadrotor& quad, const Command& cmd)
   if (Psi < 1.0f) // Position control stability guaranteed only when Psi < 1
     force = cmd.force[0] * R13 + cmd.force[1] * R23 + cmd.force[2] * R33;
 
+  // ---- 姿态误差计算 ---- //
+  // eR = 0.5 * vee(R^T * Rd - Rd^T * R)
   float eR1 = 0.5f * (R12 * Rd13 - R13 * Rd12 + R22 * Rd23 - R23 * Rd22 +
                       R32 * Rd33 - R33 * Rd32);
   float eR2 = 0.5f * (R13 * Rd11 - R11 * Rd13 - R21 * Rd23 + R23 * Rd21 -
                       R31 * Rd33 + R33 * Rd31);
   float eR3 = 0.5f * (R11 * Rd12 - R12 * Rd11 + R21 * Rd22 - R22 * Rd21 +
                       R31 * Rd32 - R32 * Rd31);
-
+  
+  // ---- 角速度误差计算(期望角速度是0, 期望四旋翼保持稳定，不旋转） ---- //
   float eOm1 = Om1;
   float eOm2 = Om2;
   float eOm3 = Om3;
 
+  // ---- 科里奥利力补偿项 ---- //
   float in1 = Om2 * (I[2][0] * Om1 + I[2][1] * Om2 + I[2][2] * Om3) -
               Om3 * (I[1][0] * Om1 + I[1][1] * Om2 + I[1][2] * Om3);
   float in2 = Om3 * (I[0][0] * Om1 + I[0][1] * Om2 + I[0][2] * Om3) -
@@ -144,10 +153,15 @@ getControl(const QuadrotorSimulator::Quadrotor& quad, const Command& cmd)
     float muR3 = -deltaR*deltaR * eA3 / (deltaR * neA + epsilonR);
     // Robust Control --------------------------------------------
   */
+   
+  // ---- 控制输入计算 ---- //
+  // [u2, u3, u4]^T = -K_R * eR - K_Om * eOm + in
   float M1 = -cmd.kR[0] * eR1 - cmd.kOm[0] * eOm1 + in1; // - I[0][0]*muR1;
   float M2 = -cmd.kR[1] * eR2 - cmd.kOm[1] * eOm2 + in2; // - I[1][1]*muR2;
   float M3 = -cmd.kR[2] * eR3 - cmd.kOm[2] * eOm3 + in3; // - I[2][2]*muR3;
 
+
+  // ===============  最终输出转子转速 =============== //
   float w_sq[4];
   w_sq[0] = force / (4 * kf) - M2 / (2 * d * kf) + M3 / (4 * km);
   w_sq[1] = force / (4 * kf) + M2 / (2 * d * kf) + M3 / (4 * km);
@@ -166,7 +180,7 @@ getControl(const QuadrotorSimulator::Quadrotor& quad, const Command& cmd)
 }
 
 static void
-cmd_callback(const quadrotor_msgs::SO3Command::ConstPtr& cmd)
+cmd_callback(const quadrotor_msgs::SO3Command::ConstPtr& cmd)     // 由SO3控制器发布的数据
 {
   command.force[0]         = cmd->force.x;
   command.force[1]         = cmd->force.y;
