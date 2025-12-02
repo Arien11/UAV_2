@@ -150,6 +150,14 @@ Eigen::Vector3d NetworkControl::publishHoverSO3Command(Eigen::Vector3d des_pos, 
     return att_acc;
 }
 
+
+/**
+* @brief 加速度直接转推力force和旋转角度R
+* @param ref_acc
+* @param ref_yaw
+* @param quat_des  期望旋转四元数
+* @param force_des 期望推力向量
+*/
 void NetworkControl::get_Q_from_ACC(const Eigen::Vector3d &ref_acc, double ref_yaw, Eigen::Quaterniond &quat_des, Eigen::Vector3d &force_des)
 {
     Eigen::Vector3d force_ = mass_ * ONE_G * Eigen::Vector3d(0, 0, 1);
@@ -238,7 +246,7 @@ void NetworkControl::network_cmd_callback(const quadrotor_msgs::PositionCommand:
         return;
 
     position_cmd_init_ = true;
-
+    // 网络输出的期望加速度
     Eigen::Vector3d des_acc = Eigen::Vector3d(cmd->acceleration.x, cmd->acceleration.y, cmd->acceleration.z);
     limite_acc(des_acc);
 
@@ -248,6 +256,8 @@ void NetworkControl::network_cmd_callback(const quadrotor_msgs::PositionCommand:
     // ROS_INFO_THROTTLE(0.5, "dis_acc: %.3f, %.3f, %.3f", dis_acc_.x(), dis_acc_.y(), dis_acc_.z());
     // std::cout << "dis_acc: " << dis_acc_.transpose() << std::endl;
 
+    // 悬停控制使用SO3控制, 其他轨迹控制使用网络控制
+    // 两种控制器的输出均为姿态和推力, 差别仅在于输入不同,SO3是位置速度的期望值和期望yaw,而网络控制是加速度的期望值和期望yaw
     Eigen::Vector3d att_acc;
     if (cmd->trajectory_flag == quadrotor_msgs::PositionCommand::TRAJECTORY_STATUS_READY)
     {    

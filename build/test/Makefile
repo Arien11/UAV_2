@@ -199,6 +199,20 @@ test_1/fast:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/build
 .PHONY : test_1/fast
 
+# Convenience name for target.
+test/CMakeFiles/test_2.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test/CMakeFiles/test_2.dir/rule
+.PHONY : test/CMakeFiles/test_2.dir/rule
+
+# Convenience name for target.
+test_2: test/CMakeFiles/test_2.dir/rule
+.PHONY : test_2
+
+# fast build rule for target.
+test_2/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/build
+.PHONY : test_2/fast
+
 src/test_1.o: src/test_1.cpp.o
 .PHONY : src/test_1.o
 
@@ -223,6 +237,30 @@ src/test_1.cpp.s:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/src/test_1.cpp.s
 .PHONY : src/test_1.cpp.s
 
+src/test_2.o: src/test_2.cpp.o
+.PHONY : src/test_2.o
+
+# target to build an object file
+src/test_2.cpp.o:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/src/test_2.cpp.o
+.PHONY : src/test_2.cpp.o
+
+src/test_2.i: src/test_2.cpp.i
+.PHONY : src/test_2.i
+
+# target to preprocess a source file
+src/test_2.cpp.i:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/src/test_2.cpp.i
+.PHONY : src/test_2.cpp.i
+
+src/test_2.s: src/test_2.cpp.s
+.PHONY : src/test_2.s
+
+# target to generate assembly for a file
+src/test_2.cpp.s:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/src/test_2.cpp.s
+.PHONY : src/test_2.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -238,9 +276,13 @@ help:
 	@echo "... test"
 	@echo "... _catkin_empty_exported_target"
 	@echo "... test_1"
+	@echo "... test_2"
 	@echo "... src/test_1.o"
 	@echo "... src/test_1.i"
 	@echo "... src/test_1.s"
+	@echo "... src/test_2.o"
+	@echo "... src/test_2.i"
+	@echo "... src/test_2.s"
 .PHONY : help
 
 

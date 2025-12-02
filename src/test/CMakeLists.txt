@@ -19,11 +19,15 @@ find_package(catkin REQUIRED COMPONENTS
   plan_env
   plan_search
   simulator
+  quadrotor_msgs
+  uav_utils
+  cmake_utils
 )
 
 ## System dependencies are found with CMake's conventions
 # find_package(Boost REQUIRED COMPONENTS system)
-
+find_package(Eigen3 REQUIRED)
+find_package(Armadillo REQUIRED)
 
 ## Uncomment this if the package has a setup.py. This macro ensures
 ## modules and global scripts declared therein get installed
@@ -126,6 +130,9 @@ catkin_package(
 include_directories(
   include
   ${catkin_INCLUDE_DIRS}
+  ${EIGEN3_INCLUDE_DIR}
+  ${ARMADILLO_INCLUDE_DIRS}
+  ${CMAKE_CURRENT_SOURCE_DIR}/include/ode
 )
 
 ## Declare a C++ library
@@ -145,8 +152,18 @@ include_directories(
 add_executable(test_1 
   src/test_1.cpp
 )
+add_executable(test_2 
+  src/test_2.cpp
+)
 
 target_link_libraries(test_1
+  ${catkin_LIBRARIES}
+  plan_search
+  plan_env
+  simulator
+)
+
+target_link_libraries(test_2
   ${catkin_LIBRARIES}
   plan_search
   plan_env

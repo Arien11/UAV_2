@@ -17,6 +17,7 @@
                 "${workspaceFolder}/src/control/utils/mavros_msgs/include/**",
                 "${workspaceFolder}/src/control/utils/quadrotor_msgs/include/**",
                 "${workspaceFolder}/src/control/utils/uav_utils/include/**",
+                "${workspaceFolder}/src/control/utils/pose_utils/include/**",
                 "${workspaceFolder}/devel/include/**",
             ],
             "name": "ROS",

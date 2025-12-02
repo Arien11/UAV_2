@@ -68,6 +68,8 @@ all: control/utils/quadrotor_msgs/all
 all: control/utils/cmake_utils/all
 all: plan_env/all
 all: plan_search/all
+all: control/utils/pose_utils/all
+all: control/odom_visualization/all
 all: control/so3_control/all
 all: control/utils/uav_utils/all
 all: control/so3_quadrotor_simulator/all
@@ -81,6 +83,8 @@ codegen: control/utils/quadrotor_msgs/codegen
 codegen: control/utils/cmake_utils/codegen
 codegen: plan_env/codegen
 codegen: plan_search/codegen
+codegen: control/utils/pose_utils/codegen
+codegen: control/odom_visualization/codegen
 codegen: control/so3_control/codegen
 codegen: control/utils/uav_utils/codegen
 codegen: control/so3_quadrotor_simulator/codegen
@@ -94,6 +98,8 @@ preinstall: control/utils/quadrotor_msgs/preinstall
 preinstall: control/utils/cmake_utils/preinstall
 preinstall: plan_env/preinstall
 preinstall: plan_search/preinstall
+preinstall: control/utils/pose_utils/preinstall
+preinstall: control/odom_visualization/preinstall
 preinstall: control/so3_control/preinstall
 preinstall: control/utils/uav_utils/preinstall
 preinstall: control/so3_quadrotor_simulator/preinstall
@@ -112,12 +118,33 @@ clean: control/utils/quadrotor_msgs/clean
 clean: control/utils/cmake_utils/clean
 clean: plan_env/clean
 clean: plan_search/clean
+clean: control/utils/pose_utils/clean
+clean: control/odom_visualization/clean
 clean: control/so3_control/clean
 clean: control/utils/uav_utils/clean
 clean: control/so3_quadrotor_simulator/clean
 clean: simulator/clean
 clean: test/clean
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory control/odom_visualization
+
+# Recursive "all" directory target.
+control/odom_visualization/all: control/odom_visualization/CMakeFiles/odom_visualization.dir/all
+.PHONY : control/odom_visualization/all
+
+# Recursive "codegen" directory target.
+control/odom_visualization/codegen: control/odom_visualization/CMakeFiles/odom_visualization.dir/codegen
+.PHONY : control/odom_visualization/codegen
+
+# Recursive "preinstall" directory target.
+control/odom_visualization/preinstall:
+.PHONY : control/odom_visualization/preinstall
+
+# Recursive "clean" directory target.
+control/odom_visualization/clean: control/odom_visualization/CMakeFiles/odom_visualization.dir/clean
+.PHONY : control/odom_visualization/clean
 
 #=============================================================================
 # Directory level rules for directory control/so3_control
@@ -240,6 +267,25 @@ control/utils/mavros_msgs/clean: control/utils/mavros_msgs/CMakeFiles/mavros_msg
 control/utils/mavros_msgs/clean: control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/clean
 control/utils/mavros_msgs/clean: control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genpy.dir/clean
 .PHONY : control/utils/mavros_msgs/clean
+
+#=============================================================================
+# Directory level rules for directory control/utils/pose_utils
+
+# Recursive "all" directory target.
+control/utils/pose_utils/all: control/utils/pose_utils/CMakeFiles/pose_utils.dir/all
+.PHONY : control/utils/pose_utils/all
+
+# Recursive "codegen" directory target.
+control/utils/pose_utils/codegen: control/utils/pose_utils/CMakeFiles/pose_utils.dir/codegen
+.PHONY : control/utils/pose_utils/codegen
+
+# Recursive "preinstall" directory target.
+control/utils/pose_utils/preinstall:
+.PHONY : control/utils/pose_utils/preinstall
+
+# Recursive "clean" directory target.
+control/utils/pose_utils/clean: control/utils/pose_utils/CMakeFiles/pose_utils.dir/clean
+.PHONY : control/utils/pose_utils/clean
 
 #=============================================================================
 # Directory level rules for directory control/utils/quadrotor_msgs
@@ -467,10 +513,12 @@ simulator/clean: simulator/CMakeFiles/simulator.dir/clean
 
 # Recursive "all" directory target.
 test/all: test/CMakeFiles/test_1.dir/all
+test/all: test/CMakeFiles/test_2.dir/all
 .PHONY : test/all
 
 # Recursive "codegen" directory target.
 test/codegen: test/CMakeFiles/test_1.dir/codegen
+test/codegen: test/CMakeFiles/test_2.dir/codegen
 .PHONY : test/codegen
 
 # Recursive "preinstall" directory target.
@@ -480,6 +528,7 @@ test/preinstall:
 # Recursive "clean" directory target.
 test/clean: test/CMakeFiles/_catkin_empty_exported_target.dir/clean
 test/clean: test/CMakeFiles/test_1.dir/clean
+test/clean: test/CMakeFiles/test_2.dir/clean
 .PHONY : test/clean
 
 #=============================================================================
@@ -978,7 +1027,7 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages.dir/all: cont
 
 # Build rule for subdir invocation for target.
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 19
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 18
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages.dir/rule
@@ -1290,12 +1339,12 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all:
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=14,15,16,17 "Built target mavros_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=14,15,16 "Built target mavros_msgs_generate_messages_lisp"
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
 
 # Build rule for subdir invocation for target.
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 3
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/rule
@@ -1312,7 +1361,7 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/code
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/codegen: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_CommandBool.dir/all
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/codegen: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=14,15,16,17 "Finished codegen for target mavros_msgs_generate_messages_lisp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=14,15,16 "Finished codegen for target mavros_msgs_generate_messages_lisp"
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_lisp.dir/codegen
 
 # clean rule for target.
@@ -1332,7 +1381,7 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genlisp.dir/all: control/utils/
 
 # Build rule for subdir invocation for target.
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genlisp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 3
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genlisp.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_genlisp.dir/rule
@@ -1364,7 +1413,7 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/al
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=18,19,20 "Built target mavros_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=17,18,19 "Built target mavros_msgs_generate_messages_nodejs"
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/all
 
 # Build rule for subdir invocation for target.
@@ -1386,7 +1435,7 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/co
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/codegen: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_CommandBool.dir/all
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/codegen: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=18,19,20 "Finished codegen for target mavros_msgs_generate_messages_nodejs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=17,18,19 "Finished codegen for target mavros_msgs_generate_messages_nodejs"
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/codegen
 
 # clean rule for target.
@@ -1438,7 +1487,7 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/all: c
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/all: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=21,22,23,24,25 "Built target mavros_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=20,21,22,23,24 "Built target mavros_msgs_generate_messages_py"
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
@@ -1460,7 +1509,7 @@ control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/codege
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/codegen: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_CommandBool.dir/all
 control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/codegen: control/utils/mavros_msgs/CMakeFiles/_mavros_msgs_generate_messages_check_deps_SetMode.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/build.make control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=21,22,23,24,25 "Finished codegen for target mavros_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=20,21,22,23,24 "Finished codegen for target mavros_msgs_generate_messages_py"
 .PHONY : control/utils/mavros_msgs/CMakeFiles/mavros_msgs_generate_messages_py.dir/codegen
 
 # clean rule for target.
@@ -2156,7 +2205,7 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages.dir/all
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 59
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 56
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages.dir/rule
@@ -2650,12 +2699,12 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/all: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=33,34,35,36,37,38,39,40,41,42,43 "Built target quadrotor_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=35,36,37,38,39,40,41,42,43,44 "Built target quadrotor_msgs_generate_messages_cpp"
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/all
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 11
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 10
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/rule
@@ -2682,7 +2731,7 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/codegen: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_LQRTrajectory.dir/all
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/codegen: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=33,34,35,36,37,38,39,40,41,42,43 "Finished codegen for target quadrotor_msgs_generate_messages_cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=35,36,37,38,39,40,41,42,43,44 "Finished codegen for target quadrotor_msgs_generate_messages_cpp"
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp.dir/codegen
 
 # clean rule for target.
@@ -2702,7 +2751,7 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gencpp.dir/all: control/u
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gencpp.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 11
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 10
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gencpp.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_gencpp.dir/rule
@@ -2744,12 +2793,12 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/all: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=44,45,46,47,48,49,50,51,52,53,54,55,56 "Built target quadrotor_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=45,46,47,48,49,50,51,52,53,54,55,56 "Built target quadrotor_msgs_generate_messages_eus"
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/all
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/rule
@@ -2776,7 +2825,7 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/codegen: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_LQRTrajectory.dir/all
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/codegen: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=44,45,46,47,48,49,50,51,52,53,54,55,56 "Finished codegen for target quadrotor_msgs_generate_messages_eus"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=45,46,47,48,49,50,51,52,53,54,55,56 "Finished codegen for target quadrotor_msgs_generate_messages_eus"
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_eus.dir/codegen
 
 # clean rule for target.
@@ -2796,7 +2845,7 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_geneus.dir/all: control/u
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_geneus.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_geneus.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_geneus.dir/rule
@@ -3026,12 +3075,12 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/all: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=79,80,81,82,83,84,85,86,87,88,89,90,91 "Built target quadrotor_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=79,80,81,82,83,84,85,86,87,88,89,90 "Built target quadrotor_msgs_generate_messages_py"
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/all
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/rule
@@ -3058,7 +3107,7 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/codegen: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_LQRTrajectory.dir/all
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/codegen: control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SetTakeoffLand.dir/all
 	$(MAKE) $(MAKESILENT) -f control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/build.make control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=79,80,81,82,83,84,85,86,87,88,89,90,91 "Finished codegen for target quadrotor_msgs_generate_messages_py"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=79,80,81,82,83,84,85,86,87,88,89,90 "Finished codegen for target quadrotor_msgs_generate_messages_py"
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_py.dir/codegen
 
 # clean rule for target.
@@ -3078,7 +3127,7 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genpy.dir/all: control/ut
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genpy.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genpy.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_genpy.dir/rule
@@ -3110,7 +3159,7 @@ control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/all: control/utils/quadr
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 12
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/rule
@@ -3142,7 +3191,7 @@ control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/all: control/utils/quadr
 
 # Build rule for subdir invocation for target.
 control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/rule
@@ -4481,12 +4530,12 @@ plan_env/CMakeFiles/plan_env.dir/clean:
 plan_search/CMakeFiles/plan_search.dir/all: plan_env/CMakeFiles/plan_env.dir/all
 	$(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/depend
 	$(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=30 "Built target plan_search"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=30,31 "Built target plan_search"
 .PHONY : plan_search/CMakeFiles/plan_search.dir/all
 
 # Build rule for subdir invocation for target.
 plan_search/CMakeFiles/plan_search.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/plan_search.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : plan_search/CMakeFiles/plan_search.dir/rule
@@ -4498,13 +4547,79 @@ plan_search: plan_search/CMakeFiles/plan_search.dir/rule
 # codegen rule for target.
 plan_search/CMakeFiles/plan_search.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=30 "Finished codegen for target plan_search"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=30,31 "Finished codegen for target plan_search"
 .PHONY : plan_search/CMakeFiles/plan_search.dir/codegen
 
 # clean rule for target.
 plan_search/CMakeFiles/plan_search.dir/clean:
 	$(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/clean
 .PHONY : plan_search/CMakeFiles/plan_search.dir/clean
+
+#=============================================================================
+# Target rules for target control/utils/pose_utils/CMakeFiles/pose_utils.dir
+
+# All Build rule for target.
+control/utils/pose_utils/CMakeFiles/pose_utils.dir/all:
+	$(MAKE) $(MAKESILENT) -f control/utils/pose_utils/CMakeFiles/pose_utils.dir/build.make control/utils/pose_utils/CMakeFiles/pose_utils.dir/depend
+	$(MAKE) $(MAKESILENT) -f control/utils/pose_utils/CMakeFiles/pose_utils.dir/build.make control/utils/pose_utils/CMakeFiles/pose_utils.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=32 "Built target pose_utils"
+.PHONY : control/utils/pose_utils/CMakeFiles/pose_utils.dir/all
+
+# Build rule for subdir invocation for target.
+control/utils/pose_utils/CMakeFiles/pose_utils.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/pose_utils/CMakeFiles/pose_utils.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
+.PHONY : control/utils/pose_utils/CMakeFiles/pose_utils.dir/rule
+
+# Convenience name for target.
+pose_utils: control/utils/pose_utils/CMakeFiles/pose_utils.dir/rule
+.PHONY : pose_utils
+
+# codegen rule for target.
+control/utils/pose_utils/CMakeFiles/pose_utils.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f control/utils/pose_utils/CMakeFiles/pose_utils.dir/build.make control/utils/pose_utils/CMakeFiles/pose_utils.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=32 "Finished codegen for target pose_utils"
+.PHONY : control/utils/pose_utils/CMakeFiles/pose_utils.dir/codegen
+
+# clean rule for target.
+control/utils/pose_utils/CMakeFiles/pose_utils.dir/clean:
+	$(MAKE) $(MAKESILENT) -f control/utils/pose_utils/CMakeFiles/pose_utils.dir/build.make control/utils/pose_utils/CMakeFiles/pose_utils.dir/clean
+.PHONY : control/utils/pose_utils/CMakeFiles/pose_utils.dir/clean
+
+#=============================================================================
+# Target rules for target control/odom_visualization/CMakeFiles/odom_visualization.dir
+
+# All Build rule for target.
+control/odom_visualization/CMakeFiles/odom_visualization.dir/all: control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/all
+control/odom_visualization/CMakeFiles/odom_visualization.dir/all: control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/all
+control/odom_visualization/CMakeFiles/odom_visualization.dir/all: control/utils/pose_utils/CMakeFiles/pose_utils.dir/all
+	$(MAKE) $(MAKESILENT) -f control/odom_visualization/CMakeFiles/odom_visualization.dir/build.make control/odom_visualization/CMakeFiles/odom_visualization.dir/depend
+	$(MAKE) $(MAKESILENT) -f control/odom_visualization/CMakeFiles/odom_visualization.dir/build.make control/odom_visualization/CMakeFiles/odom_visualization.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=27 "Built target odom_visualization"
+.PHONY : control/odom_visualization/CMakeFiles/odom_visualization.dir/all
+
+# Build rule for subdir invocation for target.
+control/odom_visualization/CMakeFiles/odom_visualization.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 15
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/odom_visualization/CMakeFiles/odom_visualization.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
+.PHONY : control/odom_visualization/CMakeFiles/odom_visualization.dir/rule
+
+# Convenience name for target.
+odom_visualization: control/odom_visualization/CMakeFiles/odom_visualization.dir/rule
+.PHONY : odom_visualization
+
+# codegen rule for target.
+control/odom_visualization/CMakeFiles/odom_visualization.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f control/odom_visualization/CMakeFiles/odom_visualization.dir/build.make control/odom_visualization/CMakeFiles/odom_visualization.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=27 "Finished codegen for target odom_visualization"
+.PHONY : control/odom_visualization/CMakeFiles/odom_visualization.dir/codegen
+
+# clean rule for target.
+control/odom_visualization/CMakeFiles/odom_visualization.dir/clean:
+	$(MAKE) $(MAKESILENT) -f control/odom_visualization/CMakeFiles/odom_visualization.dir/build.make control/odom_visualization/CMakeFiles/odom_visualization.dir/clean
+.PHONY : control/odom_visualization/CMakeFiles/odom_visualization.dir/clean
 
 #=============================================================================
 # Target rules for target control/so3_control/CMakeFiles/nodelet_generate_messages_cpp.dir
@@ -4867,7 +4982,7 @@ control/so3_control/CMakeFiles/so3_control_nodelet.dir/all: control/utils/quadro
 control/so3_control/CMakeFiles/so3_control_nodelet.dir/all: control/so3_control/CMakeFiles/SO3Control.dir/all
 	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/so3_control_nodelet.dir/build.make control/so3_control/CMakeFiles/so3_control_nodelet.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/so3_control_nodelet.dir/build.make control/so3_control/CMakeFiles/so3_control_nodelet.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=96 "Built target so3_control_nodelet"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=94,95 "Built target so3_control_nodelet"
 .PHONY : control/so3_control/CMakeFiles/so3_control_nodelet.dir/all
 
 # Build rule for subdir invocation for target.
@@ -4884,7 +4999,7 @@ so3_control_nodelet: control/so3_control/CMakeFiles/so3_control_nodelet.dir/rule
 # codegen rule for target.
 control/so3_control/CMakeFiles/so3_control_nodelet.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/so3_control_nodelet.dir/build.make control/so3_control/CMakeFiles/so3_control_nodelet.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=96 "Finished codegen for target so3_control_nodelet"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=94,95 "Finished codegen for target so3_control_nodelet"
 .PHONY : control/so3_control/CMakeFiles/so3_control_nodelet.dir/codegen
 
 # clean rule for target.
@@ -4905,7 +5020,7 @@ control/so3_control/CMakeFiles/control_example.dir/all: control/utils/quadrotor_
 
 # Build rule for subdir invocation for target.
 control/so3_control/CMakeFiles/control_example.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 16
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 15
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/so3_control/CMakeFiles/control_example.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/so3_control/CMakeFiles/control_example.dir/rule
@@ -4934,12 +5049,12 @@ control/so3_control/CMakeFiles/network_control_node.dir/all: control/utils/quadr
 control/so3_control/CMakeFiles/network_control_node.dir/all: control/so3_control/CMakeFiles/SO3Control.dir/all
 	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/network_control_node.dir/build.make control/so3_control/CMakeFiles/network_control_node.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/network_control_node.dir/build.make control/so3_control/CMakeFiles/network_control_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=26,27 "Built target network_control_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=25,26 "Built target network_control_node"
 .PHONY : control/so3_control/CMakeFiles/network_control_node.dir/all
 
 # Build rule for subdir invocation for target.
 control/so3_control/CMakeFiles/network_control_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 17
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 16
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/so3_control/CMakeFiles/network_control_node.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/so3_control/CMakeFiles/network_control_node.dir/rule
@@ -4951,7 +5066,7 @@ network_control_node: control/so3_control/CMakeFiles/network_control_node.dir/ru
 # codegen rule for target.
 control/so3_control/CMakeFiles/network_control_node.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f control/so3_control/CMakeFiles/network_control_node.dir/build.make control/so3_control/CMakeFiles/network_control_node.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=26,27 "Finished codegen for target network_control_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=25,26 "Finished codegen for target network_control_node"
 .PHONY : control/so3_control/CMakeFiles/network_control_node.dir/codegen
 
 # clean rule for target.
@@ -5226,7 +5341,7 @@ control/utils/uav_utils/CMakeFiles/clean_test_results_uav_utils.dir/clean:
 control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/all:
 	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=31,32 "Built target quadrotor_dynamics"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=33,34 "Built target quadrotor_dynamics"
 .PHONY : control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/all
 
 # Build rule for subdir invocation for target.
@@ -5243,7 +5358,7 @@ quadrotor_dynamics: control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamic
 # codegen rule for target.
 control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=31,32 "Finished codegen for target quadrotor_dynamics"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=33,34 "Finished codegen for target quadrotor_dynamics"
 .PHONY : control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/codegen
 
 # clean rule for target.
@@ -5260,12 +5375,12 @@ control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/all: cont
 control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/all: control/so3_quadrotor_simulator/CMakeFiles/quadrotor_dynamics.dir/all
 	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/depend
 	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=92,93 "Built target quadrotor_simulator_so3"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=91,92 "Built target quadrotor_simulator_so3"
 .PHONY : control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/all
 
 # Build rule for subdir invocation for target.
 control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 18
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 17
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/rule
@@ -5277,7 +5392,7 @@ quadrotor_simulator_so3: control/so3_quadrotor_simulator/CMakeFiles/quadrotor_si
 # codegen rule for target.
 control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/build.make control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=92,93 "Finished codegen for target quadrotor_simulator_so3"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=91,92 "Finished codegen for target quadrotor_simulator_so3"
 .PHONY : control/so3_quadrotor_simulator/CMakeFiles/quadrotor_simulator_so3.dir/codegen
 
 # clean rule for target.
@@ -6220,12 +6335,12 @@ simulator/CMakeFiles/topic_tools_generate_messages_py.dir/clean:
 simulator/CMakeFiles/simulator.dir/all:
 	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/depend
 	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=94,95 "Built target simulator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=93 "Built target simulator"
 .PHONY : simulator/CMakeFiles/simulator.dir/all
 
 # Build rule for subdir invocation for target.
 simulator/CMakeFiles/simulator.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/simulator.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : simulator/CMakeFiles/simulator.dir/rule
@@ -6237,7 +6352,7 @@ simulator: simulator/CMakeFiles/simulator.dir/rule
 # codegen rule for target.
 simulator/CMakeFiles/simulator.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=94,95 "Finished codegen for target simulator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=93 "Finished codegen for target simulator"
 .PHONY : simulator/CMakeFiles/simulator.dir/codegen
 
 # clean rule for target.
@@ -6281,17 +6396,19 @@ test/CMakeFiles/_catkin_empty_exported_target.dir/clean:
 # Target rules for target test/CMakeFiles/test_1.dir
 
 # All Build rule for target.
+test/CMakeFiles/test_1.dir/all: control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/all
+test/CMakeFiles/test_1.dir/all: control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/all
 test/CMakeFiles/test_1.dir/all: plan_env/CMakeFiles/plan_env.dir/all
 test/CMakeFiles/test_1.dir/all: plan_search/CMakeFiles/plan_search.dir/all
 test/CMakeFiles/test_1.dir/all: simulator/CMakeFiles/simulator.dir/all
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/depend
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=97,98 "Built target test_1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=96 "Built target test_1"
 .PHONY : test/CMakeFiles/test_1.dir/all
 
 # Build rule for subdir invocation for target.
 test/CMakeFiles/test_1.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 19
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test/CMakeFiles/test_1.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
 .PHONY : test/CMakeFiles/test_1.dir/rule
@@ -6303,13 +6420,49 @@ test_1: test/CMakeFiles/test_1.dir/rule
 # codegen rule for target.
 test/CMakeFiles/test_1.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=97,98 "Finished codegen for target test_1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=96 "Finished codegen for target test_1"
 .PHONY : test/CMakeFiles/test_1.dir/codegen
 
 # clean rule for target.
 test/CMakeFiles/test_1.dir/clean:
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/clean
 .PHONY : test/CMakeFiles/test_1.dir/clean
+
+#=============================================================================
+# Target rules for target test/CMakeFiles/test_2.dir
+
+# All Build rule for target.
+test/CMakeFiles/test_2.dir/all: control/utils/quadrotor_msgs/CMakeFiles/decode_msgs.dir/all
+test/CMakeFiles/test_2.dir/all: control/utils/quadrotor_msgs/CMakeFiles/encode_msgs.dir/all
+test/CMakeFiles/test_2.dir/all: plan_env/CMakeFiles/plan_env.dir/all
+test/CMakeFiles/test_2.dir/all: plan_search/CMakeFiles/plan_search.dir/all
+test/CMakeFiles/test_2.dir/all: simulator/CMakeFiles/simulator.dir/all
+	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/depend
+	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=97,98 "Built target test_2"
+.PHONY : test/CMakeFiles/test_2.dir/all
+
+# Build rule for subdir invocation for target.
+test/CMakeFiles/test_2.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 20
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test/CMakeFiles/test_2.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arie/map_generator/build/CMakeFiles 0
+.PHONY : test/CMakeFiles/test_2.dir/rule
+
+# Convenience name for target.
+test_2: test/CMakeFiles/test_2.dir/rule
+.PHONY : test_2
+
+# codegen rule for target.
+test/CMakeFiles/test_2.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=97,98 "Finished codegen for target test_2"
+.PHONY : test/CMakeFiles/test_2.dir/codegen
+
+# clean rule for target.
+test/CMakeFiles/test_2.dir/clean:
+	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/clean
+.PHONY : test/CMakeFiles/test_2.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

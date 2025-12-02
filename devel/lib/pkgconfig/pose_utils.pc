@@ -1,0 +1,8 @@
+prefix=/home/arie/map_generator/devel
+
+Name: pose_utils
+Description: Description of pose_utils
+Version: 0.0.0
+Cflags: -I/home/arie/map_generator/src/control/utils/pose_utils/include
+Libs: -L${prefix}/lib -lpose_utils
+Requires: 

@@ -1719,6 +1719,32 @@ plan_search/fast:
 .PHONY : plan_search/fast
 
 #=============================================================================
+# Target rules for targets named pose_utils
+
+# Build rule for target.
+pose_utils: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pose_utils
+.PHONY : pose_utils
+
+# fast build rule for target.
+pose_utils/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/pose_utils/CMakeFiles/pose_utils.dir/build.make control/utils/pose_utils/CMakeFiles/pose_utils.dir/build
+.PHONY : pose_utils/fast
+
+#=============================================================================
+# Target rules for targets named odom_visualization
+
+# Build rule for target.
+odom_visualization: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 odom_visualization
+.PHONY : odom_visualization
+
+# fast build rule for target.
+odom_visualization/fast:
+	$(MAKE) $(MAKESILENT) -f control/odom_visualization/CMakeFiles/odom_visualization.dir/build.make control/odom_visualization/CMakeFiles/odom_visualization.dir/build
+.PHONY : odom_visualization/fast
+
+#=============================================================================
 # Target rules for targets named nodelet_generate_messages_cpp
 
 # Build rule for target.
@@ -2446,6 +2472,19 @@ test_1/fast:
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_1.dir/build.make test/CMakeFiles/test_1.dir/build
 .PHONY : test_1/fast
 
+#=============================================================================
+# Target rules for targets named test_2
+
+# Build rule for target.
+test_2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_2
+.PHONY : test_2
+
+# fast build rule for target.
+test_2/fast:
+	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/test_2.dir/build.make test/CMakeFiles/test_2.dir/build
+.PHONY : test_2/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -2626,13 +2665,16 @@ help:
 	@echo "... decode_msgs"
 	@echo "... encode_msgs"
 	@echo "... network_control_node"
+	@echo "... odom_visualization"
 	@echo "... plan_env"
 	@echo "... plan_search"
+	@echo "... pose_utils"
 	@echo "... quadrotor_dynamics"
 	@echo "... quadrotor_simulator_so3"
 	@echo "... simulator"
 	@echo "... so3_control_nodelet"
 	@echo "... test_1"
+	@echo "... test_2"
 	@echo "... uav_utils-test"
 .PHONY : help
 

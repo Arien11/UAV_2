@@ -40,7 +40,7 @@ void GoalCallback(const geometry_msgs::PoseStamped::ConstPtr& msg)
         if(success)
         {
             visualization_msgs::Marker path_marker;
-            path_marker.header.frame_id = "map";
+            path_marker.header.frame_id = "world";
             path_marker.header.stamp = ros::Time::now();
 
             path_marker.ns = "astar/path";

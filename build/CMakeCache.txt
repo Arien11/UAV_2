@@ -738,6 +738,15 @@ nodelet_DIR:PATH=/opt/ros/noetic/share/nodelet/cmake
 //The directory containing a CMake configuration file for nodelet_topic_tools.
 nodelet_topic_tools_DIR:PATH=/opt/ros/noetic/share/nodelet_topic_tools/cmake
 
+//Value Computed by CMake
+odom_visualization_BINARY_DIR:STATIC=/home/arie/map_generator/build/control/odom_visualization
+
+//Value Computed by CMake
+odom_visualization_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+odom_visualization_SOURCE_DIR:STATIC=/home/arie/map_generator/src/control/odom_visualization
+
 //The directory containing a CMake configuration file for pcl_conversions.
 pcl_conversions_DIR:PATH=/opt/ros/noetic/share/pcl_conversions/cmake
 
@@ -797,6 +806,18 @@ plan_search_SOURCE_DIR:STATIC=/home/arie/map_generator/src/plan_search
 
 //The directory containing a CMake configuration file for pluginlib.
 pluginlib_DIR:PATH=/opt/ros/noetic/share/pluginlib/cmake
+
+//Value Computed by CMake
+pose_utils_BINARY_DIR:STATIC=/home/arie/map_generator/build/control/utils/pose_utils
+
+//The directory containing a CMake configuration file for pose_utils.
+pose_utils_DIR:PATH=/home/arie/map_generator/devel/share/pose_utils/cmake
+
+//Value Computed by CMake
+pose_utils_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+pose_utils_SOURCE_DIR:STATIC=/home/arie/map_generator/src/control/utils/pose_utils
 
 //Value Computed by CMake
 quadrotor_msgs_BINARY_DIR:STATIC=/home/arie/map_generator/build/control/utils/quadrotor_msgs
@@ -1106,7 +1127,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=11
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=13
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
