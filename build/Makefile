@@ -2434,6 +2434,19 @@ simulator/fast:
 .PHONY : simulator/fast
 
 #=============================================================================
+# Target rules for targets named pointcloud_publisher
+
+# Build rule for target.
+pointcloud_publisher: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pointcloud_publisher
+.PHONY : pointcloud_publisher
+
+# fast build rule for target.
+pointcloud_publisher/fast:
+	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/build
+.PHONY : pointcloud_publisher/fast
+
+#=============================================================================
 # Target rules for targets named _catkin_empty_exported_target
 
 # Build rule for target.
@@ -2654,6 +2667,7 @@ help:
 	@echo "... network_control_node"
 	@echo "... plan_env"
 	@echo "... plan_search"
+	@echo "... pointcloud_publisher"
 	@echo "... pose_utils"
 	@echo "... quadrotor_dynamics"
 	@echo "... quadrotor_simulator_so3"

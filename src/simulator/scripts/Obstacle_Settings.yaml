@@ -1,4 +1,4 @@
-random_seed: 5   # 可复线
+random_seed: 6  # 可复线
 initial_obstacle_dist: 2
 
 map:
@@ -87,7 +87,7 @@ dynamic_objects:
 
 static_objects:
   cross:  
-    num: 30
+    num: 10
     Base_length: 2
     Base_width:  0.4
     Base_height: 0.4
@@ -102,12 +102,12 @@ static_objects:
     calc_radius_expr: "np.sqrt((self.length/2)**2 + (self.length/2)**2) + 0.02"  # 等效半径计算表达式（字符串形式）
 
   box: # 3D
-    num: 120
+    num: 10
     Base_length: 0.5
     Base_width:  0.5
     Base_height: 2.5
     Param_ranges:  
-      Scale_Ratio: [0.5, 2]
+      Scale_Ratio: [1, 2]
       range_x: [-40, 40]
       range_y: [-20, 20]
       range_z: [0.0, 0.0]
@@ -115,7 +115,7 @@ static_objects:
     calc_radius_expr: "np.sqrt((self.width /2)**2 + (self.width/2)**2) + 0.02"  # 等效半径计算表达式（字符串形式）
 
   block:  
-    num: 50  # 生成数量
+    num: 10  # 生成数量
     Base_length: 2.0
     Base_width:  0.15
     Base_height: 1.5

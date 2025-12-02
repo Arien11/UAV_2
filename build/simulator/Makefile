@@ -591,12 +591,27 @@ simulator/fast:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/build
 .PHONY : simulator/fast
 
+# Convenience name for target.
+simulator/CMakeFiles/pointcloud_publisher.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pointcloud_publisher.dir/rule
+.PHONY : simulator/CMakeFiles/pointcloud_publisher.dir/rule
+
+# Convenience name for target.
+pointcloud_publisher: simulator/CMakeFiles/pointcloud_publisher.dir/rule
+.PHONY : pointcloud_publisher
+
+# fast build rule for target.
+pointcloud_publisher/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/build
+.PHONY : pointcloud_publisher/fast
+
 src/pointcloud_publisher.o: src/pointcloud_publisher.cpp.o
 .PHONY : src/pointcloud_publisher.o
 
 # target to build an object file
 src/pointcloud_publisher.cpp.o:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.o
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.o
 .PHONY : src/pointcloud_publisher.cpp.o
 
 src/pointcloud_publisher.i: src/pointcloud_publisher.cpp.i
@@ -605,6 +620,7 @@ src/pointcloud_publisher.i: src/pointcloud_publisher.cpp.i
 # target to preprocess a source file
 src/pointcloud_publisher.cpp.i:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.i
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.i
 .PHONY : src/pointcloud_publisher.cpp.i
 
 src/pointcloud_publisher.s: src/pointcloud_publisher.cpp.s
@@ -613,6 +629,7 @@ src/pointcloud_publisher.s: src/pointcloud_publisher.cpp.s
 # target to generate assembly for a file
 src/pointcloud_publisher.cpp.s:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.s
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.s
 .PHONY : src/pointcloud_publisher.cpp.s
 
 # Help Target
@@ -657,6 +674,7 @@ help:
 	@echo "... trajectory_msgs_generate_messages_lisp"
 	@echo "... trajectory_msgs_generate_messages_nodejs"
 	@echo "... trajectory_msgs_generate_messages_py"
+	@echo "... pointcloud_publisher"
 	@echo "... simulator"
 	@echo "... src/pointcloud_publisher.o"
 	@echo "... src/pointcloud_publisher.i"

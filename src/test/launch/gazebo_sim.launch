@@ -21,6 +21,7 @@
   <!-- robot Pos init -->
   <node name="spawn_gazebo_model" pkg="gazebo_ros" type="spawn_model" args="-urdf -param robot_description -model quadcopter -x 40.0 -y 0.0 -z 1.3 -Y 0.0" respawn="false" />
 
+  <node pkg="topic_tools" type="relay" name="odom_relay" args="/CERLAB/quadcopter/odom_raw /sim/odom" />
   <!-- 设置机器人节点信息的接受频率 -->
   <!-- <node pkg="topic_tools" type="throttle" name="gt_pose_throttle" args="messages /CERLAB/quadcopter/pose_raw 30 /CERLAB/quadcopter/pose"/>
   <node pkg="topic_tools" type="throttle" name="gt_vel_throttle" args="messages /CERLAB/quadcopter/vel_raw 30 /CERLAB/quadcopter/vel"/>

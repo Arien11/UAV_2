@@ -1,28 +1,28 @@
 <launch>
-  <arg name="paused" value="false"/>
+  <!-- <arg name="paused" value="false"/>
   <arg name="verbose" value="false"/>
   <arg name="use_sim_time" value="true"/>
-  <arg name="debug" value="false" />
+  <arg name="debug" value="false" /> -->
 
 
   <!-- World -->
-  <arg name="world_name" value="$(find simulator)/worlds/generated_env/seed_5.world" />
+  <!-- <arg name="world_name" value="$(find simulator)/worlds/generated_env/seed_5.world" /> -->
 
   <!-- launch the custom world -->
-  <include file="$(find gazebo_ros)/launch/empty_world.launch" >
+  <!-- <include file="$(find gazebo_ros)/launch/empty_world.launch" >
       <arg name="paused" value="$(arg paused)"/>
       <arg name="world_name" value="$(arg world_name)"/>
       <arg name="verbose" value="$(arg verbose)"/>
       <arg name="use_sim_time" value="$(arg use_sim_time)"/>
       <arg name="debug" value="$(arg debug)" />
-  </include>
+  </include> -->
 
   <!-- PCD to PointCloud -->
   <!-- 参数设置 -->
-      <arg name="pcd_file" default="$(find simulator)/worlds/generated_env/seed_5.pcd" />
-      <arg name="topic_name" default="/pointcloud_map" />
-      <arg name="frame_id" default="base_link" />
-      <arg name="publish_rate" default="1.0" />
+  <arg name="pcd_file" default="$(find simulator)/worlds/generated_env/seed_6.pcd" />
+  <arg name="topic_name" default="/pointcloud_map" />
+  <arg name="frame_id" default="map" />
+  <arg name="publish_rate" default="1.0" />
   <!-- PointCloud Node Pub -->
   <node name="pointcloud_publisher" pkg="simulator" type="pointcloud_publisher" output="screen">
       <param name="pcd_file" value="$(arg pcd_file)" />
@@ -32,9 +32,9 @@
   </node>
 
   <!-- 发布机器人模型 send robot urdf to param server -->
-  <param name="robot_description" command="cat '$(find simulator)/urdf/quadcopter.urdf'" />
+  <!-- <param name="robot_description" command="cat '$(find simulator)/urdf/quadcopter.urdf'" /> -->
   <!-- 设置机器人的初始位置 -->
-  <node name="spawn_gazebo_model" pkg="gazebo_ros" type="spawn_model" args="-urdf -param robot_description -model quadcopter -x -15.0 -y 0.0 -z 0.1 -Y 0.0" respawn="false" />
+  <!-- <node name="spawn_gazebo_model" pkg="gazebo_ros" type="spawn_model" args="-urdf -param robot_description -model quadcopter -x -15.0 -y 0.0 -z 0.1 -Y 0.0" respawn="false" /> -->
 
   <!-- push robot_description to factory and spawn robot in gazebo at the origin, change x,y,z arguments to spawn in a different position -->
   <!-- <node name="spawn_gazebo_model" pkg="gazebo_ros" type="spawn_model" args="-urdf -param robot_description -model quadcopter -x 0 -y 0 -z 0.1" respawn="false" /> -->

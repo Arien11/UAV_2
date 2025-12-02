@@ -5,7 +5,7 @@ PointCloudPublisher::PointCloudPublisher(): cloud_(new pcl::PointCloud<pcl::Poin
     ros::NodeHandle private_nh("~");    // 私有节点句柄
     private_nh.param<std::string>("pcd_file", pcd_file_, "/home/arie/map_generator/src/simulator/worlds/generated_env/seed_5.pcd");                       // PCD文件路径
     private_nh.param<std::string>("topic_name", topic_name_, "/pointcloud_map");    // 发布话题名称
-    private_nh.param<std::string>("frame_id", frame_id_, "map");                    // 点云坐标系
+    private_nh.param<std::string>("frame_id", frame_id_, "world");                    // 点云坐标系
     private_nh.param<double>("publish_rate", publish_rate_, 1.0);                   // 发布频率（Hz）
 
     // 创建发布器
@@ -26,20 +26,20 @@ PointCloudPublisher::PointCloudPublisher(): cloud_(new pcl::PointCloud<pcl::Poin
 PointCloudPublisher::~PointCloudPublisher() {
     // 停止定时器
     pcd_timer_.stop();
-    ROS_INFO("PointCloudPublisher析构完成");
+    ROS_INFO("PointCloudPublisher del complete");
 }
 
 bool PointCloudPublisher::loadPCDFile() 
 {
     if (pcd_file_.empty()) {
-        ROS_ERROR("PCD文件路径为空");
+        ROS_ERROR("PCD is empty");
         return false;
     }
     
     // 检查文件是否存在
     std::ifstream file(pcd_file_);
     if (!file.is_open()) {
-        ROS_ERROR("PCD文件不存在: %s", pcd_file_.c_str());
+        ROS_ERROR("PCD file not exist: %s", pcd_file_.c_str());
         return false;
     }
     file.close();
@@ -47,12 +47,12 @@ bool PointCloudPublisher::loadPCDFile()
     try {
         // 使用PCL库加载PCD文件
         if (pcl::io::loadPCDFile<pcl::PointXYZ>(pcd_file_, *cloud_) == -1) {
-            ROS_ERROR("无法加载PCD文件: %s", pcd_file_.c_str());
+            ROS_ERROR("can not load PCD file: %s", pcd_file_.c_str());
             return false;
         }
         return true;
     } catch (const std::exception& e) {
-        ROS_ERROR("加载PCD文件时出错: %s", e.what());
+        ROS_ERROR("can not load PCD file: %s", e.what());
         return false;
     }
 }

@@ -143,9 +143,9 @@ add_library(simulator
 ## With catkin_make all packages are built within a single CMake context
 ## The recommended prefix ensures that target names across packages don't collide
 # add_executable(${PROJECT_NAME}_node src/simulator_node.cpp)
-# add_executable(simulator_node
-#   src/pointcloud_publisher.cpp
-# )
+add_executable(pointcloud_publisher
+  src/pointcloud_publisher.cpp
+)
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the
 ## target back to the shorter version for ease of user use
@@ -160,7 +160,7 @@ add_library(simulator
 # target_link_libraries(${PROJECT_NAME}_node
 #   ${catkin_LIBRARIES}
 # )
-target_link_libraries(simulator
+target_link_libraries(pointcloud_publisher
   ${catkin_LIBRARIES}
   ${PCL_LIBRARIES}
 )
