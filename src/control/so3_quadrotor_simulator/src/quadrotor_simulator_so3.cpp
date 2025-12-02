@@ -44,6 +44,12 @@ void odomToTF(const nav_msgs::Odometry& odom_msg,
 void odomToMesh(const nav_msgs::Odometry& odom_msg, 
                 visualization_msgs::Marker& meshROS);
 
+/**
+* @brief 
+*
+* @param 
+* @param 
+*/
 static Control
 getControl(const QuadrotorSimulator::Quadrotor& quad, const Command& cmd)
 {
@@ -225,14 +231,18 @@ main(int argc, char** argv)
 
   ros::NodeHandle n("~");
 
+  // ---- 发布话题 ---- //
   ros::Publisher  odom_pub = n.advertise<nav_msgs::Odometry>("odom", 100);
   ros::Publisher  imu_pub  = n.advertise<sensor_msgs::Imu>("imu", 10);
   ros::Publisher  mesh_pub = n.advertise<visualization_msgs::Marker>("uav", 1);
 
   tf2_ros::TransformBroadcaster tf_broadcaster;
 
+  // ---- 控制指令订阅 ---- //
   ros::Subscriber cmd_sub =
     n.subscribe("cmd", 100, &cmd_callback, ros::TransportHints().tcpNoDelay());
+
+  // ---- 外部力和力矩 disturbance ---- //
   ros::Subscriber f_sub =
     n.subscribe("force_disturbance", 100, &force_disturbance_callback,
                 ros::TransportHints().tcpNoDelay());
@@ -240,8 +250,9 @@ main(int argc, char** argv)
     n.subscribe("moment_disturbance", 100, &moment_disturbance_callback,
                 ros::TransportHints().tcpNoDelay());
 
+  // ---- 初始化四旋翼状态 ---- //
   QuadrotorSimulator::Quadrotor quad;
-  double                        _init_x, _init_y, _init_z;
+  double _init_x, _init_y, _init_z;
   n.param("simulator/init_state_x", _init_x, 0.0);
   n.param("simulator/init_state_y", _init_y, 0.0);
   n.param("simulator/init_state_z", _init_z, 1.0);
@@ -249,6 +260,7 @@ main(int argc, char** argv)
   Eigen::Vector3d position = Eigen::Vector3d(_init_x, _init_y, _init_z);
   quad.setStatePos(position);
 
+  
   double simulation_rate;
   n.param("rate/simulation", simulation_rate, 1000.0);
   ROS_ASSERT(simulation_rate > 0);
@@ -297,7 +309,7 @@ main(int argc, char** argv)
   while (n.ok())
   {
     ros::spinOnce();
-
+    // ---- 控制输入给到无人机进行状态更新 ---- //
     auto last = control;
     control   = getControl(quad, command);
     for (int i = 0; i < 4; ++i)
@@ -312,8 +324,8 @@ main(int argc, char** argv)
     quad.setExternalMoment(disturbance.m);
     quad.step(dt);
 
+    // ---- 发布无人机状态 ---- //
     ros::Time tnow = ros::Time::now();
-
     if (tnow >= next_odom_pub_time)
     {
       next_odom_pub_time += odom_pub_duration;
@@ -322,9 +334,12 @@ main(int argc, char** argv)
       stateToOdomMsg(state, odom_msg);
       quadToImuMsg(quad, imu);
       odomToTF(odom_msg, transformStamped);
+
+      // 发布最终的无人机状态
       odom_pub.publish(odom_msg);
       imu_pub.publish(imu);
       tf_broadcaster.sendTransform(transformStamped);
+ 
       if (mesh_pub.getNumSubscribers() > 0) {
         odomToMesh(odom_msg, meshROS);
         mesh_pub.publish(meshROS);
@@ -362,7 +377,6 @@ stateToOdomMsg(const QuadrotorSimulator::Quadrotor::State& state,
 
 void
 quadToImuMsg(const QuadrotorSimulator::Quadrotor& quad, sensor_msgs::Imu& imu)
-
 {
   QuadrotorSimulator::Quadrotor::State state = quad.getState();
   Eigen::Quaterniond                   q(state.R);
@@ -394,8 +408,14 @@ odomToTF(const nav_msgs::Odometry& odom_msg, geometry_msgs::TransformStamped& tr
   transformStamped.transform.rotation = odom_msg.pose.pose.orientation;
 }
 
+/**
+* @brief Rviz中可视化无人机模型
+* @param odom_msg 输入的里程计消息，包含无人机状态信息
+* @param meshROS 输出的网格消息，用于可视化无人机模型
+*/
 void 
 odomToMesh(const nav_msgs::Odometry& odom_msg, visualization_msgs::Marker& meshROS) {
+  // meshROS.mesh_resource = "file://" + ros::package::getPath("so3_quadrotor_simulator") + "/config/f250.dae";
   meshROS.mesh_resource = "file://" + ros::package::getPath("so3_quadrotor_simulator") + "/config/uav.dae";
   meshROS.mesh_use_embedded_materials = true;
 

@@ -1,13 +1,19 @@
 <launch>
-    <!-- 启动quadrotor_simulator -->
+    <!-- Quadrotor simulator -->
     <include file="$(find test)/launch/quadrotor_sim.launch" />    
 
+     <!-- Gazebo simulator -->
+     <include file="$(find test)/launch/gazebo_sim.launch" />
+
     <!-- 启动test_1节点 -->
-    <node pkg="test" type="test_1" name="test_1" output="screen"/>
-    
+    <node pkg="test" type="test_1" name="test_1" output="screen">
+        <param name="pcd_file" value="$(find simulator)/worlds/generated_env/seed_5.pcd"  />
+        <remap from="odom" to="/sim/odom" />
+    </node>
+
     <!-- 启动RViz -->
-    <node name="rviz" pkg="rviz" type="rviz" args="-d $(find simulator)/rviz/simulator.rviz" />
-    
+    <!-- <node name="rviz" pkg="rviz" type="rviz" args="-d $(find simulator)/rviz/simulator.rviz" /> -->
+         
     <!-- 静态TF变换 -->
     <node pkg="tf" type="static_transform_publisher" name="map_to_world" 
           args="0 0 0 0 0 0 world map 100" />

@@ -167,14 +167,6 @@
 /home/arie/map_generator/build/control/utils/pose_utils/CMakeFiles/install.dir
 /home/arie/map_generator/build/control/utils/pose_utils/CMakeFiles/install/local.dir
 /home/arie/map_generator/build/control/utils/pose_utils/CMakeFiles/install/strip.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/odom_visualization.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/test.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/edit_cache.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/rebuild_cache.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/list_install_components.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/install.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/install/local.dir
-/home/arie/map_generator/build/control/odom_visualization/CMakeFiles/install/strip.dir
 /home/arie/map_generator/build/control/so3_control/CMakeFiles/nodelet_generate_messages_cpp.dir
 /home/arie/map_generator/build/control/so3_control/CMakeFiles/nodelet_generate_messages_eus.dir
 /home/arie/map_generator/build/control/so3_control/CMakeFiles/nodelet_generate_messages_lisp.dir

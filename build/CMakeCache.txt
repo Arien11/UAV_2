@@ -810,8 +810,7 @@ pluginlib_DIR:PATH=/opt/ros/noetic/share/pluginlib/cmake
 //Value Computed by CMake
 pose_utils_BINARY_DIR:STATIC=/home/arie/map_generator/build/control/utils/pose_utils
 
-//The directory containing a CMake configuration file for pose_utils.
-pose_utils_DIR:PATH=/home/arie/map_generator/devel/share/pose_utils/cmake
+pose_utils_DIR:PATH=
 
 //Value Computed by CMake
 pose_utils_IS_TOP_LEVEL:STATIC=OFF
@@ -902,6 +901,9 @@ smclib_DIR:PATH=/opt/ros/noetic/share/smclib/cmake
 
 //Value Computed by CMake
 so3_control_BINARY_DIR:STATIC=/home/arie/map_generator/build/control/so3_control
+
+//The directory containing a CMake configuration file for so3_control.
+so3_control_DIR:PATH=/home/arie/map_generator/devel/share/so3_control/cmake
 
 //Value Computed by CMake
 so3_control_IS_TOP_LEVEL:STATIC=OFF
@@ -1127,7 +1129,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=13
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=12
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP

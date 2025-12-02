@@ -3,6 +3,6 @@ prefix=/home/arie/map_generator/devel
 Name: so3_control
 Description: Description of so3_control
 Version: 0.0.0
-Cflags: 
+Cflags: -I/home/arie/map_generator/src/control/so3_control/include
 Libs: -L${prefix}/lib 
 Requires: 

@@ -1864,4 +1864,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: \
  /home/arie/map_generator/src/plan_search/include/plan_search/a_star.h \
  /usr/include/c++/9/unordered_map /usr/include/c++/9/bits/hashtable.h \
  /usr/include/c++/9/bits/hashtable_policy.h \
- /usr/include/c++/9/bits/unordered_map.h
+ /usr/include/c++/9/bits/unordered_map.h \
+ /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h \
+ /home/arie/map_generator/src/control/so3_control/include/so3_control/SO3Control.h

@@ -5,8 +5,7 @@ Panels:
     Property Tree Widget:
       Expanded:
         - /Global Options1
-        - /Path1
-        - /Path2
+        - /Marker1
       Splitter Ratio: 0.5
     Tree Height: 655
   - Class: rviz/Selection
@@ -89,14 +88,6 @@ Visualization Manager:
       Use Fixed Frame: true
       Use rainbow: true
       Value: true
-    - Class: rviz/Marker
-      Enabled: true
-      Marker Topic: /odom_visualization/robot
-      Name: Marker
-      Namespaces:
-        mesh: true
-      Queue Size: 100
-      Value: true
     - Alpha: 1
       Buffer Length: 1
       Class: rviz/Path
@@ -126,14 +117,22 @@ Visualization Manager:
       Marker Topic: /test_1/path
       Name: Path
       Namespaces:
-        astar/path: true
+        {}
+      Queue Size: 100
+      Value: true
+    - Class: rviz/Marker
+      Enabled: true
+      Marker Topic: /quadrotor_simulator_so3/uav
+      Name: Marker
+      Namespaces:
+        mesh: true
       Queue Size: 100
       Value: true
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48
     Default Light: true
-    Fixed Frame: map
+    Fixed Frame: world
     Frame Rate: 30
   Name: root
   Tools:
@@ -157,7 +156,7 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz/Orbit
-      Distance: 90.97105407714844
+      Distance: 26.776308059692383
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
@@ -165,17 +164,17 @@ Visualization Manager:
         Value: false
       Field of View: 0.7853981852531433
       Focal Point:
-        X: 0.30430492758750916
-        Y: 0.07053351402282715
-        Z: -2.4790194034576416
+        X: -1.2324951887130737
+        Y: -2.430363416671753
+        Z: 0.12876352667808533
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.805398166179657
+      Pitch: 1.0203980207443237
       Target Frame: <Fixed Frame>
-      Yaw: 1.4104011058807373
+      Yaw: 1.0154014825820923
     Saved: ~
 Window Geometry:
   Displays:

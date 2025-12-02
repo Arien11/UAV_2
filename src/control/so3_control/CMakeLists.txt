@@ -16,7 +16,9 @@ find_package(catkin REQUIRED COMPONENTS
 
 set(CMAKE_MODULE_PATH ${PROJECT_SOURCE_DIR}/cmake)
 
-catkin_package()
+catkin_package(
+  INCLUDE_DIRS include
+)
 
 find_package(Eigen3 REQUIRED)
 

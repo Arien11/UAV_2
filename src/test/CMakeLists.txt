@@ -16,6 +16,7 @@ find_package(catkin REQUIRED COMPONENTS
   std_msgs
   tf2
 
+  so3_control
   plan_env
   plan_search
   simulator

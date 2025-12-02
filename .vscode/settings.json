@@ -104,7 +104,9 @@
         "queue": "cpp",
         "nonlinearoptimization": "cpp",
         "orderingmethods": "cpp",
-        "geometry": "cpp"
+        "geometry": "cpp",
+        "__availability": "cpp",
+        "__config": "cpp"
     },
     "trae.tab.enableRename": false,
     "trae.tab.enableAutoImport": false,

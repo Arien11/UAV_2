@@ -1732,19 +1732,6 @@ pose_utils/fast:
 .PHONY : pose_utils/fast
 
 #=============================================================================
-# Target rules for targets named odom_visualization
-
-# Build rule for target.
-odom_visualization: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 odom_visualization
-.PHONY : odom_visualization
-
-# fast build rule for target.
-odom_visualization/fast:
-	$(MAKE) $(MAKESILENT) -f control/odom_visualization/CMakeFiles/odom_visualization.dir/build.make control/odom_visualization/CMakeFiles/odom_visualization.dir/build
-.PHONY : odom_visualization/fast
-
-#=============================================================================
 # Target rules for targets named nodelet_generate_messages_cpp
 
 # Build rule for target.
@@ -2665,7 +2652,6 @@ help:
 	@echo "... decode_msgs"
 	@echo "... encode_msgs"
 	@echo "... network_control_node"
-	@echo "... odom_visualization"
 	@echo "... plan_env"
 	@echo "... plan_search"
 	@echo "... pose_utils"
