@@ -64,7 +64,7 @@ class BaseObstacle(metaclass=ABCMeta):
         # 运行时参数
         self.curr_obstacle_dist = cfg["initial_obstacle_dist"]  # 初始障碍物间距（需在cfg中定义）
 
-    def generate_random_pos(self, radius, max_attempts=100, safety_dist=0.5):
+    def generate_random_pos(self, radius, max_attempts=100, safety_dist=0.3):
         # 环境尺寸判断
         # x_min, x_max, y_min, y_max = -10, 10, -10, 10
         # 步骤3：循环生成候选中心点，直到找到合适位置
@@ -170,7 +170,7 @@ class BaseObstacle(metaclass=ABCMeta):
 
         return sdfs, points
 
-    def sample_points(self, step=0.06):
+    def sample_points(self, step=0.055):
         """通用采样流程（所有障碍物共用，无需修改）"""
         # 1. 计算旋转矩阵（通用）
         rotation_matrix = self.calc_rotation_matrix(self.Roll, self.Pitch, self.Yaw)
