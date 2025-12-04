@@ -2044,6 +2044,32 @@ quadrotor_simulator_so3/fast:
 .PHONY : quadrotor_simulator_so3/fast
 
 #=============================================================================
+# Target rules for targets named _catkin_empty_exported_target
+
+# Build rule for target.
+_catkin_empty_exported_target: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _catkin_empty_exported_target
+.PHONY : _catkin_empty_exported_target
+
+# fast build rule for target.
+_catkin_empty_exported_target/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/_catkin_empty_exported_target.dir/build.make control/utils/rviz_plugins/CMakeFiles/_catkin_empty_exported_target.dir/build
+.PHONY : _catkin_empty_exported_target/fast
+
+#=============================================================================
+# Target rules for targets named rviz_plugins
+
+# Build rule for target.
+rviz_plugins: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rviz_plugins
+.PHONY : rviz_plugins
+
+# fast build rule for target.
+rviz_plugins/fast:
+	$(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/rviz_plugins.dir/build.make control/utils/rviz_plugins/CMakeFiles/rviz_plugins.dir/build
+.PHONY : rviz_plugins/fast
+
+#=============================================================================
 # Target rules for targets named gazebo_ros_gencfg
 
 # Build rule for target.
@@ -2291,19 +2317,6 @@ test_sensor/fast:
 .PHONY : test_sensor/fast
 
 #=============================================================================
-# Target rules for targets named _catkin_empty_exported_target
-
-# Build rule for target.
-_catkin_empty_exported_target: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _catkin_empty_exported_target
-.PHONY : _catkin_empty_exported_target
-
-# fast build rule for target.
-_catkin_empty_exported_target/fast:
-	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/_catkin_empty_exported_target.dir/build.make test/CMakeFiles/_catkin_empty_exported_target.dir/build
-.PHONY : _catkin_empty_exported_target/fast
-
-#=============================================================================
 # Target rules for targets named test_1
 
 # Build rule for target.
@@ -2502,6 +2515,7 @@ help:
 	@echo "... pose_utils"
 	@echo "... quadrotor_dynamics"
 	@echo "... quadrotor_simulator_so3"
+	@echo "... rviz_plugins"
 	@echo "... simulator"
 	@echo "... so3_control_nodelet"
 	@echo "... test_1"

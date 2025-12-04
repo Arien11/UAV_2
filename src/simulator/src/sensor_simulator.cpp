@@ -20,7 +20,7 @@ cv::Mat SensorSimulator::renderDepthImage()
             // 计算射线方向，二维像素点转三维点云(深度图计算公式转换)
             float y = -(u - cx) / fx;
             float z = -(v - cy) / fy;
-            float x = 1.0f;
+            float x = -1.0f;
             Eigen::Vector3f d(x, y, z);
             d.normalize();
 
@@ -44,7 +44,7 @@ cv::Mat SensorSimulator::renderDepthImage()
     }
     auto end = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double> elapsed = end - start;
-    std::cout << "生成图像耗时: " << elapsed.count() << " 秒" << std::endl; // 输出图像耗时
+    // std::cout << "生成图像耗时: " << elapsed.count() << " 秒" << std::endl; // 输出图像耗时
 
     for (int v = 0; v < image_height; ++v) {
         for (int u = 0; u < image_width; ++u) {

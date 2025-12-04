@@ -159,6 +159,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/arie/map_generator/build/control/so3_control/cmake_install.cmake")
   include("/home/arie/map_generator/build/control/utils/uav_utils/cmake_install.cmake")
   include("/home/arie/map_generator/build/control/so3_quadrotor_simulator/cmake_install.cmake")
+  include("/home/arie/map_generator/build/control/utils/rviz_plugins/cmake_install.cmake")
   include("/home/arie/map_generator/build/simulator/cmake_install.cmake")
   include("/home/arie/map_generator/build/test/cmake_install.cmake")
 

@@ -3,10 +3,7 @@ Panels:
     Help Height: 78
     Name: Displays
     Property Tree Widget:
-      Expanded:
-        - /Global Options1
-        - /Marker1
-        - /Image1
+      Expanded: ~
       Splitter Ratio: 0.5
     Tree Height: 407
   - Class: rviz/Selection
@@ -16,6 +13,7 @@ Panels:
       - /2D Pose Estimate1
       - /2D Nav Goal1
       - /Publish Point1
+      - /3D Nav Goal1
     Name: Tool Properties
     Splitter Ratio: 0.5886790156364441
   - Class: rviz/Views
@@ -64,7 +62,7 @@ Visualization Manager:
     - Alpha: 1
       Autocompute Intensity Bounds: true
       Autocompute Value Bounds:
-        Max Value: 4.97599983215332
+        Max Value: 4.986000061035156
         Min Value: 0
         Value: true
       Axis: Z
@@ -83,7 +81,7 @@ Visualization Manager:
       Selectable: true
       Size (Pixels): 3
       Size (m): 0.009999999776482582
-      Style: Flat Squares
+      Style: Boxes
       Topic: pointcloud_map
       Unreliable: false
       Use Fixed Frame: true
@@ -118,7 +116,7 @@ Visualization Manager:
       Marker Topic: /test_1/path
       Name: Path
       Namespaces:
-        {}
+        astar/path: true
       Queue Size: 100
       Value: true
     - Class: rviz/Marker
@@ -143,7 +141,7 @@ Visualization Manager:
       Value: true
   Enabled: true
   Global Options:
-    Background Color: 48; 48; 48
+    Background Color: 255; 255; 255
     Default Light: true
     Fixed Frame: world
     Frame Rate: 30
@@ -165,11 +163,13 @@ Visualization Manager:
     - Class: rviz/PublishPoint
       Single click: true
       Topic: /clicked_point
+    - Class: rviz_plugins/Goal3DTool
+      Topic: goal
   Value: true
   Views:
     Current:
       Class: rviz/Orbit
-      Distance: 48.20037078857422
+      Distance: 24.64271354675293
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
@@ -177,17 +177,17 @@ Visualization Manager:
         Value: false
       Field of View: 0.7853981852531433
       Focal Point:
-        X: 11.327027320861816
-        Y: -4.630527496337891
-        Z: -4.599939823150635
+        X: -6.641970157623291
+        Y: -6.598449230194092
+        Z: 5.88259220123291
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.46039849519729614
+      Pitch: 0.6953983902931213
       Target Frame: <Fixed Frame>
-      Yaw: 0.825401782989502
+      Yaw: 4.313543319702148
     Saved: ~
 Window Geometry:
   Displays:
