@@ -1,0 +1,85 @@
+#ifndef SENSOR_SIMULATOR_H
+#define SENSOR_SIMULATOR_H
+#include <pcl/io/pcd_io.h>
+#include <pcl/io/ply_io.h>
+#include <ros/ros.h>
+#include <nav_msgs/Odometry.h>
+#include <sensor_msgs/Image.h>
+#include <pcl_ros/point_cloud.h>
+#include <cv_bridge/cv_bridge.h>
+#include <opencv2/opencv.hpp>
+#include <nav_msgs/Odometry.h>
+#include <pcl/octree/octree_search.h>
+#include <yaml-cpp/yaml.h>
+class SensorSimulator
+{
+public:
+    SensorSimulator(ros::NodeHandle& nh_){
+        // 读取配置文件 ========================================
+        // YAML::Node config = YAML::LoadFile("/home/arie/map_generator/src/simulator/config/config.yaml");
+        std::string pcd_file = "/home/arie/map_generator/src/simulator/worlds/generated_env/seed_6.pcd";
+        float depth_fps =  33.0f;
+        
+        // 读取点云文件 ========================================  
+        cloud = pcl::PointCloud<pcl::PointXYZ>::Ptr(new pcl::PointCloud<pcl::PointXYZ>());
+        pcl::PointCloud<pcl::PointXYZ>::Ptr orig_cloud(new pcl::PointCloud<pcl::PointXYZ>());
+        std::cout << "Reading Point Cloud..."  << std::endl;
+        if (pcl::io::loadPCDFile(pcd_file, *orig_cloud) == -1) {
+            PCL_ERROR("Couldn't read PCD file \n");
+            return;
+        }
+        std::cout << "Processing..." << std::endl;
+        *cloud = *orig_cloud;
+
+        // 构建八叉树 ========================================
+        std::cout << "Building Octree..." << std::endl;
+        float resolution = 0.1f;
+        octree = pcl::octree::OctreePointCloudSearch<pcl::PointXYZ>::Ptr(
+            new pcl::octree::OctreePointCloudSearch<pcl::PointXYZ>(resolution));
+        octree->setInputCloud(cloud);
+        octree->addPointsFromInputCloud();
+        std::cout << "Octree Completed..." << std::endl;
+
+        // ROS通信 ========================================
+        image_pub_ = nh_.advertise<sensor_msgs::Image>("/depth_image", 10);
+        point_cloud_pub_ = nh_.advertise<pcl::PointCloud<pcl::PointXYZ>>("/point_cloud", 10);
+
+        odom_sub_ = nh_.subscribe<nav_msgs::Odometry>("/sim/odom", 10, &SensorSimulator::odomCallback, this);
+        
+        timer_depth_ = nh_.createTimer(ros::Duration(1 / depth_fps), &SensorSimulator::timerDepthCallback, this);
+    }
+    // ~SensorSimulator();
+    
+    cv::Mat renderDepthImage();
+    void odomCallback(const nav_msgs::Odometry::ConstPtr &msg);
+    void timerDepthCallback(const ros::TimerEvent& event);
+
+private:
+
+    // odom data
+    Eigen::Quaternionf quat;
+    Eigen::Vector3f pos;
+    bool odom_init{false};
+
+    // point cloud ptr
+    pcl::PointCloud<pcl::PointXYZ>::Ptr cloud;
+    pcl::octree::OctreePointCloudSearch<pcl::PointXYZ>::Ptr octree;
+    // camera param
+    float fx = 80.0f; // focal length x
+    float fy = 80.0f; // focal length y
+    float cx = 80.0f; // principal point x (image center)
+    float cy = 45.0f; // principal point y (image center)
+    int image_width = 160;
+    int image_height = 90;
+    float max_depth_dist{20};
+    bool normalize_depth{false};
+
+    ros::NodeHandle nh_;
+    ros::Publisher image_pub_, point_cloud_pub_;
+
+    ros::Subscriber odom_sub_;
+    ros::Timer timer_depth_, timer_2;
+};
+
+
+#endif

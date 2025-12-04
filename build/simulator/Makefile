@@ -410,174 +410,6 @@ trajectory_msgs_generate_messages_py/fast:
 .PHONY : trajectory_msgs_generate_messages_py/fast
 
 # Convenience name for target.
-simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
-.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_cpp: simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/rule
-.PHONY : pcl_msgs_generate_messages_cpp
-
-# fast build rule for target.
-pcl_msgs_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build
-.PHONY : pcl_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
-.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_eus: simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/rule
-.PHONY : pcl_msgs_generate_messages_eus
-
-# fast build rule for target.
-pcl_msgs_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build
-.PHONY : pcl_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
-.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_lisp: simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/rule
-.PHONY : pcl_msgs_generate_messages_lisp
-
-# fast build rule for target.
-pcl_msgs_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build
-.PHONY : pcl_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
-.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_nodejs: simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/rule
-.PHONY : pcl_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-pcl_msgs_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build
-.PHONY : pcl_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
-.PHONY : simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-pcl_msgs_generate_messages_py: simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/rule
-.PHONY : pcl_msgs_generate_messages_py
-
-# fast build rule for target.
-pcl_msgs_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/build
-.PHONY : pcl_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/pcl_ros_gencfg.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pcl_ros_gencfg.dir/rule
-.PHONY : simulator/CMakeFiles/pcl_ros_gencfg.dir/rule
-
-# Convenience name for target.
-pcl_ros_gencfg: simulator/CMakeFiles/pcl_ros_gencfg.dir/rule
-.PHONY : pcl_ros_gencfg
-
-# fast build rule for target.
-pcl_ros_gencfg/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_ros_gencfg.dir/build.make simulator/CMakeFiles/pcl_ros_gencfg.dir/build
-.PHONY : pcl_ros_gencfg/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
-.PHONY : simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
-
-# Convenience name for target.
-nodelet_topic_tools_gencfg: simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/rule
-.PHONY : nodelet_topic_tools_gencfg
-
-# fast build rule for target.
-nodelet_topic_tools_gencfg/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/build.make simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/build
-.PHONY : nodelet_topic_tools_gencfg/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
-.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_cpp: simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/rule
-.PHONY : topic_tools_generate_messages_cpp
-
-# fast build rule for target.
-topic_tools_generate_messages_cpp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/build
-.PHONY : topic_tools_generate_messages_cpp/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
-.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_eus: simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/rule
-.PHONY : topic_tools_generate_messages_eus
-
-# fast build rule for target.
-topic_tools_generate_messages_eus/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/build
-.PHONY : topic_tools_generate_messages_eus/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
-.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_lisp: simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/rule
-.PHONY : topic_tools_generate_messages_lisp
-
-# fast build rule for target.
-topic_tools_generate_messages_lisp/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/build
-.PHONY : topic_tools_generate_messages_lisp/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
-.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_nodejs: simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/rule
-.PHONY : topic_tools_generate_messages_nodejs
-
-# fast build rule for target.
-topic_tools_generate_messages_nodejs/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build
-.PHONY : topic_tools_generate_messages_nodejs/fast
-
-# Convenience name for target.
-simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule
-.PHONY : simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule
-
-# Convenience name for target.
-topic_tools_generate_messages_py: simulator/CMakeFiles/topic_tools_generate_messages_py.dir/rule
-.PHONY : topic_tools_generate_messages_py
-
-# fast build rule for target.
-topic_tools_generate_messages_py/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_py.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_py.dir/build
-.PHONY : topic_tools_generate_messages_py/fast
-
-# Convenience name for target.
 simulator/CMakeFiles/simulator.dir/rule:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/simulator.dir/rule
 .PHONY : simulator/CMakeFiles/simulator.dir/rule
@@ -592,18 +424,18 @@ simulator/fast:
 .PHONY : simulator/fast
 
 # Convenience name for target.
-simulator/CMakeFiles/pointcloud_publisher.dir/rule:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/pointcloud_publisher.dir/rule
-.PHONY : simulator/CMakeFiles/pointcloud_publisher.dir/rule
+simulator/CMakeFiles/test_sensor.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simulator/CMakeFiles/test_sensor.dir/rule
+.PHONY : simulator/CMakeFiles/test_sensor.dir/rule
 
 # Convenience name for target.
-pointcloud_publisher: simulator/CMakeFiles/pointcloud_publisher.dir/rule
-.PHONY : pointcloud_publisher
+test_sensor: simulator/CMakeFiles/test_sensor.dir/rule
+.PHONY : test_sensor
 
 # fast build rule for target.
-pointcloud_publisher/fast:
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/build
-.PHONY : pointcloud_publisher/fast
+test_sensor/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/test_sensor.dir/build.make simulator/CMakeFiles/test_sensor.dir/build
+.PHONY : test_sensor/fast
 
 src/pointcloud_publisher.o: src/pointcloud_publisher.cpp.o
 .PHONY : src/pointcloud_publisher.o
@@ -611,7 +443,6 @@ src/pointcloud_publisher.o: src/pointcloud_publisher.cpp.o
 # target to build an object file
 src/pointcloud_publisher.cpp.o:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.o
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.o
 .PHONY : src/pointcloud_publisher.cpp.o
 
 src/pointcloud_publisher.i: src/pointcloud_publisher.cpp.i
@@ -620,7 +451,6 @@ src/pointcloud_publisher.i: src/pointcloud_publisher.cpp.i
 # target to preprocess a source file
 src/pointcloud_publisher.cpp.i:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.i
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.i
 .PHONY : src/pointcloud_publisher.cpp.i
 
 src/pointcloud_publisher.s: src/pointcloud_publisher.cpp.s
@@ -629,8 +459,55 @@ src/pointcloud_publisher.s: src/pointcloud_publisher.cpp.s
 # target to generate assembly for a file
 src/pointcloud_publisher.cpp.s:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.s
-	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/src/pointcloud_publisher.cpp.s
 .PHONY : src/pointcloud_publisher.cpp.s
+
+src/sensor_simulator.o: src/sensor_simulator.cpp.o
+.PHONY : src/sensor_simulator.o
+
+# target to build an object file
+src/sensor_simulator.cpp.o:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/sensor_simulator.cpp.o
+.PHONY : src/sensor_simulator.cpp.o
+
+src/sensor_simulator.i: src/sensor_simulator.cpp.i
+.PHONY : src/sensor_simulator.i
+
+# target to preprocess a source file
+src/sensor_simulator.cpp.i:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/sensor_simulator.cpp.i
+.PHONY : src/sensor_simulator.cpp.i
+
+src/sensor_simulator.s: src/sensor_simulator.cpp.s
+.PHONY : src/sensor_simulator.s
+
+# target to generate assembly for a file
+src/sensor_simulator.cpp.s:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/sensor_simulator.cpp.s
+.PHONY : src/sensor_simulator.cpp.s
+
+src/test_sensor.o: src/test_sensor.cpp.o
+.PHONY : src/test_sensor.o
+
+# target to build an object file
+src/test_sensor.cpp.o:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/test_sensor.dir/build.make simulator/CMakeFiles/test_sensor.dir/src/test_sensor.cpp.o
+.PHONY : src/test_sensor.cpp.o
+
+src/test_sensor.i: src/test_sensor.cpp.i
+.PHONY : src/test_sensor.i
+
+# target to preprocess a source file
+src/test_sensor.cpp.i:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/test_sensor.dir/build.make simulator/CMakeFiles/test_sensor.dir/src/test_sensor.cpp.i
+.PHONY : src/test_sensor.cpp.i
+
+src/test_sensor.s: src/test_sensor.cpp.s
+.PHONY : src/test_sensor.s
+
+# target to generate assembly for a file
+src/test_sensor.cpp.s:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/test_sensor.dir/build.make simulator/CMakeFiles/test_sensor.dir/src/test_sensor.cpp.s
+.PHONY : src/test_sensor.cpp.s
 
 # Help Target
 help:
@@ -657,28 +534,22 @@ help:
 	@echo "... gazebo_msgs_generate_messages_nodejs"
 	@echo "... gazebo_msgs_generate_messages_py"
 	@echo "... gazebo_ros_gencfg"
-	@echo "... nodelet_topic_tools_gencfg"
-	@echo "... pcl_msgs_generate_messages_cpp"
-	@echo "... pcl_msgs_generate_messages_eus"
-	@echo "... pcl_msgs_generate_messages_lisp"
-	@echo "... pcl_msgs_generate_messages_nodejs"
-	@echo "... pcl_msgs_generate_messages_py"
-	@echo "... pcl_ros_gencfg"
-	@echo "... topic_tools_generate_messages_cpp"
-	@echo "... topic_tools_generate_messages_eus"
-	@echo "... topic_tools_generate_messages_lisp"
-	@echo "... topic_tools_generate_messages_nodejs"
-	@echo "... topic_tools_generate_messages_py"
 	@echo "... trajectory_msgs_generate_messages_cpp"
 	@echo "... trajectory_msgs_generate_messages_eus"
 	@echo "... trajectory_msgs_generate_messages_lisp"
 	@echo "... trajectory_msgs_generate_messages_nodejs"
 	@echo "... trajectory_msgs_generate_messages_py"
-	@echo "... pointcloud_publisher"
 	@echo "... simulator"
+	@echo "... test_sensor"
 	@echo "... src/pointcloud_publisher.o"
 	@echo "... src/pointcloud_publisher.i"
 	@echo "... src/pointcloud_publisher.s"
+	@echo "... src/sensor_simulator.o"
+	@echo "... src/sensor_simulator.i"
+	@echo "... src/sensor_simulator.s"
+	@echo "... src/test_sensor.o"
+	@echo "... src/test_sensor.i"
+	@echo "... src/test_sensor.s"
 .PHONY : help
 
 

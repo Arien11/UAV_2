@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/arie/map_generator/src/simulator/src/pointcloud_publisher.cpp" "simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.o" "gcc" "simulator/CMakeFiles/simulator.dir/src/pointcloud_publisher.cpp.o.d"
+  "/home/arie/map_generator/src/simulator/src/sensor_simulator.cpp" "simulator/CMakeFiles/simulator.dir/src/sensor_simulator.cpp.o" "gcc" "simulator/CMakeFiles/simulator.dir/src/sensor_simulator.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

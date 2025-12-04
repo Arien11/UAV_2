@@ -7,7 +7,7 @@
 
     <!-- 启动test_1节点 -->
     <node pkg="test" type="test_1" name="test_1" output="screen">
-        <param name="pcd_file" value="$(find simulator)/worlds/generated_env/seed_5.pcd"  />
+        <param name="pcd_file" value="$(find simulator)/worlds/generated_env/seed_6.pcd"  />
         <param name="frame_id" value="world"  />
         <remap from="odom" to="/sim/odom" />
     </node>

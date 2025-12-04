@@ -2265,162 +2265,6 @@ trajectory_msgs_generate_messages_py/fast:
 .PHONY : trajectory_msgs_generate_messages_py/fast
 
 #=============================================================================
-# Target rules for targets named pcl_msgs_generate_messages_cpp
-
-# Build rule for target.
-pcl_msgs_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pcl_msgs_generate_messages_cpp
-.PHONY : pcl_msgs_generate_messages_cpp
-
-# fast build rule for target.
-pcl_msgs_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_cpp.dir/build
-.PHONY : pcl_msgs_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named pcl_msgs_generate_messages_eus
-
-# Build rule for target.
-pcl_msgs_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pcl_msgs_generate_messages_eus
-.PHONY : pcl_msgs_generate_messages_eus
-
-# fast build rule for target.
-pcl_msgs_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_eus.dir/build
-.PHONY : pcl_msgs_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named pcl_msgs_generate_messages_lisp
-
-# Build rule for target.
-pcl_msgs_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pcl_msgs_generate_messages_lisp
-.PHONY : pcl_msgs_generate_messages_lisp
-
-# fast build rule for target.
-pcl_msgs_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_lisp.dir/build
-.PHONY : pcl_msgs_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named pcl_msgs_generate_messages_nodejs
-
-# Build rule for target.
-pcl_msgs_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pcl_msgs_generate_messages_nodejs
-.PHONY : pcl_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-pcl_msgs_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_nodejs.dir/build
-.PHONY : pcl_msgs_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named pcl_msgs_generate_messages_py
-
-# Build rule for target.
-pcl_msgs_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pcl_msgs_generate_messages_py
-.PHONY : pcl_msgs_generate_messages_py
-
-# fast build rule for target.
-pcl_msgs_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/build.make simulator/CMakeFiles/pcl_msgs_generate_messages_py.dir/build
-.PHONY : pcl_msgs_generate_messages_py/fast
-
-#=============================================================================
-# Target rules for targets named pcl_ros_gencfg
-
-# Build rule for target.
-pcl_ros_gencfg: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pcl_ros_gencfg
-.PHONY : pcl_ros_gencfg
-
-# fast build rule for target.
-pcl_ros_gencfg/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pcl_ros_gencfg.dir/build.make simulator/CMakeFiles/pcl_ros_gencfg.dir/build
-.PHONY : pcl_ros_gencfg/fast
-
-#=============================================================================
-# Target rules for targets named nodelet_topic_tools_gencfg
-
-# Build rule for target.
-nodelet_topic_tools_gencfg: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nodelet_topic_tools_gencfg
-.PHONY : nodelet_topic_tools_gencfg
-
-# fast build rule for target.
-nodelet_topic_tools_gencfg/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/build.make simulator/CMakeFiles/nodelet_topic_tools_gencfg.dir/build
-.PHONY : nodelet_topic_tools_gencfg/fast
-
-#=============================================================================
-# Target rules for targets named topic_tools_generate_messages_cpp
-
-# Build rule for target.
-topic_tools_generate_messages_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 topic_tools_generate_messages_cpp
-.PHONY : topic_tools_generate_messages_cpp
-
-# fast build rule for target.
-topic_tools_generate_messages_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_cpp.dir/build
-.PHONY : topic_tools_generate_messages_cpp/fast
-
-#=============================================================================
-# Target rules for targets named topic_tools_generate_messages_eus
-
-# Build rule for target.
-topic_tools_generate_messages_eus: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 topic_tools_generate_messages_eus
-.PHONY : topic_tools_generate_messages_eus
-
-# fast build rule for target.
-topic_tools_generate_messages_eus/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_eus.dir/build
-.PHONY : topic_tools_generate_messages_eus/fast
-
-#=============================================================================
-# Target rules for targets named topic_tools_generate_messages_lisp
-
-# Build rule for target.
-topic_tools_generate_messages_lisp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 topic_tools_generate_messages_lisp
-.PHONY : topic_tools_generate_messages_lisp
-
-# fast build rule for target.
-topic_tools_generate_messages_lisp/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_lisp.dir/build
-.PHONY : topic_tools_generate_messages_lisp/fast
-
-#=============================================================================
-# Target rules for targets named topic_tools_generate_messages_nodejs
-
-# Build rule for target.
-topic_tools_generate_messages_nodejs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 topic_tools_generate_messages_nodejs
-.PHONY : topic_tools_generate_messages_nodejs
-
-# fast build rule for target.
-topic_tools_generate_messages_nodejs/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_nodejs.dir/build
-.PHONY : topic_tools_generate_messages_nodejs/fast
-
-#=============================================================================
-# Target rules for targets named topic_tools_generate_messages_py
-
-# Build rule for target.
-topic_tools_generate_messages_py: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 topic_tools_generate_messages_py
-.PHONY : topic_tools_generate_messages_py
-
-# fast build rule for target.
-topic_tools_generate_messages_py/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/topic_tools_generate_messages_py.dir/build.make simulator/CMakeFiles/topic_tools_generate_messages_py.dir/build
-.PHONY : topic_tools_generate_messages_py/fast
-
-#=============================================================================
 # Target rules for targets named simulator
 
 # Build rule for target.
@@ -2434,17 +2278,17 @@ simulator/fast:
 .PHONY : simulator/fast
 
 #=============================================================================
-# Target rules for targets named pointcloud_publisher
+# Target rules for targets named test_sensor
 
 # Build rule for target.
-pointcloud_publisher: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 pointcloud_publisher
-.PHONY : pointcloud_publisher
+test_sensor: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_sensor
+.PHONY : test_sensor
 
 # fast build rule for target.
-pointcloud_publisher/fast:
-	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/pointcloud_publisher.dir/build.make simulator/CMakeFiles/pointcloud_publisher.dir/build
-.PHONY : pointcloud_publisher/fast
+test_sensor/fast:
+	$(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/test_sensor.dir/build.make simulator/CMakeFiles/test_sensor.dir/build
+.PHONY : test_sensor/fast
 
 #=============================================================================
 # Target rules for targets named _catkin_empty_exported_target
@@ -2582,13 +2426,6 @@ help:
 	@echo "... nodelet_generate_messages_lisp"
 	@echo "... nodelet_generate_messages_nodejs"
 	@echo "... nodelet_generate_messages_py"
-	@echo "... nodelet_topic_tools_gencfg"
-	@echo "... pcl_msgs_generate_messages_cpp"
-	@echo "... pcl_msgs_generate_messages_eus"
-	@echo "... pcl_msgs_generate_messages_lisp"
-	@echo "... pcl_msgs_generate_messages_nodejs"
-	@echo "... pcl_msgs_generate_messages_py"
-	@echo "... pcl_ros_gencfg"
 	@echo "... quadrotor_msgs_gencpp"
 	@echo "... quadrotor_msgs_generate_messages"
 	@echo "... quadrotor_msgs_generate_messages_cpp"
@@ -2645,11 +2482,6 @@ help:
 	@echo "... tf_generate_messages_lisp"
 	@echo "... tf_generate_messages_nodejs"
 	@echo "... tf_generate_messages_py"
-	@echo "... topic_tools_generate_messages_cpp"
-	@echo "... topic_tools_generate_messages_eus"
-	@echo "... topic_tools_generate_messages_lisp"
-	@echo "... topic_tools_generate_messages_nodejs"
-	@echo "... topic_tools_generate_messages_py"
 	@echo "... trajectory_msgs_generate_messages_cpp"
 	@echo "... trajectory_msgs_generate_messages_eus"
 	@echo "... trajectory_msgs_generate_messages_lisp"
@@ -2667,7 +2499,6 @@ help:
 	@echo "... network_control_node"
 	@echo "... plan_env"
 	@echo "... plan_search"
-	@echo "... pointcloud_publisher"
 	@echo "... pose_utils"
 	@echo "... quadrotor_dynamics"
 	@echo "... quadrotor_simulator_so3"
@@ -2675,6 +2506,7 @@ help:
 	@echo "... so3_control_nodelet"
 	@echo "... test_1"
 	@echo "... test_2"
+	@echo "... test_sensor"
 	@echo "... uav_utils-test"
 .PHONY : help
 

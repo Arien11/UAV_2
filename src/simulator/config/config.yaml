@@ -1,0 +1,5 @@
+resolution: 0.1        # 地图分辨率
+depth_fps: 33.0
+
+# 预先建立的点云地图 
+pcd_file: "src/simulator/worlds/generated_env/seed_6.pcd"

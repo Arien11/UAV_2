@@ -1,6 +1,7 @@
 #include <ros/ros.h>
 #include <plan_env/grid_map.h>
 #include <simulator/pointcloud_pub.h>
+#include <simulator/sensor_simulator.h>
 #include <plan_search/a_star.h>
 #include <iostream>
 #include <quadrotor_msgs/PositionCommand.h>
@@ -133,6 +134,8 @@ int main(int argc, char** argv)
     
     grid_map = std::make_shared<GridMap>();
     grid_map->initMap(nh);
+
+    SensorSimulator sensor_simulator_(nh);
 
     astar_ = std::make_shared<plan_search::Astar>();
     astar_->setParam(nh);

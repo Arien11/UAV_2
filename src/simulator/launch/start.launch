@@ -1,4 +1,5 @@
 <launch>
+  <include file="$(find test)/launch/quadrotor_sim.launch" />    
   <!-- <arg name="paused" value="false"/>
   <arg name="verbose" value="false"/>
   <arg name="use_sim_time" value="true"/>
@@ -19,18 +20,21 @@
 
   <!-- PCD to PointCloud -->
   <!-- 参数设置 -->
-  <arg name="pcd_file" default="$(find simulator)/worlds/generated_env/seed_6.pcd" />
+  <!-- <arg name="pcd_file" default="$(find simulator)/worlds/generated_env/seed_6.pcd" />
   <arg name="topic_name" default="/pointcloud_map" />
   <arg name="frame_id" default="map" />
-  <arg name="publish_rate" default="1.0" />
+  <arg name="publish_rate" default="1.0" /> -->
   <!-- PointCloud Node Pub -->
-  <node name="pointcloud_publisher" pkg="simulator" type="pointcloud_publisher" output="screen">
+  <!-- <node name="pointcloud_publisher" pkg="simulator" type="pointcloud_publisher" output="screen">
       <param name="pcd_file" value="$(arg pcd_file)" />
       <param name="topic_name" value="$(arg topic_name)" />
       <param name="frame_id" value="$(arg frame_id)" />
       <param name="publish_rate" value="$(arg publish_rate)" />
-  </node>
+  </node> -->
 
+  <node name="sensor_simulator" pkg="simulator" type="test_sensor" output="screen">
+    
+  </node>
   <!-- 发布机器人模型 send robot urdf to param server -->
   <!-- <param name="robot_description" command="cat '$(find simulator)/urdf/quadcopter.urdf'" /> -->
   <!-- 设置机器人的初始位置 -->
