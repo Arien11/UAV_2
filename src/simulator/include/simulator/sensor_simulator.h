@@ -18,8 +18,12 @@ public:
         // 读取配置文件 ========================================
         // YAML::Node config = YAML::LoadFile("/home/arie/map_generator/src/simulator/config/config.yaml");
         std::string pcd_file = "/home/arie/map_generator/src/simulator/worlds/generated_env/seed_6.pcd";
-        float depth_fps =  33.0f;
-        
+        float depth_fps =  33;
+        float lidar_fps =  10;
+        float vertical_angle_end = 15.0f;           // 垂直角度范围的结束角度
+        float vertical_angle_start = -15.0f;        // 垂直角度范围的开始角度
+        int vertical_lines = 16;                   // 扫描行数
+        int horizontal_num = 360;
         // 读取点云文件 ========================================  
         cloud = pcl::PointCloud<pcl::PointXYZ>::Ptr(new pcl::PointCloud<pcl::PointXYZ>());
         pcl::PointCloud<pcl::PointXYZ>::Ptr orig_cloud(new pcl::PointCloud<pcl::PointXYZ>());
@@ -41,18 +45,22 @@ public:
         std::cout << "Octree Completed..." << std::endl;
 
         // ROS通信 ========================================
-        image_pub_ = nh_.advertise<sensor_msgs::Image>("/depth_image", 10);
-        point_cloud_pub_ = nh_.advertise<pcl::PointCloud<pcl::PointXYZ>>("/point_cloud", 10);
+        image_pub_ = nh_.advertise<sensor_msgs::Image>("/depth_image", 1);
+        point_cloud_pub_ = nh_.advertise<pcl::PointCloud<pcl::PointXYZ>>("/Simulidar_points", 1);
 
-        odom_sub_ = nh_.subscribe<nav_msgs::Odometry>("/sim/odom", 10, &SensorSimulator::odomCallback, this);
+        odom_sub_ = nh_.subscribe<nav_msgs::Odometry>("/sim/odom", 1, &SensorSimulator::odomCallback, this);
         
         timer_depth_ = nh_.createTimer(ros::Duration(1 / depth_fps), &SensorSimulator::timerDepthCallback, this);
+        timer_lidar = nh_.createTimer(ros::Duration(1 / lidar_fps), &SensorSimulator::timerLidarCallback, this);
+       
     }
     // ~SensorSimulator();
     
     cv::Mat renderDepthImage();
+    pcl::PointCloud<pcl::PointXYZ> renderLidarPointcloud();
     void odomCallback(const nav_msgs::Odometry::ConstPtr &msg);
     void timerDepthCallback(const ros::TimerEvent& event);
+    void timerLidarCallback(const ros::TimerEvent& event);
 
 private:
 
@@ -64,7 +72,7 @@ private:
     // point cloud ptr
     pcl::PointCloud<pcl::PointXYZ>::Ptr cloud;
     pcl::octree::OctreePointCloudSearch<pcl::PointXYZ>::Ptr octree;
-    // camera param
+    // default camera param
     float fx = 80.0f; // focal length x
     float fy = 80.0f; // focal length y
     float cx = 80.0f; // principal point x (image center)
@@ -73,12 +81,24 @@ private:
     int image_height = 90;
     float max_depth_dist{20};
     bool normalize_depth{false};
+    bool render_depth{false};
+
+    // default lidar param
+    int vertical_lines = 16;            // 纵向16线
+    float vertical_angle_start = -15.0; // 起始垂直角度
+    float vertical_angle_end = 15.0;    // 结束垂直角度
+    int horizontal_num = 360;           // 水平360点
+    float horizontal_resolution = 1.0;  // 水平分辨率为1度
+    float max_lidar_dist{50};
+    bool render_lidar{true};
+
+
 
     ros::NodeHandle nh_;
     ros::Publisher image_pub_, point_cloud_pub_;
 
     ros::Subscriber odom_sub_;
-    ros::Timer timer_depth_, timer_2;
+    ros::Timer timer_depth_, timer_lidar;
 };
 
 

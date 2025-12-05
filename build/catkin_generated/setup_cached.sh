@@ -7,5 +7,5 @@
 # new environment variables
 
 # modified environment variables
-export LD_LIBRARY_PATH='/home/arie/map_generator/devel/lib:/home/arie/NavRL_ws/devel/lib:/opt/ros/noetic/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins'
+export LD_LIBRARY_PATH='/home/arie/map_generator/devel/lib:/home/arie/NavRL_ws/devel/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo-11/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins:/opt/ros/noetic/lib:/home/arie/NavRL_ws/src/ros1/uav_simulator/plugins'
 export PWD='/home/arie/map_generator/build'

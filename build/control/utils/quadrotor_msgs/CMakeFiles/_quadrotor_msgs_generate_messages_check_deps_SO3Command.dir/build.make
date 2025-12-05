@@ -67,7 +67,7 @@ include control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_message
 include control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SO3Command.dir/progress.make
 
 control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SO3Command:
-	cd /home/arie/map_generator/build/control/utils/quadrotor_msgs && ../../../catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py quadrotor_msgs /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/SO3Command.msg std_msgs/Header:geometry_msgs/Vector3:quadrotor_msgs/AuxCommand:geometry_msgs/Quaternion
+	cd /home/arie/map_generator/build/control/utils/quadrotor_msgs && ../../../catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py quadrotor_msgs /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/SO3Command.msg geometry_msgs/Quaternion:geometry_msgs/Vector3:quadrotor_msgs/AuxCommand:std_msgs/Header
 
 control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SO3Command.dir/codegen:
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_SO3Command.dir/codegen
