@@ -9,7 +9,6 @@
                 "/opt/ros/noetic/include/**",
                 "/usr/include/**",
                 "${workspaceFolder}/src/simulator/include/**",
-                "${workspaceFolder}/src/plan_env/include/**",
                 "${workspaceFolder}/src/plan_search/include/**",
                 "${workspaceFolder}/src/control/so3_control/include/**",
                 "${workspaceFolder}/src/control/so3_quadrotor_simulator/include/**",

@@ -1,5 +1,6 @@
 #include "simulator/grid_map.h"
 
+
 void GridMap::initMap(ros::NodeHandle& nh)
 {
     double x_size, y_size, z_size;
@@ -17,8 +18,8 @@ void GridMap::initMap(ros::NodeHandle& nh)
     mp_.map_min_boundary_ = mp_.map_origin_;                        // -x_size / 2.0, -y_size / 2.0, mp_.ground_height_
     mp_.map_max_boundary_ = mp_.map_origin_ + mp_.map_size_;        // x_size / 2.0, y_size / 2.0, mp_.ground_height_+ z_size
 
-    std::cout << "map_min_boundaryL: " << mp_.map_min_boundary_(0) << ", " << mp_.map_min_boundary_(1) << ", " << mp_.map_min_boundary_(2) << std::endl;
-    std::cout << "map_max_boundary: " << mp_.map_max_boundary_(0) << ", " << mp_.map_max_boundary_(1) << ", " << mp_.map_max_boundary_(2) << std::endl;
+    std::cout << "min_boundary: " << mp_.map_min_boundary_(0) << ", " << mp_.map_min_boundary_(1) << ", " << mp_.map_min_boundary_(2) << std::endl;
+    std::cout << "max_boundary: " << mp_.map_max_boundary_(0) << ", " << mp_.map_max_boundary_(1) << ", " << mp_.map_max_boundary_(2) << std::endl;
 
     for (int i = 0; i < 3; ++i)
         mp_.map_voxel_num_(i) = ceil(mp_.map_size_(i) / mp_.resolution_);
@@ -215,7 +216,7 @@ void GridMap::updateOccupancyCallback(const ros::TimerEvent& /*event*/)
 
 }
 
-void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)          // 接收点云数据并对其进行处理
+void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)          // 接收局部点云数据并对其进行处理
 {
     pcl::PointCloud<pcl::PointXYZ> latest_cloud;
     pcl::fromROSMsg(*msg, latest_cloud);
@@ -226,55 +227,87 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)        
     }
     if (isnan(md_.camera_pos_(0)) || isnan(md_.camera_pos_(1)) || isnan(md_.camera_pos_(2)))
         return;
-    
     // std::cout << "have data!" << std::endl;
     
     this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, md_.camera_pos_ + mp_.local_update_range_);
     pcl::PointXYZ pt;
-    // Eigen::Vector3d p3d, p3d_inf;
-
-    // int inf_step = ceil(mp_.obstacles_inflation_ / mp_.resolution_);
-    // int inf_step_z = 1;
-    // double max_x, max_y, max_z, min_x, min_y, min_z;
-
-    // // 边界重置
-    // min_x = mp_.map_max_boundary_(0);
-    // min_y = mp_.map_max_boundary_(1);
-    // min_z = mp_.map_max_boundary_(2);
-
-    // max_x = mp_.map_min_boundary_(0);
-    // max_y = mp_.map_min_boundary_(1);
-    // max_z = mp_.map_min_boundary_(2);
 
     // 遍历点云数据，我要做的是对障碍物作出标记，点云每个点本身就是障碍物的位置，只需要将点云坐标转换为栅格地图索引就可以了
     // 测试环节，我要做的是对全局范围内的障碍物作出标记，
+
+
+
     if(!MapData_Init_flag)
     {
-        std::cout << "gloabl buffer init" << std::endl;
-        for (size_t i = 0; i < latest_cloud.points.size(); ++i)
+        // std::cout << "gloabl buffer init" << std::endl;
+        // for (size_t i = 0; i < latest_cloud.points.size(); ++i)
+        // {
+        //     pt = latest_cloud.points[i];
+        //     Eigen::Vector3d obstacle_pos(pt.x, pt.y, pt.z);
+        //     // p3d(0) = pt.x, p3d(1) = pt.y, p3d(2) = pt.z;
+        //     // std::cout << "point: " << pt.x << " " << pt.y << " " << pt.z << std::endl;
+        //     /* point inside update range */
+        //     // Eigen::Vector3d dist = p3d - md_.camera_pos_;
+        //     // Eigen::Vector3i inf_pt;
+
+        //     if(!isInMap(obstacle_pos))
+        //     {
+        //         continue;
+        //     }
+
+        //     // 将障碍物位置转换为栅格索引
+        //     Eigen::Vector3i obstacle_idx;
+        //     posToIndex(obstacle_pos, obstacle_idx);    
+
+        //     int address = toAddress(obstacle_idx);
+        //     md_.occupancy_buffer_inflate_[address] = 1;
+        //     // obstacle_count++;
+        // }
+        // MapData_Init_flag = true;
+        // std::cout << "gloabl buffer init completed" << std::endl;
+
+        std::cout << "global Vox init" << std::endl;
+
+        // 小量，防止边界被截断
+        const float epsilon = 0.001f;  
+
+        // 获得点云的边界                                     
+        Eigen::Vector4f min_pt, max_pt;
+        pcl::getMinMax3D(latest_cloud, min_pt, max_pt);       
+        Eigen::Vector3f origin(min_pt(0), min_pt(1), min_pt(2));    
+        md_.origin_x_ = origin(0);
+        md_.origin_y_ = origin(1);
+        md_.origin_z_ = origin(2);
+
+        // 地图尺寸获取与边界处理
+        float length = max_pt(0) - min_pt(0) + 2 * epsilon;                 
+        float width  = max_pt(1) - min_pt(1) + 2 * epsilon;         
+        float height = max_pt(2) - min_pt(2) + 2 * epsilon;
+        Eigen::Vector3f map_size(length, width, height);            
+
+        // 栅格地图尺寸获取
+        Eigen::Vector3i grid_size;
+        grid_size(0) = ceil(map_size(0) / mp_.resolution_);
+        grid_size(1) = ceil(map_size(1) / mp_.resolution_);
+        grid_size(2) = ceil(map_size(2) / mp_.resolution_);
+        int grid_total_size = grid_size(0) * grid_size(1) * grid_size(2);
+
+        float occupy_threshold_ = 1;
+        float raycast_step_ = mp_.resolution_;
+
+        // 点云转占据栅格地图
+        std::vector<int> h_map(grid_total_size, 0);
+        for(size_t i = 0; i < latest_cloud.points.size(); i++)
         {
-            pt = latest_cloud.points[i];
-            Eigen::Vector3d obstacle_pos(pt.x, pt.y, pt.z);
-            // p3d(0) = pt.x, p3d(1) = pt.y, p3d(2) = pt.z;
-            // std::cout << "point: " << pt.x << " " << pt.y << " " << pt.z << std::endl;
-            /* point inside update range */
-            // Eigen::Vector3d dist = p3d - md_.camera_pos_;
-            // Eigen::Vector3i inf_pt;
-
-            if(!isInMap(obstacle_pos))
+            // 每个点云转换为栅格地图索引
+            Eigen::Vector3f point(latest_cloud.points[i].x + epsilon, latest_cloud.points[i].y + epsilon, latest_cloud.points[i].z + epsilon);
+            int idx = Vox2Idx(Pos2Vox(point));
+            if(idx < grid_total_size)
             {
-                continue;
+                h_map[idx]++;
             }
-
-            // 将障碍物位置转换为栅格索引
-            Eigen::Vector3i obstacle_idx;
-            posToIndex(obstacle_pos, obstacle_idx);    
-
-            int address = toAddress(obstacle_idx);
-            md_.occupancy_buffer_inflate_[address] = 1;
-            // obstacle_count++;
         }
-        MapData_Init_flag = true;
+
         std::cout << "gloabl buffer init completed" << std::endl;
     }
 

@@ -11,10 +11,13 @@
 #include <nav_msgs/Odometry.h>
 #include <pcl/octree/octree_search.h>
 #include <yaml-cpp/yaml.h>
+#include <simulator/grid_map.h>
+
 class SensorSimulator
 {
 public:
     SensorSimulator(ros::NodeHandle& nh_){
+        std::cout << "SimuSensor Init ..."  << std::endl;
         // 读取配置文件 ========================================
         // YAML::Node config = YAML::LoadFile("/home/arie/map_generator/src/simulator/config/config.yaml");
         std::string pcd_file = "/home/arie/map_generator/src/simulator/worlds/generated_env/seed_6.pcd";
