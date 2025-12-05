@@ -45,6 +45,7 @@ include_directories(
 add_library(simulator
   src/pointcloud_publisher.cpp
   src/sensor_simulator.cpp
+  src/grid_map.cpp
 )
 
 target_link_libraries(simulator

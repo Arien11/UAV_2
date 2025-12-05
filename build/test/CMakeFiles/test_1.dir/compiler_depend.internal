@@ -5,8 +5,8 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o
  /home/arie/map_generator/src/test/src/test_1.cpp
  /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h
  /home/arie/map_generator/src/control/so3_control/include/so3_control/SO3Control.h
- /home/arie/map_generator/src/plan_env/include/plan_env/grid_map.h
  /home/arie/map_generator/src/plan_search/include/plan_search/a_star.h
+ /home/arie/map_generator/src/simulator/include/simulator/grid_map.h
  /home/arie/map_generator/src/simulator/include/simulator/pointcloud_pub.h
  /home/arie/map_generator/src/simulator/include/simulator/sensor_simulator.h
  /opt/ros/noetic/include/cv_bridge/cv_bridge.h

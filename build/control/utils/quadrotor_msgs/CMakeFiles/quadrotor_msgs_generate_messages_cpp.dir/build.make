@@ -108,24 +108,24 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp: /h
 
 /home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/lib/gencpp/gen_cpp.py
 /home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/Odometry.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/nav_msgs/msg/Odometry.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Twist.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Vector3.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Pose.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Quaternion.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Point.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/TwistWithCovariance.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/nav_msgs/msg/Odometry.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/PoseWithCovariance.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Point.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Twist.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Pose.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Quaternion.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/geometry_msgs/msg/Vector3.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/Odometry.h: /opt/ros/noetic/share/gencpp/msg.h.template
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Generating C++ code from quadrotor_msgs/Odometry.msg"
 	cd /home/arie/map_generator/src/control/utils/quadrotor_msgs && /home/arie/map_generator/build/catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/gencpp/cmake/../../../lib/gencpp/gen_cpp.py /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/Odometry.msg -Iquadrotor_msgs:/home/arie/map_generator/src/control/utils/quadrotor_msgs/msg -Igeometry_msgs:/opt/ros/noetic/share/geometry_msgs/cmake/../msg -Inav_msgs:/opt/ros/noetic/share/nav_msgs/cmake/../msg -Istd_msgs:/opt/ros/noetic/share/std_msgs/cmake/../msg -Iactionlib_msgs:/opt/ros/noetic/share/actionlib_msgs/cmake/../msg -p quadrotor_msgs -o /home/arie/map_generator/devel/include/quadrotor_msgs -e /opt/ros/noetic/share/gencpp/cmake/..
 
 /home/arie/map_generator/devel/include/quadrotor_msgs/OutputData.h: /opt/ros/noetic/lib/gencpp/gen_cpp.py
 /home/arie/map_generator/devel/include/quadrotor_msgs/OutputData.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/OutputData.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/OutputData.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/OutputData.h: /opt/ros/noetic/share/geometry_msgs/msg/Quaternion.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/OutputData.h: /opt/ros/noetic/share/geometry_msgs/msg/Vector3.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/OutputData.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/OutputData.h: /opt/ros/noetic/share/gencpp/msg.h.template
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating C++ code from quadrotor_msgs/OutputData.msg"
 	cd /home/arie/map_generator/src/control/utils/quadrotor_msgs && /home/arie/map_generator/build/catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/gencpp/cmake/../../../lib/gencpp/gen_cpp.py /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/OutputData.msg -Iquadrotor_msgs:/home/arie/map_generator/src/control/utils/quadrotor_msgs/msg -Igeometry_msgs:/opt/ros/noetic/share/geometry_msgs/cmake/../msg -Inav_msgs:/opt/ros/noetic/share/nav_msgs/cmake/../msg -Istd_msgs:/opt/ros/noetic/share/std_msgs/cmake/../msg -Iactionlib_msgs:/opt/ros/noetic/share/actionlib_msgs/cmake/../msg -p quadrotor_msgs -o /home/arie/map_generator/devel/include/quadrotor_msgs -e /opt/ros/noetic/share/gencpp/cmake/..
@@ -146,19 +146,19 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp: /h
 
 /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h: /opt/ros/noetic/lib/gencpp/gen_cpp.py
 /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/PositionCommand.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h: /opt/ros/noetic/share/geometry_msgs/msg/Point.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h: /opt/ros/noetic/share/geometry_msgs/msg/Vector3.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h: /opt/ros/noetic/share/gencpp/msg.h.template
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating C++ code from quadrotor_msgs/PositionCommand.msg"
 	cd /home/arie/map_generator/src/control/utils/quadrotor_msgs && /home/arie/map_generator/build/catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/gencpp/cmake/../../../lib/gencpp/gen_cpp.py /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/PositionCommand.msg -Iquadrotor_msgs:/home/arie/map_generator/src/control/utils/quadrotor_msgs/msg -Igeometry_msgs:/opt/ros/noetic/share/geometry_msgs/cmake/../msg -Inav_msgs:/opt/ros/noetic/share/nav_msgs/cmake/../msg -Istd_msgs:/opt/ros/noetic/share/std_msgs/cmake/../msg -Iactionlib_msgs:/opt/ros/noetic/share/actionlib_msgs/cmake/../msg -p quadrotor_msgs -o /home/arie/map_generator/devel/include/quadrotor_msgs -e /opt/ros/noetic/share/gencpp/cmake/..
 
 /home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /opt/ros/noetic/lib/gencpp/gen_cpp.py
 /home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/SO3Command.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /opt/ros/noetic/share/geometry_msgs/msg/Quaternion.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /opt/ros/noetic/share/geometry_msgs/msg/Vector3.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/AuxCommand.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /opt/ros/noetic/share/geometry_msgs/msg/Quaternion.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/AuxCommand.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /opt/ros/noetic/share/geometry_msgs/msg/Vector3.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/SO3Command.h: /opt/ros/noetic/share/gencpp/msg.h.template
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating C++ code from quadrotor_msgs/SO3Command.msg"
 	cd /home/arie/map_generator/src/control/utils/quadrotor_msgs && /home/arie/map_generator/build/catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/gencpp/cmake/../../../lib/gencpp/gen_cpp.py /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/SO3Command.msg -Iquadrotor_msgs:/home/arie/map_generator/src/control/utils/quadrotor_msgs/msg -Igeometry_msgs:/opt/ros/noetic/share/geometry_msgs/cmake/../msg -Inav_msgs:/opt/ros/noetic/share/nav_msgs/cmake/../msg -Istd_msgs:/opt/ros/noetic/share/std_msgs/cmake/../msg -Iactionlib_msgs:/opt/ros/noetic/share/actionlib_msgs/cmake/../msg -p quadrotor_msgs -o /home/arie/map_generator/devel/include/quadrotor_msgs -e /opt/ros/noetic/share/gencpp/cmake/..
@@ -186,8 +186,8 @@ control/utils/quadrotor_msgs/CMakeFiles/quadrotor_msgs_generate_messages_cpp: /h
 
 /home/arie/map_generator/devel/include/quadrotor_msgs/TRPYCommand.h: /opt/ros/noetic/lib/gencpp/gen_cpp.py
 /home/arie/map_generator/devel/include/quadrotor_msgs/TRPYCommand.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/TRPYCommand.msg
-/home/arie/map_generator/devel/include/quadrotor_msgs/TRPYCommand.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/AuxCommand.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/TRPYCommand.h: /opt/ros/noetic/share/std_msgs/msg/Header.msg
+/home/arie/map_generator/devel/include/quadrotor_msgs/TRPYCommand.h: /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/AuxCommand.msg
 /home/arie/map_generator/devel/include/quadrotor_msgs/TRPYCommand.h: /opt/ros/noetic/share/gencpp/msg.h.template
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/arie/map_generator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Generating C++ code from quadrotor_msgs/TRPYCommand.msg"
 	cd /home/arie/map_generator/src/control/utils/quadrotor_msgs && /home/arie/map_generator/build/catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/gencpp/cmake/../../../lib/gencpp/gen_cpp.py /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/TRPYCommand.msg -Iquadrotor_msgs:/home/arie/map_generator/src/control/utils/quadrotor_msgs/msg -Igeometry_msgs:/opt/ros/noetic/share/geometry_msgs/cmake/../msg -Inav_msgs:/opt/ros/noetic/share/nav_msgs/cmake/../msg -Istd_msgs:/opt/ros/noetic/share/std_msgs/cmake/../msg -Iactionlib_msgs:/opt/ros/noetic/share/actionlib_msgs/cmake/../msg -p quadrotor_msgs -o /home/arie/map_generator/devel/include/quadrotor_msgs -e /opt/ros/noetic/share/gencpp/cmake/..

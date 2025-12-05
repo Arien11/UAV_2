@@ -1,1 +1,1 @@
-set(ORDERED_PATHS "/opt/ros/noetic/lib")
+set(ORDERED_PATHS "/home/arie/map_generator/devel/lib;/opt/ros/noetic/lib")

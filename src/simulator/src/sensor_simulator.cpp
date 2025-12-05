@@ -55,7 +55,6 @@ cv::Mat SensorSimulator::renderDepthImage()
     return depth_image;
 }
 
-
 pcl::PointCloud<pcl::PointXYZ> SensorSimulator::renderLidarPointcloud()
 {
     Eigen::Matrix3f R_wc = quat.toRotationMatrix();
@@ -159,7 +158,6 @@ void SensorSimulator::timerLidarCallback(const ros::TimerEvent& event)
 
     point_cloud_pub_.publish(msg);
 }
-
 
 void SensorSimulator::odomCallback(const nav_msgs::Odometry::ConstPtr &msg)
 {

@@ -7,7 +7,6 @@
 subdirs("control/utils/mavros_msgs")
 subdirs("control/utils/quadrotor_msgs")
 subdirs("control/utils/cmake_utils")
-subdirs("plan_env")
 subdirs("plan_search")
 subdirs("control/utils/pose_utils")
 subdirs("control/so3_control")

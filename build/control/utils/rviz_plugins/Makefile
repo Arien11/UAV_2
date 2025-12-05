@@ -172,6 +172,76 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_cpp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+rviz_generate_messages_cpp: control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_cpp.dir/rule
+.PHONY : rviz_generate_messages_cpp
+
+# fast build rule for target.
+rviz_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_cpp.dir/build.make control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_cpp.dir/build
+.PHONY : rviz_generate_messages_cpp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_eus.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+rviz_generate_messages_eus: control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_eus.dir/rule
+.PHONY : rviz_generate_messages_eus
+
+# fast build rule for target.
+rviz_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_eus.dir/build.make control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_eus.dir/build
+.PHONY : rviz_generate_messages_eus/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_lisp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+rviz_generate_messages_lisp: control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_lisp.dir/rule
+.PHONY : rviz_generate_messages_lisp
+
+# fast build rule for target.
+rviz_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_lisp.dir/build.make control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_lisp.dir/build
+.PHONY : rviz_generate_messages_lisp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_nodejs.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+rviz_generate_messages_nodejs: control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_nodejs.dir/rule
+.PHONY : rviz_generate_messages_nodejs
+
+# fast build rule for target.
+rviz_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_nodejs.dir/build.make control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_nodejs.dir/build
+.PHONY : rviz_generate_messages_nodejs/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_py.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_py.dir/rule
+
+# Convenience name for target.
+rviz_generate_messages_py: control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_py.dir/rule
+.PHONY : rviz_generate_messages_py
+
+# fast build rule for target.
+rviz_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_py.dir/build.make control/utils/rviz_plugins/CMakeFiles/rviz_generate_messages_py.dir/build
+.PHONY : rviz_generate_messages_py/fast
+
+# Convenience name for target.
 control/utils/rviz_plugins/CMakeFiles/_catkin_empty_exported_target.dir/rule:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/_catkin_empty_exported_target.dir/rule
 .PHONY : control/utils/rviz_plugins/CMakeFiles/_catkin_empty_exported_target.dir/rule
@@ -184,6 +254,216 @@ _catkin_empty_exported_target: control/utils/rviz_plugins/CMakeFiles/_catkin_emp
 _catkin_empty_exported_target/fast:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/_catkin_empty_exported_target.dir/build.make control/utils/rviz_plugins/CMakeFiles/_catkin_empty_exported_target.dir/build
 .PHONY : _catkin_empty_exported_target/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_cpp: control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/rule
+.PHONY : visualization_msgs_generate_messages_cpp
+
+# fast build rule for target.
+visualization_msgs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/build.make control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_cpp.dir/build
+.PHONY : visualization_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_eus: control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_eus.dir/rule
+.PHONY : visualization_msgs_generate_messages_eus
+
+# fast build rule for target.
+visualization_msgs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_eus.dir/build.make control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_eus.dir/build
+.PHONY : visualization_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_lisp: control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/rule
+.PHONY : visualization_msgs_generate_messages_lisp
+
+# fast build rule for target.
+visualization_msgs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/build.make control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_lisp.dir/build
+.PHONY : visualization_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_nodejs: control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/rule
+.PHONY : visualization_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+visualization_msgs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/build.make control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_nodejs.dir/build
+.PHONY : visualization_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+visualization_msgs_generate_messages_py: control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_py.dir/rule
+.PHONY : visualization_msgs_generate_messages_py
+
+# fast build rule for target.
+visualization_msgs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_py.dir/build.make control/utils/rviz_plugins/CMakeFiles/visualization_msgs_generate_messages_py.dir/build
+.PHONY : visualization_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_cpp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+map_msgs_generate_messages_cpp: control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_cpp.dir/rule
+.PHONY : map_msgs_generate_messages_cpp
+
+# fast build rule for target.
+map_msgs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_cpp.dir/build.make control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_cpp.dir/build
+.PHONY : map_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_eus.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+map_msgs_generate_messages_eus: control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_eus.dir/rule
+.PHONY : map_msgs_generate_messages_eus
+
+# fast build rule for target.
+map_msgs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_eus.dir/build.make control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_eus.dir/build
+.PHONY : map_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_lisp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+map_msgs_generate_messages_lisp: control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_lisp.dir/rule
+.PHONY : map_msgs_generate_messages_lisp
+
+# fast build rule for target.
+map_msgs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_lisp.dir/build.make control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_lisp.dir/build
+.PHONY : map_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_nodejs.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+map_msgs_generate_messages_nodejs: control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_nodejs.dir/rule
+.PHONY : map_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+map_msgs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_nodejs.dir/build.make control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_nodejs.dir/build
+.PHONY : map_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_py.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+map_msgs_generate_messages_py: control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_py.dir/rule
+.PHONY : map_msgs_generate_messages_py
+
+# fast build rule for target.
+map_msgs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_py.dir/build.make control/utils/rviz_plugins/CMakeFiles/map_msgs_generate_messages_py.dir/build
+.PHONY : map_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+std_srvs_generate_messages_cpp: control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_cpp.dir/rule
+.PHONY : std_srvs_generate_messages_cpp
+
+# fast build rule for target.
+std_srvs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_cpp.dir/build.make control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_cpp.dir/build
+.PHONY : std_srvs_generate_messages_cpp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_eus.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+std_srvs_generate_messages_eus: control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_eus.dir/rule
+.PHONY : std_srvs_generate_messages_eus
+
+# fast build rule for target.
+std_srvs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_eus.dir/build.make control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_eus.dir/build
+.PHONY : std_srvs_generate_messages_eus/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+std_srvs_generate_messages_lisp: control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_lisp.dir/rule
+.PHONY : std_srvs_generate_messages_lisp
+
+# fast build rule for target.
+std_srvs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_lisp.dir/build.make control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_lisp.dir/build
+.PHONY : std_srvs_generate_messages_lisp/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+std_srvs_generate_messages_nodejs: control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_nodejs.dir/rule
+.PHONY : std_srvs_generate_messages_nodejs
+
+# fast build rule for target.
+std_srvs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build.make control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_nodejs.dir/build
+.PHONY : std_srvs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_py.dir/rule
+.PHONY : control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+std_srvs_generate_messages_py: control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_py.dir/rule
+.PHONY : std_srvs_generate_messages_py
+
+# fast build rule for target.
+std_srvs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_py.dir/build.make control/utils/rviz_plugins/CMakeFiles/std_srvs_generate_messages_py.dir/build
+.PHONY : std_srvs_generate_messages_py/fast
 
 # Convenience name for target.
 control/utils/rviz_plugins/CMakeFiles/rviz_plugins.dir/rule:
@@ -285,6 +565,26 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... _catkin_empty_exported_target"
+	@echo "... map_msgs_generate_messages_cpp"
+	@echo "... map_msgs_generate_messages_eus"
+	@echo "... map_msgs_generate_messages_lisp"
+	@echo "... map_msgs_generate_messages_nodejs"
+	@echo "... map_msgs_generate_messages_py"
+	@echo "... rviz_generate_messages_cpp"
+	@echo "... rviz_generate_messages_eus"
+	@echo "... rviz_generate_messages_lisp"
+	@echo "... rviz_generate_messages_nodejs"
+	@echo "... rviz_generate_messages_py"
+	@echo "... std_srvs_generate_messages_cpp"
+	@echo "... std_srvs_generate_messages_eus"
+	@echo "... std_srvs_generate_messages_lisp"
+	@echo "... std_srvs_generate_messages_nodejs"
+	@echo "... std_srvs_generate_messages_py"
+	@echo "... visualization_msgs_generate_messages_cpp"
+	@echo "... visualization_msgs_generate_messages_eus"
+	@echo "... visualization_msgs_generate_messages_lisp"
+	@echo "... visualization_msgs_generate_messages_nodejs"
+	@echo "... visualization_msgs_generate_messages_py"
 	@echo "... rviz_plugins"
 	@echo "... src/goal_tool.o"
 	@echo "... src/goal_tool.i"

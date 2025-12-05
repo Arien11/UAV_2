@@ -172,6 +172,146 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
+plan_search/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule
+.PHONY : plan_search/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_cpp: plan_search/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/rule
+.PHONY : sensor_msgs_generate_messages_cpp
+
+# fast build rule for target.
+sensor_msgs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build.make plan_search/CMakeFiles/sensor_msgs_generate_messages_cpp.dir/build
+.PHONY : sensor_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+.PHONY : plan_search/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_eus: plan_search/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+.PHONY : sensor_msgs_generate_messages_eus
+
+# fast build rule for target.
+sensor_msgs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make plan_search/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build
+.PHONY : sensor_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
+.PHONY : plan_search/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_lisp: plan_search/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/rule
+.PHONY : sensor_msgs_generate_messages_lisp
+
+# fast build rule for target.
+sensor_msgs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build.make plan_search/CMakeFiles/sensor_msgs_generate_messages_lisp.dir/build
+.PHONY : sensor_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
+.PHONY : plan_search/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_nodejs: plan_search/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/rule
+.PHONY : sensor_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+sensor_msgs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build.make plan_search/CMakeFiles/sensor_msgs_generate_messages_nodejs.dir/build
+.PHONY : sensor_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+.PHONY : plan_search/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_py: plan_search/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+.PHONY : sensor_msgs_generate_messages_py
+
+# fast build rule for target.
+sensor_msgs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make plan_search/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
+.PHONY : sensor_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/rule
+.PHONY : plan_search/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+tf2_msgs_generate_messages_cpp: plan_search/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/rule
+.PHONY : tf2_msgs_generate_messages_cpp
+
+# fast build rule for target.
+tf2_msgs_generate_messages_cpp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/build.make plan_search/CMakeFiles/tf2_msgs_generate_messages_cpp.dir/build
+.PHONY : tf2_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/tf2_msgs_generate_messages_eus.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/tf2_msgs_generate_messages_eus.dir/rule
+.PHONY : plan_search/CMakeFiles/tf2_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+tf2_msgs_generate_messages_eus: plan_search/CMakeFiles/tf2_msgs_generate_messages_eus.dir/rule
+.PHONY : tf2_msgs_generate_messages_eus
+
+# fast build rule for target.
+tf2_msgs_generate_messages_eus/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/tf2_msgs_generate_messages_eus.dir/build.make plan_search/CMakeFiles/tf2_msgs_generate_messages_eus.dir/build
+.PHONY : tf2_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/rule
+.PHONY : plan_search/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+tf2_msgs_generate_messages_lisp: plan_search/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/rule
+.PHONY : tf2_msgs_generate_messages_lisp
+
+# fast build rule for target.
+tf2_msgs_generate_messages_lisp/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build.make plan_search/CMakeFiles/tf2_msgs_generate_messages_lisp.dir/build
+.PHONY : tf2_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/rule
+.PHONY : plan_search/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+tf2_msgs_generate_messages_nodejs: plan_search/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/rule
+.PHONY : tf2_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+tf2_msgs_generate_messages_nodejs/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build.make plan_search/CMakeFiles/tf2_msgs_generate_messages_nodejs.dir/build
+.PHONY : tf2_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+plan_search/CMakeFiles/tf2_msgs_generate_messages_py.dir/rule:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/tf2_msgs_generate_messages_py.dir/rule
+.PHONY : plan_search/CMakeFiles/tf2_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+tf2_msgs_generate_messages_py: plan_search/CMakeFiles/tf2_msgs_generate_messages_py.dir/rule
+.PHONY : tf2_msgs_generate_messages_py
+
+# fast build rule for target.
+tf2_msgs_generate_messages_py/fast:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/tf2_msgs_generate_messages_py.dir/build.make plan_search/CMakeFiles/tf2_msgs_generate_messages_py.dir/build
+.PHONY : tf2_msgs_generate_messages_py/fast
+
+# Convenience name for target.
 plan_search/CMakeFiles/plan_search.dir/rule:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 plan_search/CMakeFiles/plan_search.dir/rule
 .PHONY : plan_search/CMakeFiles/plan_search.dir/rule
@@ -222,6 +362,16 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
+	@echo "... sensor_msgs_generate_messages_cpp"
+	@echo "... sensor_msgs_generate_messages_eus"
+	@echo "... sensor_msgs_generate_messages_lisp"
+	@echo "... sensor_msgs_generate_messages_nodejs"
+	@echo "... sensor_msgs_generate_messages_py"
+	@echo "... tf2_msgs_generate_messages_cpp"
+	@echo "... tf2_msgs_generate_messages_eus"
+	@echo "... tf2_msgs_generate_messages_lisp"
+	@echo "... tf2_msgs_generate_messages_nodejs"
+	@echo "... tf2_msgs_generate_messages_py"
 	@echo "... plan_search"
 	@echo "... src/a_star.o"
 	@echo "... src/a_star.i"

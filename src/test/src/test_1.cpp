@@ -1,5 +1,5 @@
 #include <ros/ros.h>
-#include <plan_env/grid_map.h>
+#include <simulator/grid_map.h>
 #include <simulator/pointcloud_pub.h>
 #include <simulator/sensor_simulator.h>
 #include <plan_search/a_star.h>

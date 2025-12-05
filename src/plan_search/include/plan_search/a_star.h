@@ -6,7 +6,7 @@
 #include <ros/ros.h>
 #include <unordered_map>
 
-#include <plan_env/grid_map.h>
+#include <simulator/grid_map.h>
 
 namespace plan_search
 {

@@ -437,6 +437,30 @@ test_sensor/fast:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/test_sensor.dir/build.make simulator/CMakeFiles/test_sensor.dir/build
 .PHONY : test_sensor/fast
 
+src/grid_map.o: src/grid_map.cpp.o
+.PHONY : src/grid_map.o
+
+# target to build an object file
+src/grid_map.cpp.o:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/grid_map.cpp.o
+.PHONY : src/grid_map.cpp.o
+
+src/grid_map.i: src/grid_map.cpp.i
+.PHONY : src/grid_map.i
+
+# target to preprocess a source file
+src/grid_map.cpp.i:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/grid_map.cpp.i
+.PHONY : src/grid_map.cpp.i
+
+src/grid_map.s: src/grid_map.cpp.s
+.PHONY : src/grid_map.s
+
+# target to generate assembly for a file
+src/grid_map.cpp.s:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f simulator/CMakeFiles/simulator.dir/build.make simulator/CMakeFiles/simulator.dir/src/grid_map.cpp.s
+.PHONY : src/grid_map.cpp.s
+
 src/pointcloud_publisher.o: src/pointcloud_publisher.cpp.o
 .PHONY : src/pointcloud_publisher.o
 
@@ -541,6 +565,9 @@ help:
 	@echo "... trajectory_msgs_generate_messages_py"
 	@echo "... simulator"
 	@echo "... test_sensor"
+	@echo "... src/grid_map.o"
+	@echo "... src/grid_map.i"
+	@echo "... src/grid_map.s"
 	@echo "... src/pointcloud_publisher.o"
 	@echo "... src/pointcloud_publisher.i"
 	@echo "... src/pointcloud_publisher.s"

@@ -17,7 +17,6 @@ find_package(catkin REQUIRED COMPONENTS
   tf2
 
   so3_control
-  plan_env
   plan_search
   simulator
   quadrotor_msgs
@@ -161,14 +160,12 @@ add_executable(test_2
 target_link_libraries(test_1
   ${catkin_LIBRARIES}
   plan_search
-  plan_env
   simulator
 )
 
 target_link_libraries(test_2
   ${catkin_LIBRARIES}
   plan_search
-  plan_env
   simulator
 )
 ## Rename C++ executable without prefix
