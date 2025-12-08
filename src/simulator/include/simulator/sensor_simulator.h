@@ -17,7 +17,7 @@ class SensorSimulator
 {
 public:
     SensorSimulator(ros::NodeHandle& nh_){
-        std::cout << "SimuSensor Init ..."  << std::endl;
+        std::cout << "\033[42m" << "---- SimSensor Init ----"  << "\033[0m" << std::endl;
         // 读取配置文件 ========================================
         // YAML::Node config = YAML::LoadFile("/home/arie/map_generator/src/simulator/config/config.yaml");
         std::string pcd_file = "/home/arie/map_generator/src/simulator/worlds/generated_env/seed_6.pcd";
@@ -35,11 +35,10 @@ public:
             PCL_ERROR("Couldn't read PCD file \n");
             return;
         }
-        std::cout << "Processing..." << std::endl;
         *cloud = *orig_cloud;
-
+        std::cout << "Point Cloud load Completed..." << std::endl;
         // 构建八叉树 ========================================
-        std::cout << "Building Octree..." << std::endl;
+        std::cout << "Building Octree..."  << std::endl;
         float resolution = 0.1f;
         octree = pcl::octree::OctreePointCloudSearch<pcl::PointXYZ>::Ptr(
             new pcl::octree::OctreePointCloudSearch<pcl::PointXYZ>(resolution));
@@ -55,7 +54,8 @@ public:
         
         timer_depth_ = nh_.createTimer(ros::Duration(1 / depth_fps), &SensorSimulator::timerDepthCallback, this);
         timer_lidar = nh_.createTimer(ros::Duration(1 / lidar_fps), &SensorSimulator::timerLidarCallback, this);
-       
+
+        std::cout << "\033[42m" << "---- SimSensor Init competed----"  << "\033[0m" << "\n" << std::endl;
     }
     // ~SensorSimulator();
     

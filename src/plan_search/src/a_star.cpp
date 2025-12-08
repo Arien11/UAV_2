@@ -105,12 +105,16 @@ int Astar::search(Eigen::Vector3d start_pt, Eigen::Vector3d end_pt, std::vector<
           }
 
           // if neighbor is obstacle, skip it
-          if (grid_map_->getInflateOccupancy(neighbor_pos) == true)
+          // if (grid_map_->getInflateOccupancy(neighbor_pos) == true)
+          // {
+          //   // std::cout << "known obstacle" << std::endl;
+          //   continue;
+          // }
+          if (grid_map_->mapQuery(neighbor_pos) == true)
           {
             // std::cout << "known obstacle" << std::endl;
             continue;
           }
-
           // if neighbor is already in close_list, skip it
           if (close_list_.find(neighbor_pos) != NULL)
           {

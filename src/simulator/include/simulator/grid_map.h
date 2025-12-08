@@ -53,14 +53,16 @@ struct MappingData                  // 过程数据
     Eigen::Matrix4d cam2body_;
     Eigen::Vector3d camera_pos_, last_camera_pos_;
     Eigen::Quaterniond camera_q_, last_camera_q_;
+
     int grid_size_x_, grid_size_y_, grid_size_z_, grid_size_yz_;
+    
     cv::Mat depth_image_, last_depth_image_;
     int image_cnt_;
 
     Eigen::Vector3i local_bound_min_, local_bound_max_;
 
     float origin_x_, origin_y_, origin_z_;
-
+    Eigen::Vector3f min_boundary_, max_boundary_;       // 位置边界
     vector<Eigen::Vector3d> proj_points_;
     int proj_points_cnt;
 
@@ -76,7 +78,7 @@ public:
     void resetBuffer();
     void resetBuffer(Eigen::Vector3d min, Eigen::Vector3d max);
 
-    inline Eigen::Vector3i Pos2Vox(const Eigen::Vector3f& pos);
+    inline Eigen::Vector3i Pos2Vox(const Eigen::Vector3d& pos);
     inline Eigen::Vector3f Vox2Pos(const Eigen::Vector3i& vox);
     inline int             Vox2Idx(const Eigen::Vector3i& vox);
     inline Eigen::Vector3i Idx2Vox(int idx);
@@ -96,7 +98,7 @@ public:
     inline bool isInMap(const Eigen::Vector3d& pos);
     inline bool isInMap(const Eigen::Vector3i& idx);
     // inline bool isInMap(const);
-    inline int mapQuery(const Eigen::Vector3f &pos);
+    inline int mapQuery(const Eigen::Vector3d &pos);
 
     inline int getInflateOccupancy(Eigen::Vector3d pos);
     inline void inflatePoint(const Eigen::Vector3i& pt, int step, vector<Eigen::Vector3i>& pts);
@@ -130,7 +132,7 @@ private:
 
 };
 
-inline Eigen::Vector3i GridMap::Pos2Vox(const Eigen::Vector3f &pos)
+inline Eigen::Vector3i GridMap::Pos2Vox(const Eigen::Vector3d &pos)
 {
     Eigen::Vector3i vox;
     vox(0) = floor((pos(0) - md_.origin_x_) / mp_.resolution_);
@@ -190,25 +192,41 @@ inline void GridMap::indexToPos(const Eigen::Vector3i& id, Eigen::Vector3d& pos)
         pos(i) = mp_.map_origin_(i) + (id(i) + 0.5) * mp_.resolution_;
 }
 
-
-
+// inline bool GridMap::isInMap(const Eigen::Vector3d& pos)
+// {
+//   // std::cout << "pos: " << pos.transpose() << std::endl;
+//   if (pos(0) < mp_.map_min_boundary_(0) + 1e-4 || pos(1) < mp_.map_min_boundary_(1) + 1e-4 ||
+//       pos(2) < mp_.map_min_boundary_(2) + 1e-4)
+//   {
+//     // cout << "less than min range!" << endl;
+//     return false;
+//   }
+//   if (pos(0) > mp_.map_max_boundary_(0) - 1e-4 || pos(1) > mp_.map_max_boundary_(1) - 1e-4 ||
+//       pos(2) > mp_.map_max_boundary_(2) - 1e-4)
+//   {
+//     // cout << "greater than max range!" << endl;
+//     return false;
+//   }
+//   return true;
+// }
 inline bool GridMap::isInMap(const Eigen::Vector3d& pos)
 {
   // std::cout << "pos: " << pos.transpose() << std::endl;
-  if (pos(0) < mp_.map_min_boundary_(0) + 1e-4 || pos(1) < mp_.map_min_boundary_(1) + 1e-4 ||
-      pos(2) < mp_.map_min_boundary_(2) + 1e-4)
+  if (pos(0) < md_.min_boundary_(0) + 1e-4 || pos(1) < md_.min_boundary_(1) + 1e-4 ||
+      pos(2) < md_.min_boundary_(2) + 1e-4)
   {
     // cout << "less than min range!" << endl;
     return false;
   }
-  if (pos(0) > mp_.map_max_boundary_(0) - 1e-4 || pos(1) > mp_.map_max_boundary_(1) - 1e-4 ||
-      pos(2) > mp_.map_max_boundary_(2) - 1e-4)
+  if (pos(0) > md_.max_boundary_(0) - 1e-4 || pos(1) > md_.max_boundary_(1) - 1e-4 ||
+      pos(2) > md_.max_boundary_(2) - 1e-4)
   {
     // cout << "greater than max range!" << endl;
     return false;
   }
   return true;
 }
+
 
 inline bool GridMap::isInMap(const Eigen::Vector3i& idx)
 {
@@ -225,32 +243,25 @@ inline bool GridMap::isInMap(const Eigen::Vector3i& idx)
 
 
 
-inline int GridMap::mapQuery(const Eigen::Vector3f &pos)
-{
-  Eigen::Vector3i vox = Pos2Vox(pos);
-
-  if(vox(2) >= md_.grid_size_z_)
-    return 0;
-  if(vox(2) <= 0)
-    return 1;
-  
-  int idx = Vox2Idx(vox);
-  // if (map_cuda_[idx] > mp_.occupy_threshold_)
-  //     return 1;
-  return 0;
-}
-
-
-inline int GridMap::getInflateOccupancy(Eigen::Vector3d pos)
+inline int GridMap::mapQuery(const Eigen::Vector3d &pos)
 {
   if (!isInMap(pos))
     return -1;
-
-  Eigen::Vector3i id;
-  posToIndex(pos, id);
-
-  return int(md_.occupancy_buffer_inflate_[toAddress(id)]);
+  int idx = Vox2Idx(Pos2Vox(pos));
+  return int(md_.occupancy_buffer_inflate_[idx]);
 }
+
+
+// inline int GridMap::getInflateOccupancy(Eigen::Vector3d pos)
+// {
+//   if (!isInMap(pos))
+//     return -1;
+
+//   Eigen::Vector3i id;
+//   posToIndex(pos, id);
+
+//   return int(md_.occupancy_buffer_inflate_[toAddress(id)]);
+// }
 
 
 inline double GridMap::getResolution()

@@ -137,17 +137,19 @@ int main(int argc, char** argv)
 
     SensorSimulator sensor_simulator_(nh);
 
+    std::cout << "\033[42m" << "---- Astar Init ----"  << "\033[0m" << std::endl;
     astar_ = std::make_shared<plan_search::Astar>();
     astar_->setParam(nh);
-    cout << "Astar parameters set" << endl;
+    cout << "Astar parameters set ..." << endl;
     astar_->setGridMap(grid_map);
-    cout << "Grid map set" << endl;
+    cout << "Grid map set ... " << endl;
     astar_->init(); 
-    cout << "Astar initialized" << endl;
-
+    cout << "Astar initialized completed ..." << endl;
+    std::cout << "\033[42m" << "---- Astar Init completed ----"  << "\033[0m" << "\n" << std::endl;
+    
     // 创建定时器，每0.5秒检查一次地图初始化状态
     ros::Timer timer = nh.createTimer(ros::Duration(0.5), checkMapInitCallback);
-    
+   
     ros::spin();
     return 0;
 }

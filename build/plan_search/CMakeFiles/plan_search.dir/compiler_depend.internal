@@ -1867,8 +1867,10 @@ plan_search/CMakeFiles/plan_search.dir/src/a_star.cpp.o
  /usr/include/pcl-1.10/pcl/PolygonMesh.h
  /usr/include/pcl-1.10/pcl/TextureMesh.h
  /usr/include/pcl-1.10/pcl/Vertices.h
+ /usr/include/pcl-1.10/pcl/common/common.h
  /usr/include/pcl-1.10/pcl/common/concatenate.h
  /usr/include/pcl-1.10/pcl/common/copy_point.h
+ /usr/include/pcl-1.10/pcl/common/impl/common.hpp
  /usr/include/pcl-1.10/pcl/common/impl/copy_point.hpp
  /usr/include/pcl-1.10/pcl/common/impl/io.hpp
  /usr/include/pcl-1.10/pcl/common/io.h
