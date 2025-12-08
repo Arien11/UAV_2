@@ -23,18 +23,6 @@ typedef struct _QuadState
 
 static QuadState quad_state;
 
-void checkMapInitCallback(const ros::TimerEvent& event)
-{
-    if(grid_map->MapData_Init_flag)
-    {
-        
-    }
-    else
-    {
-        std::cout << "waiting for map init... " << std::endl;
-    }
-}
-
 
 void OdomCallback(const nav_msgs::Odometry::ConstPtr& odom)
 {
@@ -46,76 +34,70 @@ void OdomCallback(const nav_msgs::Odometry::ConstPtr& odom)
 
 void GoalCallback(const geometry_msgs::PoseStamped::ConstPtr& msg)
 {
-    // std::cout << std::endl;
-    if(grid_map->MapData_Init_flag)
+    Eigen::Vector3d start_pt(quad_state.pos);
+    
+    Eigen::Vector3d end_pt(msg->pose.position.x, msg->pose.position.y, msg->pose.position.z);
+    std::cout << "Start point: " << start_pt.transpose() << std::endl;
+    std::cout << "End point: " << end_pt.transpose() << std::endl;
+    std::vector<Eigen::Vector3d> path;
+    int success = astar_->search(start_pt, end_pt, path);
+
+    if(success)
     {
-        
-        Eigen::Vector3d start_pt(quad_state.pos);
-        
-        Eigen::Vector3d end_pt(msg->pose.position.x, msg->pose.position.y, msg->pose.position.z);
-        std::cout << "Start point: " << start_pt.transpose() << std::endl;
-        std::cout << "End point: " << end_pt.transpose() << std::endl;
-        std::vector<Eigen::Vector3d> path;
-        int success = astar_->search(start_pt, end_pt, path);
+        // ---- 可视化路径 ---- //
+        visualization_msgs::Marker path_marker;
+        path_marker.header.frame_id = "world";
+        path_marker.header.stamp = ros::Time::now();
 
-        if(success)
+        path_marker.ns = "astar/path";
+        path_marker.id = 0;
+
+        path_marker.type = visualization_msgs::Marker::LINE_STRIP;
+        path_marker.action = visualization_msgs::Marker::ADD;
+
+        path_marker.pose.orientation.w = 1.0;
+
+        path_marker.scale.x = 0.1;
+        path_marker.scale.y = 0.1;
+        path_marker.scale.z = 0.1;
+
+        path_marker.color.a = 1.0;
+        path_marker.color.r = 1.0;
+        path_marker.color.g = 0.0;
+        path_marker.color.b = 0.0;
+        quadrotor_msgs::PositionCommand cmd;
+        for (int i = 0; i < path.size(); i++)
         {
-
-            // ---- 可视化路径 ---- //
-            visualization_msgs::Marker path_marker;
-            path_marker.header.frame_id = "world";
-            path_marker.header.stamp = ros::Time::now();
-
-            path_marker.ns = "astar/path";
-            path_marker.id = 0;
-
-            path_marker.type = visualization_msgs::Marker::LINE_STRIP;
-            path_marker.action = visualization_msgs::Marker::ADD;
-
-            path_marker.pose.orientation.w = 1.0;
-
-            path_marker.scale.x = 0.1;
-            path_marker.scale.y = 0.1;
-            path_marker.scale.z = 0.1;
-
-            path_marker.color.a = 1.0;
-            path_marker.color.r = 1.0;
-            path_marker.color.g = 0.0;
-            path_marker.color.b = 0.0;
-            quadrotor_msgs::PositionCommand cmd;
-            for (int i = 0; i < path.size(); i++)
-            {
-                geometry_msgs::Point pt;
-                pt.x = path[i][0];
-                pt.y = path[i][1];
-                pt.z = path[i][2];
-                path_marker.points.push_back(pt);
-            }
-
-            path_pub_.publish(path_marker);
-
-            // ---- 发送控制指令 ---- //
-            for (int i = 0; i < path.size(); i++)
-            {
-                cmd.position.x = path[i][0];
-                cmd.position.y = path[i][1];
-                cmd.position.z = path[i][2];
-
-                // 发送控制指令
-                cmd_pub.publish(cmd);
-                
-                // 控制延时保证控制周期
-                ros::Duration(0.01).sleep();
-                ros::spinOnce();
-            }
+            geometry_msgs::Point pt;
+            pt.x = path[i][0];
+            pt.y = path[i][1];
+            pt.z = path[i][2];
+            path_marker.points.push_back(pt);
         }
-        else
+
+        path_pub_.publish(path_marker);
+
+        // ---- 发送控制指令 ---- //
+        for (int i = 0; i < path.size(); i++)
         {
-            std::cout << "Path not found!" << std::endl;
+            cmd.position.x = path[i][0];
+            cmd.position.y = path[i][1];
+            cmd.position.z = path[i][2];
+
+            // 发送控制指令
+            cmd_pub.publish(cmd);
+            
+            // 控制延时保证控制周期
+            ros::Duration(0.01).sleep();
+            ros::spinOnce();
         }
-        path.clear();
-        astar_->reset();
     }
+    else
+    {
+        std::cout << "Path not found!" << std::endl;
+    }
+    path.clear();
+    astar_->reset();
 }
 
 int main(int argc, char** argv)
@@ -129,14 +111,23 @@ int main(int argc, char** argv)
     cmd_pub = nh.advertise<quadrotor_msgs::PositionCommand>("/position_cmd", 10);
     path_pub_ = nh.advertise<visualization_msgs::Marker>("path", 10);
 
+    // 点云数据获取 ====================================
     PointCloudPublisher publisher;
     publisher.run();
-    
-    grid_map = std::make_shared<GridMap>();
-    grid_map->initMap(nh);
+    // 等待点云数据加载完成
+    while (ros::ok() && !publisher.isLoaded()) {
+        ros::Duration(0.1).sleep();
+        ros::spinOnce();
+    }
 
+    // 栅格地图获取 ====================================
+    auto cloud_ptr = publisher.getCloud();
+    grid_map = std::make_shared<GridMap>(cloud_ptr);
+
+    // 仿真传感器数据获取 ====================================
     SensorSimulator sensor_simulator_(nh);
 
+    // Astar算法执行 ====================================
     std::cout << "\033[42m" << "---- Astar Init ----"  << "\033[0m" << std::endl;
     astar_ = std::make_shared<plan_search::Astar>();
     astar_->setParam(nh);
@@ -147,9 +138,6 @@ int main(int argc, char** argv)
     cout << "Astar initialized completed ..." << endl;
     std::cout << "\033[42m" << "---- Astar Init completed ----"  << "\033[0m" << "\n" << std::endl;
     
-    // 创建定时器，每0.5秒检查一次地图初始化状态
-    ros::Timer timer = nh.createTimer(ros::Duration(0.5), checkMapInitCallback);
-   
     ros::spin();
     return 0;
 }

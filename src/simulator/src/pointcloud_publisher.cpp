@@ -14,6 +14,7 @@ PointCloudPublisher::PointCloudPublisher(): cloud_(new pcl::PointCloud<pcl::Poin
     // 加载点云数据
     if (loadPCDFile()) {
         ROS_INFO("successful load pointcloud data %ld points", cloud_->size());
+        is_loaded_ = true;
     } else {
         ROS_ERROR("can not load pointcloud data from %s", pcd_file_.c_str());
         return;
@@ -64,7 +65,7 @@ void PointCloudPublisher::timerCallback(const ros::TimerEvent& event) {
     }
     
     // 检查是否有订阅者
-    if (pub_.getNumSubscribers() == 0) {
+    if (pub_.getNumSubscribers() == 0 && is_loaded_) {
         ROS_WARN_THROTTLE(5.0, "no subscriber connected to topic: %s", topic_name_.c_str());
         return;
     }

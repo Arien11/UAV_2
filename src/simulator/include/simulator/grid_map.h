@@ -15,7 +15,7 @@
 #include <pcl/point_cloud.h>
 #include <pcl/point_types.h>
 #include <pcl_conversions/pcl_conversions.h>
-#include <pcl/common/common.h>                  // For pcl::getMinMax3D
+#include <pcl/common/common.h>               // For pcl::getMinMax3D
 #include <message_filters/subscriber.h>
 #include <message_filters/sync_policies/approximate_time.h>
 #include <message_filters/sync_policies/exact_time.h>
@@ -68,11 +68,80 @@ struct MappingData                  // 过程数据
 
 };
 
-
 class GridMap 
 {
 public:
-    GridMap(){}
+    GridMap(pcl::PointCloud<pcl::PointXYZ>::Ptr cloud){
+        std::cout << "\033[42m" << "---- gloabl vox init completed----" << "\033[0m" << std::endl;
+        mp_.resolution_ = 0.1;
+        mp_.resolution_inv_ = 1.0 / mp_.resolution_;
+
+        // 小量，防止边界被截断
+        const float epsilon = 0.001f;  
+        // 获得点云的边界                                   
+        Eigen::Vector4f min_pt, max_pt;
+        pcl::getMinMax3D(*cloud, min_pt, max_pt);       
+        md_.min_boundary_(0) = min_pt(0);
+        md_.min_boundary_(1) = min_pt(1);
+        md_.min_boundary_(2) = min_pt(2);
+        md_.max_boundary_(0) = max_pt(0);
+        md_.max_boundary_(1) = max_pt(1);
+        md_.max_boundary_(2) = max_pt(2);
+        Eigen::Vector3f origin(min_pt(0), min_pt(1), min_pt(2));    
+
+        std::cout << "min(origin): " << md_.min_boundary_(0) << ", " 
+                                     << md_.min_boundary_(1) << ", " 
+                                     << md_.min_boundary_(2) << std::endl;
+        std::cout << "max: " << md_.max_boundary_(0) << ", " 
+                             << md_.max_boundary_(1) << ", " 
+                             << md_.max_boundary_(2) << std::endl;
+
+        md_.origin_x_ = origin(0);
+        md_.origin_y_ = origin(1);
+        md_.origin_z_ = origin(2);
+
+
+        // 地图尺寸获取与边界处理
+        float length = max_pt(0) - min_pt(0) + 2 * epsilon;                 
+        float width  = max_pt(1) - min_pt(1) + 2 * epsilon;         
+        float height = max_pt(2) - min_pt(2) + 2 * epsilon;
+        Eigen::Vector3f map_size(length, width, height);            
+
+        // 栅格地图尺寸获取 ceil(mp_.map_size_(i) / mp_.resolution_);
+        Eigen::Vector3i grid_size;
+        grid_size(0) = ceil(map_size(0) / mp_.resolution_);
+        grid_size(1) = ceil(map_size(1) / mp_.resolution_);
+        grid_size(2) = ceil(map_size(2) / mp_.resolution_);
+        int grid_total_size = grid_size(0) * grid_size(1) * grid_size(2);
+        md_.occupancy_buffer_inflate_ = vector<char>(grid_total_size, 0);
+
+        md_.grid_size_x_  = grid_size(0); 
+        md_.grid_size_y_  = grid_size(1); 
+        md_.grid_size_z_  = grid_size(2); 
+        md_.grid_size_yz_ = grid_size(1) * grid_size(2);
+        std::cout << "grid_size: " << md_.grid_size_x_ << ", " 
+                                   << md_.grid_size_y_ << ", " 
+                                   << md_.grid_size_z_ << ", " 
+                                   << md_.grid_size_yz_ << std::endl;
+        float occupy_threshold_ = 1;
+        float raycast_step_ = mp_.resolution_;
+
+        // 点云转占据栅格地图
+        // std::vector<int> h_map(grid_total_size, 0);
+        for(size_t i = 0; i < cloud->points.size(); i++)
+        {
+            // 每个点云转换为栅格地图索引
+            Eigen::Vector3d point(cloud->points[i].x + epsilon, cloud->points[i].y + epsilon, cloud->points[i].z + epsilon);
+            int idx = Vox2Idx(Pos2Vox(point));
+            // std::cout << "idx: " << idx << std::endl;
+            if(idx < grid_total_size)
+            {
+                md_.occupancy_buffer_inflate_[idx] = 1;
+            }
+        }
+        MapData_Init_flag = true;
+        std::cout << "\033[42m" << "---- gloabl vox init completed----" << "\033[0m" << "\n" << std::endl;
+    }
     ~GridMap(){}
 
     void resetBuffer();
@@ -83,12 +152,6 @@ public:
     inline int             Vox2Idx(const Eigen::Vector3i& vox);
     inline Eigen::Vector3i Idx2Vox(int idx);
 
-    inline void posToIndex(const Eigen::Vector3d& pos, Eigen::Vector3i& id);
-    inline void indexToPos(const Eigen::Vector3i& id, Eigen::Vector3d& pos);
-    inline int toAddress(const Eigen::Vector3i& id);
-    inline int toAddress(int& x, int& y, int& z);
-    // inline bool isInMap(const Eigen::Vector3d& pos);
-    // inline bool isInMap(const Eigen::Vector3i& idx);
     inline void boundIndex(Eigen::Vector3i& id);
 
     void initMap(ros::NodeHandle& nh);
@@ -161,37 +224,6 @@ inline Eigen::Vector3i GridMap::Idx2Vox(int idx)
  
 }
 
-inline void GridMap::posToIndex(const Eigen::Vector3d& pos, Eigen::Vector3i& id)   // 将3D世界坐标转换为栅格索引
-{
-  for (int i = 0; i < 3; ++i)
-    id(i) = floor((pos(i) - mp_.map_origin_(i)) * mp_.resolution_inv_);
-}
-
-inline void GridMap::boundIndex(Eigen::Vector3i& id)                            // 索引边界限制
-{
-    Eigen::Vector3i id1;
-    id1(0) = max(min(id(0), mp_.map_voxel_num_(0) - 1), 0);
-    id1(1) = max(min(id(1), mp_.map_voxel_num_(1) - 1), 0);
-    id1(2) = max(min(id(2), mp_.map_voxel_num_(2) - 1), 0);
-    id = id1;
-}
-
-inline int GridMap::toAddress(const Eigen::Vector3i& id)
-{
-    return id(0) + id(1) * mp_.map_voxel_num_(0) + id(2) * mp_.map_voxel_num_(0) * mp_.map_voxel_num_(1);
-}
-
-inline int GridMap::toAddress(int& x, int& y, int& z)
-{
-    return x + y * mp_.map_voxel_num_(0) + z * mp_.map_voxel_num_(0) * mp_.map_voxel_num_(1);
-}
-
-inline void GridMap::indexToPos(const Eigen::Vector3i& id, Eigen::Vector3d& pos)   // 将栅格索引转换为3D世界坐标
-{
-    for (int i = 0; i < 3; ++i)
-        pos(i) = mp_.map_origin_(i) + (id(i) + 0.5) * mp_.resolution_;
-}
-
 // inline bool GridMap::isInMap(const Eigen::Vector3d& pos)
 // {
 //   // std::cout << "pos: " << pos.transpose() << std::endl;
@@ -234,7 +266,7 @@ inline bool GridMap::isInMap(const Eigen::Vector3i& idx)
   {
     return false;
   }
-  if (idx(0) > mp_.map_voxel_num_(0) - 1 || idx(1) > mp_.map_voxel_num_(1) - 1 || idx(2) > mp_.map_voxel_num_(2) - 1)
+  if (idx(0) > md_.grid_size_x_ - 1 || idx(1) > md_.grid_size_y_ - 1 || idx(2) > md_.grid_size_z_ - 1)
   {
     return false;
   }

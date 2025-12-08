@@ -19,7 +19,7 @@ private:
     std::string topic_name_;    // 发布的点云话题名称
     std::string frame_id_;      // 点云坐标系
     double publish_rate_;       // 发布频率
-
+    bool is_loaded_ = false;
     pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_; // 点云数据
 
 
@@ -30,6 +30,9 @@ public:
     PointCloudPublisher();      // 构造函数
     ~PointCloudPublisher();     // 析构函数
     void run();                  // 运行发布器
+    bool isLoaded() const { return is_loaded_; }
 
+    pcl::PointCloud<pcl::PointXYZ>::Ptr getCloud() const { return cloud_; }
+    size_t getCloudSize() const { return cloud_->size(); }
 };
 #endif

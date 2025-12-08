@@ -55,19 +55,19 @@ void GridMap::initMap(ros::NodeHandle& nh)
 void GridMap::resetBuffer(Eigen::Vector3d min_pos, Eigen::Vector3d max_pos)
 {
     Eigen::Vector3i min_id, max_id;
-    posToIndex(min_pos, min_id);
-    posToIndex(max_pos, max_id);
+    // posToIndex(min_pos, min_id);
+    // posToIndex(max_pos, max_id);
 
-    boundIndex(min_id);
-    boundIndex(max_id);
+    // boundIndex(min_id);
+    // boundIndex(max_id);
 
-    // 重置占用缓冲区
-    for(int x = min_id(0); x <= max_id(0); ++x)
-        for(int y = min_id(1); y <= max_id(1); ++y)
-            for(int z = min_id(2); z <= max_id(2); ++z)
-            {
-                md_.occupancy_buffer_inflate_[toAddress(x, y, z)] = 0;
-            }
+    // // 重置占用缓冲区
+    // for(int x = min_id(0); x <= max_id(0); ++x)
+    //     for(int y = min_id(1); y <= max_id(1); ++y)
+    //         for(int z = min_id(2); z <= max_id(2); ++z)
+    //         {
+    //             md_.occupancy_buffer_inflate_[toAddress(x, y, z)] = 0;
+    //         }
 }
 
 
@@ -76,17 +76,17 @@ void GridMap::clearAndInflateLocalMap()
     const int vec_margin = 5;
 
     // =============== 设置边界框的外边距 =============== //
-    Eigen::Vector3i min_cut = md_.local_bound_min_ - Eigen::Vector3i(mp_.local_map_margin_, mp_.local_map_margin_, mp_.local_map_margin_);
-    Eigen::Vector3i max_cut = md_.local_bound_max_ + Eigen::Vector3i(mp_.local_map_margin_, mp_.local_map_margin_, mp_.local_map_margin_);
+    // Eigen::Vector3i min_cut = md_.local_bound_min_ - Eigen::Vector3i(mp_.local_map_margin_, mp_.local_map_margin_, mp_.local_map_margin_);
+    // Eigen::Vector3i max_cut = md_.local_bound_max_ + Eigen::Vector3i(mp_.local_map_margin_, mp_.local_map_margin_, mp_.local_map_margin_);
 
-    boundIndex(min_cut);
-    boundIndex(max_cut);
+    // boundIndex(min_cut);
+    // boundIndex(max_cut);
 
-    Eigen::Vector3i min_cut_m = min_cut - Eigen::Vector3i(vec_margin, vec_margin, vec_margin);
-    Eigen::Vector3i max_cut_m = max_cut + Eigen::Vector3i(vec_margin, vec_margin, vec_margin);
+    // Eigen::Vector3i min_cut_m = min_cut - Eigen::Vector3i(vec_margin, vec_margin, vec_margin);
+    // Eigen::Vector3i max_cut_m = max_cut + Eigen::Vector3i(vec_margin, vec_margin, vec_margin);
 
-    boundIndex(min_cut_m);
-    boundIndex(max_cut_m);
+    // boundIndex(min_cut_m);
+    // boundIndex(max_cut_m);
 
     // =============== 清除边界框外部的栅格数据 =============== //
     // for (int x = min_cut_m(0); x <= max_cut_m(0); ++x)
@@ -151,63 +151,68 @@ void GridMap::publishMap()
 void GridMap::publishMapInflate(bool all_info)          // 发布膨胀后的地图
 {
     // 若无订阅,则返回
-    if(map_inf_pub_.getNumSubscribers() <= 0)
-        return;
+    // if(map_inf_pub_.getNumSubscribers() <= 0)
+    //     return;
 
-    pcl::PointXYZ pt;
-    pcl::PointCloud<pcl::PointXYZ> cloud;
+    // pcl::PointXYZ pt;
+    // pcl::PointCloud<pcl::PointXYZ> cloud;
 
-    // 局部范围
-    Eigen::Vector3i min_cut = md_.local_bound_min_;
-    Eigen::Vector3i max_cut = md_.local_bound_max_;
-
-
-    if(all_info)
-    {
-        int lmm = mp_.local_map_margin_;        
-        min_cut -= Eigen::Vector3i(lmm, lmm, lmm);
-        max_cut += Eigen::Vector3i(lmm, lmm, lmm);
-    }   
+    // // 局部范围
+    // Eigen::Vector3i min_cut = md_.local_bound_min_;
+    // Eigen::Vector3i max_cut = md_.local_bound_max_;
 
 
-    boundIndex(min_cut);
-    boundIndex(max_cut);
+    // if(all_info)
+    // {
+    //     int lmm = mp_.local_map_margin_;        
+    //     min_cut -= Eigen::Vector3i(lmm, lmm, lmm);
+    //     max_cut += Eigen::Vector3i(lmm, lmm, lmm);
+    // }   
 
-    // 对局部进行膨胀
-    for(int x = min_cut(0); x<=max_cut(0); ++x)
-        for (int y = min_cut(1); y<=max_cut(1); ++y)
-            for(int z = min_cut(2); z<= max_cut(2); ++z)
-            {
-                // 跳过非障碍物点
-                if(md_.occupancy_buffer_inflate_[toAddress(x, y, z)] == 0)
-                    continue;
 
-                Eigen::Vector3d pos;
-                indexToPos(Eigen::Vector3i(x, y, z), pos);
+    // boundIndex(min_cut);
+    // boundIndex(max_cut);
 
-                if (pos(2) > mp_.visualization_truncate_height_)
-                    continue;
+    // // 对局部进行膨胀
+    // for(int x = min_cut(0); x<=max_cut(0); ++x)
+    //     for (int y = min_cut(1); y<=max_cut(1); ++y)
+    //         for(int z = min_cut(2); z<= max_cut(2); ++z)
+    //         {
+    //             // 跳过非障碍物点
+    //             if(md_.occupancy_buffer_inflate_[toAddress(x, y, z)] == 0)
+    //                 continue;
 
-                pt.x = pos(0);
-                pt.y = pos(1);
-                pt.z = pos(2);
-                cloud.push_back(pt);
-            }
-    cloud.width = cloud.points.size();
-    cloud.height = 1;
-    cloud.is_dense = true;
-    cloud.header.frame_id = mp_.frame_id_;
-    sensor_msgs::PointCloud2 cloud_msg;
+    //             Eigen::Vector3d pos;
+    //             indexToPos(Eigen::Vector3i(x, y, z), pos);
 
-    pcl::toROSMsg(cloud, cloud_msg);
-    map_inf_pub_.publish(cloud_msg);
+    //             if (pos(2) > mp_.visualization_truncate_height_)
+    //                 continue;
 
-    ROS_INFO("pub map");
+    //             pt.x = pos(0);
+    //             pt.y = pos(1);
+    //             pt.z = pos(2);
+    //             cloud.push_back(pt);
+    //         }
+    // cloud.width = cloud.points.size();
+    // cloud.height = 1;
+    // cloud.is_dense = true;
+    // cloud.header.frame_id = mp_.frame_id_;
+    // sensor_msgs::PointCloud2 cloud_msg;
+
+    // pcl::toROSMsg(cloud, cloud_msg);
+    // map_inf_pub_.publish(cloud_msg);
+
+    // ROS_INFO("pub map");
 }
 
 void GridMap::getRegion(Eigen::Vector3d& ori, Eigen::Vector3d& size)
 {
-  ori = mp_.map_origin_, size = mp_.map_size_;
+  ori(0) = md_.origin_x_;
+  ori(1) = md_.origin_y_;
+  ori(2) = md_.origin_z_;
+  size(0) = md_.grid_size_x_ * mp_.resolution_;
+  size(1) = md_.grid_size_y_ * mp_.resolution_;
+  size(2) = md_.grid_size_z_ * mp_.resolution_;
 }
 
 
@@ -226,7 +231,7 @@ void GridMap::updateOccupancyCallback(const ros::TimerEvent& /*event*/)
 
 }
 
-void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)          // 接收局部点云数据并对其进行处理
+void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // 局部点云处理       // 接收局部点云数据并对其进行处理
 {
     pcl::PointCloud<pcl::PointXYZ> latest_cloud;
     pcl::fromROSMsg(*msg, latest_cloud);
@@ -241,78 +246,6 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)        
     
     this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, md_.camera_pos_ + mp_.local_update_range_);
     pcl::PointXYZ pt;
-
-    // 遍历点云数据，我要做的是对障碍物作出标记，点云每个点本身就是障碍物的位置，只需要将点云坐标转换为栅格地图索引就可以了
-    // 测试环节，我要做的是对全局范围内的障碍物作出标记，
-    if(!MapData_Init_flag)
-    { 
-        std::cout << "\033[42m" << "---- gloabl vox init completed----" << "\033[0m" << std::endl;
-        
-        // 小量，防止边界被截断
-        const float epsilon = 0.001f;  
-        // 获得点云的边界                                     
-        Eigen::Vector4f min_pt, max_pt;
-        pcl::getMinMax3D(latest_cloud, min_pt, max_pt);       
-        md_.min_boundary_(0) = min_pt(0);
-        md_.min_boundary_(1) = min_pt(1);
-        md_.min_boundary_(2) = min_pt(2);
-        md_.max_boundary_(0) = max_pt(0);
-        md_.max_boundary_(1) = max_pt(1);
-        md_.max_boundary_(2) = max_pt(2);
-        Eigen::Vector3f origin(min_pt(0), min_pt(1), min_pt(2));    
-
-        std::cout << "min(origin): " << md_.min_boundary_(0) << ", " 
-                                     << md_.min_boundary_(1) << ", " 
-                                     << md_.min_boundary_(2) << std::endl;
-        std::cout << "max: " << md_.max_boundary_(0) << ", " 
-                             << md_.max_boundary_(1) << ", " 
-                             << md_.max_boundary_(2) << std::endl;
-        md_.origin_x_ = origin(0);
-        md_.origin_y_ = origin(1);
-        md_.origin_z_ = origin(2);
-
-
-        // 地图尺寸获取与边界处理
-        float length = max_pt(0) - min_pt(0) + 2 * epsilon;                 
-        float width  = max_pt(1) - min_pt(1) + 2 * epsilon;         
-        float height = max_pt(2) - min_pt(2) + 2 * epsilon;
-        Eigen::Vector3f map_size(length, width, height);            
-
-        // 栅格地图尺寸获取 ceil(mp_.map_size_(i) / mp_.resolution_);
-        Eigen::Vector3i grid_size;
-        grid_size(0) = ceil(map_size(0) / mp_.resolution_);
-        grid_size(1) = ceil(map_size(1) / mp_.resolution_);
-        grid_size(2) = ceil(map_size(2) / mp_.resolution_);
-        int grid_total_size = grid_size(0) * grid_size(1) * grid_size(2);
-
-        md_.grid_size_x_  = grid_size(0); 
-        md_.grid_size_y_  = grid_size(1); 
-        md_.grid_size_z_  = grid_size(2); 
-        md_.grid_size_yz_ = grid_size(1) * grid_size(2);
-        std::cout << "grid_size: " << md_.grid_size_x_ << ", " 
-                                   << md_.grid_size_y_ << ", " 
-                                   << md_.grid_size_z_ << ", " 
-                                   << md_.grid_size_yz_ << std::endl;
-        float occupy_threshold_ = 1;
-        float raycast_step_ = mp_.resolution_;
-
-        // 点云转占据栅格地图
-        // std::vector<int> h_map(grid_total_size, 0);
-        for(size_t i = 0; i < latest_cloud.points.size(); i++)
-        {
-            // 每个点云转换为栅格地图索引
-            Eigen::Vector3d point(latest_cloud.points[i].x + epsilon, latest_cloud.points[i].y + epsilon, latest_cloud.points[i].z + epsilon);
-            int idx = Vox2Idx(Pos2Vox(point));
-            // std::cout << "idx: " << idx << std::endl;
-            if(idx < grid_total_size)
-            {
-                md_.occupancy_buffer_inflate_[idx] = 1;
-            }
-        }
-        MapData_Init_flag = true;
-        std::cout << "\033[42m" << "---- gloabl vox init completed----" << "\033[0m" << "\n" << std::endl;
-    }
-
     
     //     if (fabs(dist(0)) < mp_.local_update_range_(0) && fabs(dist(1)) < mp_.local_update_range_(1) &&
     //         fabs(dist(2)) < mp_.local_update_range_(2))
@@ -390,6 +323,7 @@ void GridMap::DepthPoseCallback(const sensor_msgs::ImageConstPtr& img,
     //                                     pose->pose.orientation.y, pose->pose.orientation.z);
 
 }
+
 void GridMap::odomCallback(const nav_msgs::OdometryConstPtr& odom)
 {
     // 更新相机的位置

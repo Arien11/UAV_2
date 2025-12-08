@@ -37,6 +37,7 @@ public:
         }
         *cloud = *orig_cloud;
         std::cout << "Point Cloud load Completed..." << std::endl;
+        
         // 构建八叉树 ========================================
         std::cout << "Building Octree..."  << std::endl;
         float resolution = 0.1f;
