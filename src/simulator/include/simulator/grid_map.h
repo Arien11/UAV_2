@@ -154,7 +154,7 @@ public:
 
     inline void boundIndex(Eigen::Vector3i& id);
 
-    void initMap(ros::NodeHandle& nh);
+    // void initMap(ros::NodeHandle& nh);
 
     void getRegion(Eigen::Vector3d& ori, Eigen::Vector3d& size);
     
@@ -163,8 +163,8 @@ public:
     // inline bool isInMap(const);
     inline int mapQuery(const Eigen::Vector3d &pos);
 
-    inline int getInflateOccupancy(Eigen::Vector3d pos);
-    inline void inflatePoint(const Eigen::Vector3i& pt, int step, vector<Eigen::Vector3i>& pts);
+    // inline int getInflateOccupancy(Eigen::Vector3d pos);
+    // inline void inflatePoint(const Eigen::Vector3i& pt, int step, vector<Eigen::Vector3i>& pts);
     inline double getResolution();
 
     typedef std::shared_ptr<GridMap> Ptr;           //  外部使用的智能指针

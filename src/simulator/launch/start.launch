@@ -5,7 +5,8 @@
   <arg name="use_sim_time" value="true"/>
   <arg name="debug" value="false" /> -->
 
-
+  <!-- Quadrotor simulator -->
+  <include file="$(find test)/launch/quadrotor_sim.launch" />    
   <!-- World -->
   <!-- <arg name="world_name" value="$(find simulator)/worlds/generated_env/seed_5.world" /> -->
 
@@ -61,7 +62,8 @@
     
   <!-- 启动RViz -->
   <!-- <node name="rviz" pkg="rviz" type="rviz" args="-d $(find simulator)/rviz/simulator.rviz" /> -->
-  
+  <!-- 启动RViz -->
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find simulator)/rviz/simulator.rviz" />
   <!-- 静态TF变换 -->
   <node pkg="tf" type="static_transform_publisher" name="map_to_world" 
         args="0 0 0 0 0 0 world map 100" />

@@ -125,7 +125,7 @@ int main(int argc, char** argv)
     grid_map = std::make_shared<GridMap>(cloud_ptr);
 
     // 仿真传感器数据获取 ====================================
-    SensorSimulator sensor_simulator_(nh);
+    SensorSimulator sensor_simulator_(cloud_ptr);
 
     // Astar算法执行 ====================================
     std::cout << "\033[42m" << "---- Astar Init ----"  << "\033[0m" << std::endl;

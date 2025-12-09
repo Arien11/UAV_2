@@ -1,7 +1,10 @@
 #include "simulator/sensor_simulator.h"
 
 
-// 得先能获取到图像才能转深度图啊
+/**
+* @brief 仿真深度相机，利用点云信息转为深度图像。
+*        发布话题： "/depth_image"
+*/
 cv::Mat SensorSimulator::renderDepthImage()
 {
     // 存储深度图像数据，初始化所有像素值为最大浮点数,最大值明确表示"未检测到障碍物"
@@ -55,6 +58,10 @@ cv::Mat SensorSimulator::renderDepthImage()
     return depth_image;
 }
 
+/**
+* @brief 仿真激光雷达扫描获得局部点云。
+*        发布话题： "/Simulidar_points"
+*/
 pcl::PointCloud<pcl::PointXYZ> SensorSimulator::renderLidarPointcloud()
 {
     Eigen::Matrix3f R_wc = quat.toRotationMatrix();

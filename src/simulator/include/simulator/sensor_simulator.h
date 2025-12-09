@@ -16,8 +16,9 @@
 class SensorSimulator
 {
 public:
-    SensorSimulator(ros::NodeHandle& nh_){
+    SensorSimulator(pcl::PointCloud<pcl::PointXYZ>::Ptr orig_cloud){
         std::cout << "\033[42m" << "---- SimSensor Init ----"  << "\033[0m" << std::endl;
+        ros::NodeHandle nh_("~");
         // 读取配置文件 ========================================
         // YAML::Node config = YAML::LoadFile("/home/arie/map_generator/src/simulator/config/config.yaml");
         std::string pcd_file = "/home/arie/map_generator/src/simulator/worlds/generated_env/seed_6.pcd";
@@ -27,14 +28,9 @@ public:
         float vertical_angle_start = -15.0f;        // 垂直角度范围的开始角度
         int vertical_lines = 16;                   // 扫描行数
         int horizontal_num = 360;
+
         // 读取点云文件 ========================================  
         cloud = pcl::PointCloud<pcl::PointXYZ>::Ptr(new pcl::PointCloud<pcl::PointXYZ>());
-        pcl::PointCloud<pcl::PointXYZ>::Ptr orig_cloud(new pcl::PointCloud<pcl::PointXYZ>());
-        std::cout << "Reading Point Cloud..."  << std::endl;
-        if (pcl::io::loadPCDFile(pcd_file, *orig_cloud) == -1) {
-            PCL_ERROR("Couldn't read PCD file \n");
-            return;
-        }
         *cloud = *orig_cloud;
         std::cout << "Point Cloud load Completed..." << std::endl;
         

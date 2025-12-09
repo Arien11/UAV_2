@@ -1,57 +1,6 @@
 #include "grid_map.h"
 
 
-void GridMap::initMap(ros::NodeHandle& nh)
-{
-    std::cout << "\033[42m" << "---- Gridmap Init ----"  << "\033[0m" << std::endl;
-
-    double x_size, y_size, z_size;
-    nh.param("grid_map/resolution", mp_.resolution_, 0.1);
-    nh.param("grid_map/map_size_x", x_size, 40.0);                  
-    nh.param("grid_map/map_size_y", y_size, 20.0);
-    nh.param("grid_map/map_size_z", z_size, 6.0);
-    nh.param("use_Prebuild_Map", use_Prebuild_Map_, false);   
-    nh.param("grid_map/ground_height", mp_.ground_height_, -0.01);                    // 初始距离地面高度
-
-
-    mp_.resolution_inv_ = 1 / mp_.resolution_;
-    mp_.map_origin_ = Eigen::Vector3d(-x_size / 2.0, -y_size / 2.0, mp_.ground_height_);
-    std::cout << "map_origin: " << mp_.map_origin_(0) << ", " 
-                                << mp_.map_origin_(1) << ", " 
-                                << mp_.map_origin_(2) << std::endl;
-    mp_.map_size_ = Eigen::Vector3d(x_size, y_size, z_size);
-
-
-    // 地图边界值还与无人机仿真模型的初始位置有关
-    mp_.map_min_boundary_ = mp_.map_origin_;                        // -x_size / 2.0, -y_size / 2.0, mp_.ground_height_
-    mp_.map_max_boundary_ = mp_.map_origin_ + mp_.map_size_;        // x_size / 2.0, y_size / 2.0, mp_.ground_height_+ z_size
-
-    std::cout << "min_boundary: " << mp_.map_min_boundary_(0) << ", " << mp_.map_min_boundary_(1) << ", " << mp_.map_min_boundary_(2) << std::endl;
-    std::cout << "max_boundary: " << mp_.map_max_boundary_(0) << ", " << mp_.map_max_boundary_(1) << ", " << mp_.map_max_boundary_(2) << std::endl;
-
-    for (int i = 0; i < 3; ++i)
-        mp_.map_voxel_num_(i) = ceil(mp_.map_size_(i) / mp_.resolution_);
-    int buffer_size = mp_.map_voxel_num_(0) * mp_.map_voxel_num_(1) * mp_.map_voxel_num_(2);
-    md_.occupancy_buffer_inflate_ = vector<char>(buffer_size, 0);
-    std::cout << "mp_.map_voxel_num: " << mp_.map_voxel_num_(0) << ", " << mp_.map_voxel_num_(1) << ", " << mp_.map_voxel_num_(2) << std::endl;
-    // 根据实际(仿真)相机的坐标系相对体坐标系转换
-    // md_.cam2body_ << 0.0, 0.0, -1.0, 0.0,     // X_body = -Z_camera
-    //                 -1.0, 0.0,  0.0, 0.0,     // Y_body = -X_camera  
-    //                  0.0, 1.0,  0.0, 0.0,     // Z_body =  Y_camera
-    //                  0.0, 0.0,  0.0, 1.0;
-
-
-    MapData_Init_flag = false;
-    cloud_sub_ = node_.subscribe("/pointcloud_map", 10, &GridMap::cloudCallback, this);
-
-    // ---- 可视化发布 ---- //
-    // map_pub_ = node_.advertise<sensor_msgs::PointCloud2>("/grid_map/occupancy", 10);
-    // map_inf_pub_ = node_.advertise<sensor_msgs::PointCloud2>("/grid_map/occupancy_inflate", 10);
-    // map_pub_ = node_.advertise<sensor_msgs::PointCloud2>("/grid_map/occupancy", 10);
-
-    std::cout << "\033[42m" << "---- Gridmap Init competed----"  << "\033[0m" << "\n" << std::endl;
-}
-
 void GridMap::resetBuffer(Eigen::Vector3d min_pos, Eigen::Vector3d max_pos)
 {
     Eigen::Vector3i min_id, max_id;
