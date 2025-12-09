@@ -75,6 +75,10 @@ public:
         std::cout << "\033[42m" << "---- gloabl vox init completed----" << "\033[0m" << std::endl;
         mp_.resolution_ = 0.1;
         mp_.resolution_inv_ = 1.0 / mp_.resolution_;
+        mp_.obstacles_inflation_ = 0.099;
+        mp_.local_update_range_(0) = 5.5;
+        mp_.local_update_range_(1) = 5.5;
+        mp_.local_update_range_(2) = 4.5;
 
         // 小量，防止边界被截断
         const float epsilon = 0.001f;  
@@ -128,18 +132,23 @@ public:
 
         // 点云转占据栅格地图
         // std::vector<int> h_map(grid_total_size, 0);
-        for(size_t i = 0; i < cloud->points.size(); i++)
-        {
-            // 每个点云转换为栅格地图索引
-            Eigen::Vector3d point(cloud->points[i].x + epsilon, cloud->points[i].y + epsilon, cloud->points[i].z + epsilon);
-            int idx = Vox2Idx(Pos2Vox(point));
-            // std::cout << "idx: " << idx << std::endl;
-            if(idx < grid_total_size)
-            {
-                md_.occupancy_buffer_inflate_[idx] = 1;
-            }
-        }
-        MapData_Init_flag = true;
+        // for(size_t i = 0; i < cloud->points.size(); i++)
+        // {
+        //     // 每个点云转换为栅格地图索引
+        //     Eigen::Vector3d point(cloud->points[i].x + epsilon, cloud->points[i].y + epsilon, cloud->points[i].z + epsilon);
+        //     int idx = Vox2Idx(Pos2Vox(point));
+        //     // std::cout << "idx: " << idx << std::endl;
+        //     if(idx < grid_total_size)
+        //     {
+        //         md_.occupancy_buffer_inflate_[idx] = 1;
+        //     }
+        // }
+        // MapData_Init_flag = true;
+
+        cloud_sub_ =
+            nh_.subscribe<sensor_msgs::PointCloud2>("/Simulidar_points", 10, &GridMap::cloudCallback, this);
+        odom_sub_  =
+            nh_.subscribe<nav_msgs::Odometry>("/sim/odom", 10, &GridMap::odomCallback, this);
         std::cout << "\033[42m" << "---- gloabl vox init completed----" << "\033[0m" << "\n" << std::endl;
     }
     ~GridMap(){}
@@ -183,8 +192,8 @@ private:
     void clearAndInflateLocalMap();
     void updateOccupancyCallback(const ros::TimerEvent& /*event*/);
 
-    ros::NodeHandle node_;
-    ros::Subscriber cloud_sub_;
+    ros::NodeHandle nh_;
+    ros::Subscriber cloud_sub_, odom_sub_;
 
     ros::Publisher map_pub_;    
     ros::Publisher map_inf_pub_;    

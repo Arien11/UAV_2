@@ -180,7 +180,7 @@ void GridMap::updateOccupancyCallback(const ros::TimerEvent& /*event*/)
 
 }
 
-void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // 局部点云处理       // 接收局部点云数据并对其进行处理
+void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // 局部点云处理      
 {
     pcl::PointCloud<pcl::PointXYZ> latest_cloud;
     pcl::fromROSMsg(*msg, latest_cloud);
@@ -192,57 +192,68 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // �
     if (isnan(md_.camera_pos_(0)) || isnan(md_.camera_pos_(1)) || isnan(md_.camera_pos_(2)))
         return;
     // std::cout << "have data!" << std::endl;
+
+    this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, 
+                      md_.camera_pos_ + mp_.local_update_range_);
     
-    this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, md_.camera_pos_ + mp_.local_update_range_);
     pcl::PointXYZ pt;
+    Eigen::Vector3d p3d, p3d_inf;
     
-    //     if (fabs(dist(0)) < mp_.local_update_range_(0) && fabs(dist(1)) < mp_.local_update_range_(1) &&
-    //         fabs(dist(2)) < mp_.local_update_range_(2))
-    //     {
-    //         /* inflate the point */
-    //         for (int x = -inf_step; x <= inf_step; ++x)
-    //             for (int y = -inf_step; y <= inf_step; ++y)
-    //                 for (int z = -inf_step_z; z <= inf_step_z; ++z)
-    //                 {
-    //                     p3d_inf(0) = pt.x + x * mp_.resolution_;
-    //                     p3d_inf(1) = pt.y + y * mp_.resolution_;
-    //                     p3d_inf(2) = pt.z + z * mp_.resolution_;
+    int inf_step = ceil(mp_.obstacles_inflation_ / mp_.resolution_);
+    int inf_step_z = 1;
 
-    //                     max_x = max(max_x, p3d_inf(0));
-    //                     max_y = max(max_y, p3d_inf(1));
-    //                     max_z = max(max_z, p3d_inf(2));
+    double max_x, max_y, max_z, min_x, min_y, min_z;
 
-    //                     min_x = min(min_x, p3d_inf(0));
-    //                     min_y = min(min_y, p3d_inf(1));
-    //                     min_z = min(min_z, p3d_inf(2));
+    min_x = md_.max_boundary_(0);
+    min_y = md_.max_boundary_(1);
+    min_z = md_.max_boundary_(2);
 
-    //                     posToIndex(p3d_inf, inf_pt);
+    max_x = md_.min_boundary_(0);
+    max_y = md_.min_boundary_(1);
+    max_z = md_.min_boundary_(2);
+    for(size_t i = 0; i<latest_cloud.points.size(); ++i)
+    {
+        pt = latest_cloud.points[i];
+        p3d(0) = pt.x;
+        p3d(1) = pt.y;
+        p3d(2) = pt.z;
 
-    //                     if (!isInMap(inf_pt))
-    //                         continue;
+        Eigen::Vector3d devi = p3d - md_.camera_pos_;
+        Eigen::Vector3i inf_pt;
+        if(fabs(devi(0))< mp_.local_update_range_(0) 
+        && fabs(devi(1))< mp_.local_update_range_(1) 
+        && fabs(devi(2))< mp_.local_update_range_(2))
+        {
+            /* inflate the point */
+            for (int x = -inf_step; x <= inf_step; ++x)
+                for (int y = -inf_step; y <= inf_step; ++y)
+                    for (int z = -inf_step_z; z <= inf_step_z; ++z)
+                    {
 
-    //                     int idx_inf = toAddress(inf_pt);
+                        p3d_inf(0) = pt.x + x * mp_.resolution_;
+                        p3d_inf(1) = pt.y + y * mp_.resolution_;
+                        p3d_inf(2) = pt.z + z * mp_.resolution_;
 
-    //                     md_.occupancy_buffer_inflate_[idx_inf] = 1;
-    //                 }
-    //     }
-    // }
-    // min_x = min(min_x, md_.camera_pos_(0));
-    // min_y = min(min_y, md_.camera_pos_(1));
-    // min_z = min(min_z, md_.camera_pos_(2));
+                        max_x = max(max_x, p3d_inf(0));
+                        max_y = max(max_y, p3d_inf(1));
+                        max_z = max(max_z, p3d_inf(2));
 
-    // max_x = max(max_x, md_.camera_pos_(0));
-    // max_y = max(max_y, md_.camera_pos_(1));
-    // max_z = max(max_z, md_.camera_pos_(2));
+                        min_x = min(min_x, p3d_inf(0));
+                        min_y = min(min_y, p3d_inf(1));
+                        min_z = min(min_z, p3d_inf(2));
 
-    // max_z = max(max_z, mp_.ground_height_);
+                        inf_pt = Pos2Vox(p3d_inf);
 
-    // posToIndex(Eigen::Vector3d(max_x, max_y, max_z), md_.local_bound_max_);
-    // posToIndex(Eigen::Vector3d(min_x, min_y, min_z), md_.local_bound_min_);
+                        if (!isInMap(inf_pt))
+                            continue;
 
-    // boundIndex(md_.local_bound_min_);
-    // boundIndex(md_.local_bound_max_);
-    
+                        int idx_inf = Vox2Idx(inf_pt);
+                        // std::cout << "idx_inf: " << idx_inf << std::endl;
+                        md_.occupancy_buffer_inflate_[idx_inf] = 1;
+                    }
+        }
+
+    }
 }
 
 void GridMap::DepthPoseCallback(const sensor_msgs::ImageConstPtr& img, 
