@@ -125,6 +125,7 @@ include_directories(
 ## Declare a C++ library
 add_library(plan_search
   src/a_star.cpp
+  src/kino_astar.cpp
 )
 
 ## Add cmake target dependencies of the library

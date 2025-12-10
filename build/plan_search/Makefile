@@ -349,6 +349,30 @@ src/a_star.cpp.s:
 	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/src/a_star.cpp.s
 .PHONY : src/a_star.cpp.s
 
+src/kino_astar.o: src/kino_astar.cpp.o
+.PHONY : src/kino_astar.o
+
+# target to build an object file
+src/kino_astar.cpp.o:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/src/kino_astar.cpp.o
+.PHONY : src/kino_astar.cpp.o
+
+src/kino_astar.i: src/kino_astar.cpp.i
+.PHONY : src/kino_astar.i
+
+# target to preprocess a source file
+src/kino_astar.cpp.i:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/src/kino_astar.cpp.i
+.PHONY : src/kino_astar.cpp.i
+
+src/kino_astar.s: src/kino_astar.cpp.s
+.PHONY : src/kino_astar.s
+
+# target to generate assembly for a file
+src/kino_astar.cpp.s:
+	cd /home/arie/map_generator/build && $(MAKE) $(MAKESILENT) -f plan_search/CMakeFiles/plan_search.dir/build.make plan_search/CMakeFiles/plan_search.dir/src/kino_astar.cpp.s
+.PHONY : src/kino_astar.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -376,6 +400,9 @@ help:
 	@echo "... src/a_star.o"
 	@echo "... src/a_star.i"
 	@echo "... src/a_star.s"
+	@echo "... src/kino_astar.o"
+	@echo "... src/kino_astar.i"
+	@echo "... src/kino_astar.s"
 .PHONY : help
 
 

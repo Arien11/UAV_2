@@ -160,8 +160,9 @@ public:
     inline Eigen::Vector3f Vox2Pos(const Eigen::Vector3i& vox);
     inline int             Vox2Idx(const Eigen::Vector3i& vox);
     inline Eigen::Vector3i Idx2Vox(int idx);
+    inline int             Vox2Idx(int& x, int& y, int& z);
 
-    inline void boundIndex(Eigen::Vector3i& id);
+    inline void boundVox(Eigen::Vector3i &vox);
 
     // void initMap(ros::NodeHandle& nh);
 
@@ -227,11 +228,28 @@ inline int GridMap::Vox2Idx(const Eigen::Vector3i &vox)
     return vox(0) * md_.grid_size_yz_ + vox(1) * md_.grid_size_z_ + vox(2);
 }
 
+
+inline int GridMap::Vox2Idx(int& x, int& y, int& z)
+{
+    return x * md_.grid_size_yz_ + y * md_.grid_size_z_ + z;
+}
+
 inline Eigen::Vector3i GridMap::Idx2Vox(int idx)
 {
     return Eigen::Vector3i(idx / md_.grid_size_yz_, (idx % md_.grid_size_yz_) / md_.grid_size_z_, idx % md_.grid_size_z_);
  
 }
+
+
+
+inline void GridMap::boundVox(Eigen::Vector3i &vox) {
+  Eigen::Vector3i vox1;
+  vox1(0) = max(min(vox(0), md_.grid_size_x_ - 1), 0);
+  vox1(1) = max(min(vox(1), md_.grid_size_y_ - 1), 0);
+  vox1(2) = max(min(vox(2), md_.grid_size_z_ - 1), 0);
+  vox = vox1;
+}
+
 
 // inline bool GridMap::isInMap(const Eigen::Vector3d& pos)
 // {

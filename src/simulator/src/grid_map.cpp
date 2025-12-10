@@ -3,20 +3,20 @@
 
 void GridMap::resetBuffer(Eigen::Vector3d min_pos, Eigen::Vector3d max_pos)
 {
-    Eigen::Vector3i min_id, max_id;
-    // posToIndex(min_pos, min_id);
-    // posToIndex(max_pos, max_id);
+    Eigen::Vector3i min_vox, max_vox;
+    min_vox = Pos2Vox(min_pos);
+    max_vox = Pos2Vox(max_pos);
 
-    // boundIndex(min_id);
-    // boundIndex(max_id);
+    boundVox(min_vox);
+    boundVox(max_vox);
 
-    // // 重置占用缓冲区
-    // for(int x = min_id(0); x <= max_id(0); ++x)
-    //     for(int y = min_id(1); y <= max_id(1); ++y)
-    //         for(int z = min_id(2); z <= max_id(2); ++z)
-    //         {
-    //             md_.occupancy_buffer_inflate_[toAddress(x, y, z)] = 0;
-    //         }
+    // 重置占用缓冲区
+    for(int x = max_vox(0); x <= max_vox(0); ++x)
+        for(int y = max_vox(1); y <= max_vox(1); ++y)
+            for(int z = min_vox(2); z <= max_vox(2); ++z)
+            {
+                md_.occupancy_buffer_inflate_[Vox2Idx(x, y, z)] = 0;
+            }
 }
 
 
@@ -193,17 +193,20 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // �
         return;
     // std::cout << "have data!" << std::endl;
 
+    // 重置局部地图缓冲区
     this->resetBuffer(md_.camera_pos_ - mp_.local_update_range_, 
                       md_.camera_pos_ + mp_.local_update_range_);
     
     pcl::PointXYZ pt;
     Eigen::Vector3d p3d, p3d_inf;
     
+    // 膨胀步长设置
     int inf_step = ceil(mp_.obstacles_inflation_ / mp_.resolution_);
+    std::cout << "inf_step: " << inf_step << std::endl;
     int inf_step_z = 1;
 
+    // 初始边界设置()
     double max_x, max_y, max_z, min_x, min_y, min_z;
-
     min_x = md_.max_boundary_(0);
     min_y = md_.max_boundary_(1);
     min_z = md_.max_boundary_(2);
@@ -211,6 +214,8 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // �
     max_x = md_.min_boundary_(0);
     max_y = md_.min_boundary_(1);
     max_z = md_.min_boundary_(2);
+
+    // 局部点云膨胀
     for(size_t i = 0; i<latest_cloud.points.size(); ++i)
     {
         pt = latest_cloud.points[i];
@@ -218,13 +223,14 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // �
         p3d(1) = pt.y;
         p3d(2) = pt.z;
 
+        // 检查点是否在局部更新范围内
         Eigen::Vector3d devi = p3d - md_.camera_pos_;
         Eigen::Vector3i inf_pt;
         if(fabs(devi(0))< mp_.local_update_range_(0) 
         && fabs(devi(1))< mp_.local_update_range_(1) 
         && fabs(devi(2))< mp_.local_update_range_(2))
         {
-            /* inflate the point */
+            // 对局部范围内的点进行膨胀处理
             for (int x = -inf_step; x <= inf_step; ++x)
                 for (int y = -inf_step; y <= inf_step; ++y)
                     for (int z = -inf_step_z; z <= inf_step_z; ++z)
@@ -254,6 +260,15 @@ void GridMap::cloudCallback(const sensor_msgs::PointCloud2ConstPtr& msg)    // �
         }
 
     }
+
+    // 
+    min_x = min(min_x, md_.camera_pos_(0));
+    min_y = min(min_y, md_.camera_pos_(1));
+    min_z = min(min_z, md_.camera_pos_(2)); 
+
+    max_x = max(max_x, md_.camera_pos_(0));
+    max_y = max(max_y, md_.camera_pos_(1));
+    max_z = max(max_z, md_.camera_pos_(2)); 
 }
 
 void GridMap::DepthPoseCallback(const sensor_msgs::ImageConstPtr& img, 
