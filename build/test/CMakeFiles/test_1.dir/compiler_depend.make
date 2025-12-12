@@ -5,6 +5,7 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
   /home/arie/map_generator/devel/include/quadrotor_msgs/PositionCommand.h \
   /home/arie/map_generator/src/control/so3_control/include/so3_control/SO3Control.h \
   /home/arie/map_generator/src/plan_search/include/plan_search/a_star.h \
+  /home/arie/map_generator/src/plan_search/include/plan_search/kino_astar.h \
   /home/arie/map_generator/src/simulator/include/simulator/grid_map.h \
   /home/arie/map_generator/src/simulator/include/simulator/pointcloud_pub.h \
   /home/arie/map_generator/src/simulator/include/simulator/sensor_simulator.h \
@@ -99,6 +100,7 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
   /opt/ros/noetic/include/std_msgs/ColorRGBA.h \
   /opt/ros/noetic/include/std_msgs/Header.h \
   /opt/ros/noetic/include/visualization_msgs/Marker.h \
+  /opt/ros/noetic/include/visualization_msgs/MarkerArray.h \
   /opt/ros/noetic/include/xmlrpcpp/XmlRpcDecl.h \
   /opt/ros/noetic/include/xmlrpcpp/XmlRpcValue.h \
   /usr/include/alloca.h \
@@ -1810,6 +1812,11 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
   /usr/include/errno.h \
   /usr/include/fcntl.h \
   /usr/include/features.h \
+  /usr/include/flann/config.h \
+  /usr/include/flann/defines.h \
+  /usr/include/flann/general.h \
+  /usr/include/flann/util/any.h \
+  /usr/include/flann/util/params.h \
   /usr/include/libintl.h \
   /usr/include/limits.h \
   /usr/include/linux/errno.h \
@@ -1992,6 +1999,8 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
   /usr/include/pcl-1.10/pcl/io/ply/ply.h \
   /usr/include/pcl-1.10/pcl/io/ply/ply_parser.h \
   /usr/include/pcl-1.10/pcl/io/ply_io.h \
+  /usr/include/pcl-1.10/pcl/kdtree/kdtree.h \
+  /usr/include/pcl-1.10/pcl/kdtree/kdtree_flann.h \
   /usr/include/pcl-1.10/pcl/make_shared.h \
   /usr/include/pcl-1.10/pcl/octree/impl/octree_iterator.hpp \
   /usr/include/pcl-1.10/pcl/octree/octree_base.h \
@@ -2006,6 +2015,7 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
   /usr/include/pcl-1.10/pcl/pcl_exports.h \
   /usr/include/pcl-1.10/pcl/pcl_macros.h \
   /usr/include/pcl-1.10/pcl/point_cloud.h \
+  /usr/include/pcl-1.10/pcl/point_representation.h \
   /usr/include/pcl-1.10/pcl/point_traits.h \
   /usr/include/pcl-1.10/pcl/point_types.h \
   /usr/include/pcl-1.10/pcl/register_point_struct.h \
@@ -2207,8 +2217,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/yaml-cpp/noncopyable.h:
 
-/usr/include/yaml-cpp/node/node.h:
-
 /usr/include/yaml-cpp/node/emit.h:
 
 /usr/include/yaml-cpp/parser.h:
@@ -2340,6 +2348,8 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/stdio.h:
 
 /usr/include/pcl-1.10/pcl/point_types.h:
+
+/usr/include/pcl-1.10/pcl/point_representation.h:
 
 /usr/include/pcl-1.10/pcl/octree/octree_nodes.h:
 
@@ -2522,6 +2532,18 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/linux/errno.h:
 
 /usr/include/limits.h:
+
+/usr/include/yaml-cpp/node/node.h:
+
+/usr/include/flann/util/params.h:
+
+/usr/include/flann/util/any.h:
+
+/usr/include/flann/general.h:
+
+/usr/include/flann/defines.h:
+
+/usr/include/flann/config.h:
 
 /usr/include/features.h:
 
@@ -3515,7 +3537,11 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/preprocessor/variadic/elem.hpp:
 
-/usr/include/boost/mpl/aux_/config/ctps.hpp:
+/usr/include/boost/preprocessor/tuple/rem.hpp:
+
+/usr/include/eigen3/Eigen/src/Geometry/Hyperplane.h:
+
+/usr/include/boost/preprocessor/tuple/elem.hpp:
 
 /usr/include/boost/mpl/aux_/config/bind.hpp:
 
@@ -3542,14 +3568,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/mpl/has_xxx.hpp:
 
 /usr/include/boost/predef/platform/windows_server.h:
-
-/usr/include/eigen3/Eigen/src/Core/arch/Default/Settings.h:
-
-/usr/include/boost/mpl/aux_/config/dependent_nttp.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/types/FILE.h:
-
-/usr/include/boost/mpl/vector/aux_/preprocessed/typeof_based/vector10.hpp:
 
 /usr/include/c++/9/bits/std_mutex.h:
 
@@ -3783,10 +3801,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/mpl/O1_size_fwd.hpp:
 
-/usr/include/eigen3/Eigen/src/Geometry/Hyperplane.h:
-
-/usr/include/boost/preprocessor/tuple/elem.hpp:
-
 /usr/include/boost/iostreams/detail/config/fpos.hpp:
 
 /usr/include/c++/9/stdlib.h:
@@ -3794,6 +3808,8 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/parameter/aux_/set.hpp:
 
 /usr/include/boost/iostreams/detail/config/enable_warnings.hpp:
+
+/opt/ros/noetic/include/visualization_msgs/MarkerArray.h:
 
 /usr/include/opencv4/opencv2/viz/types.hpp:
 
@@ -3967,6 +3983,8 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/detail/call_traits.hpp:
 
+/usr/include/pcl-1.10/pcl/kdtree/kdtree.h:
+
 /usr/include/boost/iterator/iterator_adaptor.hpp:
 
 /usr/include/boost/detail/bitmask.hpp:
@@ -3978,10 +3996,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/utility.hpp:
 
 /usr/include/boost/algorithm/string/join.hpp:
-
-/usr/include/boost/range/config.hpp:
-
-/usr/include/boost/detail/basic_pointerbuf.hpp:
 
 /usr/include/boost/math/tools/precision.hpp:
 
@@ -4299,16 +4313,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/predef/library/std/modena.h:
 
-/usr/include/c++/9/cstddef:
-
-/usr/include/boost/ratio/config.hpp:
-
-/usr/include/boost/mpl/inherit_linearly.hpp:
-
-/usr/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h:
-
-/opt/ros/noetic/include/message_filters/connection.h:
-
 /usr/include/opencv4/opencv2/imgproc.hpp:
 
 /usr/include/asm-generic/types.h:
@@ -4549,6 +4553,16 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/date_time/int_adapter.hpp:
 
+/usr/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h:
+
+/opt/ros/noetic/include/message_filters/connection.h:
+
+/usr/include/c++/9/cstddef:
+
+/usr/include/boost/ratio/config.hpp:
+
+/usr/include/boost/mpl/inherit_linearly.hpp:
+
 /usr/include/boost/lexical_cast/detail/converter_lexical.hpp:
 
 /usr/include/boost/get_pointer.hpp:
@@ -4639,6 +4653,18 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/mpl/fold.hpp:
 
+/usr/include/boost/lexical_cast.hpp:
+
+/usr/include/c++/9/bits/functexcept.h:
+
+/opt/ros/noetic/include/ros/platform.h:
+
+/usr/include/opencv4/opencv2/video/tracking.hpp:
+
+/usr/include/eigen3/Eigen/Householder:
+
+/usr/include/boost/concept/detail/has_constraints.hpp:
+
 /usr/lib/gcc/x86_64-linux-gnu/9/include/stdint.h:
 
 /home/arie/map_generator/src/simulator/include/simulator/pointcloud_pub.h:
@@ -4662,6 +4688,12 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/c++/9/array:
 
 /usr/include/boost/date_time/time_iterator.hpp:
+
+/usr/include/boost/range/config.hpp:
+
+/usr/include/boost/detail/basic_pointerbuf.hpp:
+
+/opt/ros/noetic/include/ros/service_callback_helper.h:
 
 /usr/include/eigen3/Eigen/src/SparseCore/AmbiVector.h:
 
@@ -4731,24 +4763,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /opt/ros/noetic/include/ros/exception.h:
 
-/usr/include/boost/mp11/function.hpp:
-
-/opt/ros/noetic/include/message_filters/signal1.h:
-
-/usr/include/boost/mpl/aux_/preprocessed/gcc/full_lambda.hpp:
-
-/usr/include/boost/visit_each.hpp:
-
-/opt/ros/noetic/include/cv_bridge/cv_bridge.h:
-
-/usr/include/eigen3/Eigen/src/SparseLU/SparseLU_gemm_kernel.h:
-
-/usr/include/boost/bind/bind_cc.hpp:
-
-/usr/include/linux/stddef.h:
-
-/usr/include/boost/mpl/vector/aux_/at.hpp:
-
 /usr/include/boost/filesystem/config.hpp:
 
 /usr/include/pcl-1.10/pcl/conversions.h:
@@ -4778,6 +4792,24 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/variant/detail/variant_io.hpp:
 
 /usr/include/boost/mpl/vector/aux_/item.hpp:
+
+/usr/include/boost/visit_each.hpp:
+
+/opt/ros/noetic/include/cv_bridge/cv_bridge.h:
+
+/usr/include/eigen3/Eigen/src/SparseLU/SparseLU_gemm_kernel.h:
+
+/usr/include/boost/bind/bind_cc.hpp:
+
+/usr/include/linux/stddef.h:
+
+/usr/include/boost/mpl/vector/aux_/at.hpp:
+
+/usr/include/boost/mp11/function.hpp:
+
+/opt/ros/noetic/include/message_filters/signal1.h:
+
+/usr/include/boost/mpl/aux_/preprocessed/gcc/full_lambda.hpp:
 
 /usr/include/boost/mpl/insert_range_fwd.hpp:
 
@@ -4816,8 +4848,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/config/abi_prefix.hpp:
 
 /opt/ros/noetic/include/ros/wall_timer.h:
-
-/usr/include/boost/lexical_cast.hpp:
 
 /usr/include/boost/filesystem/string_file.hpp:
 
@@ -4863,6 +4893,26 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/algorithm/string/std/string_traits.hpp:
 
+/usr/include/boost/cstdint.hpp:
+
+/usr/include/boost/preprocessor/stringize.hpp:
+
+/usr/include/boost/mpl/list/list0.hpp:
+
+/opt/ros/noetic/include/ros/common.h:
+
+/usr/include/eigen3/Eigen/src/SparseCore/ConservativeSparseSparseProduct.h:
+
+/usr/include/boost/numeric/conversion/converter.hpp:
+
+/usr/include/boost/parameter/aux_/pack/is_named_argument.hpp:
+
+/usr/include/boost/container/container_fwd.hpp:
+
+/usr/include/boost/mpl/vector/aux_/pop_front.hpp:
+
+/usr/include/boost/algorithm/string/detail/find_format.hpp:
+
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
 /opt/ros/noetic/include/ros/message_operations.h:
@@ -4892,36 +4942,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/date_time/strings_from_facet.hpp:
 
 /usr/include/boost/predef/compiler/metaware.h:
-
-/usr/include/boost/container/container_fwd.hpp:
-
-/usr/include/boost/mpl/vector/aux_/pop_front.hpp:
-
-/usr/include/boost/algorithm/string/detail/find_format.hpp:
-
-/usr/include/boost/preprocessor/stringize.hpp:
-
-/usr/include/boost/cstdint.hpp:
-
-/usr/include/boost/mpl/list/list0.hpp:
-
-/opt/ros/noetic/include/ros/common.h:
-
-/usr/include/eigen3/Eigen/src/SparseCore/ConservativeSparseSparseProduct.h:
-
-/usr/include/boost/numeric/conversion/converter.hpp:
-
-/usr/include/boost/parameter/aux_/pack/is_named_argument.hpp:
-
-/usr/include/opencv4/opencv2/video/tracking.hpp:
-
-/usr/include/eigen3/Eigen/Householder:
-
-/usr/include/boost/concept/detail/has_constraints.hpp:
-
-/usr/include/c++/9/bits/functexcept.h:
-
-/opt/ros/noetic/include/ros/platform.h:
 
 /usr/include/boost/move/move.hpp:
 
@@ -4994,6 +5014,12 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/type_traits/remove_const.hpp:
 
 /usr/include/boost/predef/os/bsd/free.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/9/include/stdarg.h:
+
+/usr/include/boost/concept/usage.hpp:
+
+/usr/include/boost/predef/compiler/mpw.h:
 
 /usr/include/boost/mpl/aux_/config/lambda.hpp:
 
@@ -5213,8 +5239,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/mpl/vector/aux_/empty.hpp:
 
-/opt/ros/noetic/include/ros/service_callback_helper.h:
-
 /usr/include/boost/iterator/advance.hpp:
 
 /usr/include/boost/algorithm/string/find.hpp:
@@ -5425,11 +5449,15 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/mpl/aux_/config/typeof.hpp:
 
-/usr/lib/gcc/x86_64-linux-gnu/9/include/stdarg.h:
+/usr/include/boost/mpl/aux_/config/ctps.hpp:
 
-/usr/include/boost/concept/usage.hpp:
+/usr/include/eigen3/Eigen/src/Core/arch/Default/Settings.h:
 
-/usr/include/boost/predef/compiler/mpw.h:
+/usr/include/boost/mpl/aux_/config/dependent_nttp.hpp:
+
+/usr/include/x86_64-linux-gnu/bits/types/FILE.h:
+
+/usr/include/boost/mpl/vector/aux_/preprocessed/typeof_based/vector10.hpp:
 
 /usr/include/c++/9/bits/istream.tcc:
 
@@ -5855,6 +5883,8 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/mpl/numeric_cast.hpp:
 
+/usr/include/pcl-1.10/pcl/kdtree/kdtree_flann.h:
+
 /usr/include/boost/date_time/gregorian/greg_weekday.hpp:
 
 /usr/include/boost/mpl/key_type_fwd.hpp:
@@ -5876,6 +5906,8 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/date_time/gregorian/gregorian.hpp:
 
 /usr/include/boost/mpl/vector/aux_/push_front.hpp:
+
+/home/arie/map_generator/src/plan_search/include/plan_search/kino_astar.h:
 
 /usr/include/boost/mpl/less_equal.hpp:
 
@@ -6015,9 +6047,9 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 
 /usr/include/boost/mpl/vector/aux_/preprocessed/typeof_based/vector30.hpp:
 
-/usr/include/boost/mpl/next.hpp:
-
 /usr/include/boost/parameter/aux_/has_nested_template_fn.hpp:
+
+/usr/include/boost/mpl/next.hpp:
 
 /usr/include/boost/mpl/vector/aux_/push_back.hpp:
 
@@ -6262,8 +6294,6 @@ test/CMakeFiles/test_1.dir/src/test_1.cpp.o: /home/arie/map_generator/src/test/s
 /usr/include/boost/mpl/next_prior.hpp:
 
 /usr/include/boost/predef/compiler/llvm.h:
-
-/usr/include/boost/preprocessor/tuple/rem.hpp:
 
 /usr/include/boost/predef/compiler/metrowerks.h:
 

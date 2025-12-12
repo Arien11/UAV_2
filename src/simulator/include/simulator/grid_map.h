@@ -79,7 +79,7 @@ public:
         mp_.local_update_range_(0) = 5.5;
         mp_.local_update_range_(1) = 5.5;
         mp_.local_update_range_(2) = 4.5;
-
+        MapData_Init_flag = false;
         // 小量，防止边界被截断
         const float epsilon = 0.001f;  
         // 获得点云的边界                                   
@@ -117,6 +117,7 @@ public:
         grid_size(1) = ceil(map_size(1) / mp_.resolution_);
         grid_size(2) = ceil(map_size(2) / mp_.resolution_);
         int grid_total_size = grid_size(0) * grid_size(1) * grid_size(2);
+        std::cout << "grid_total_size: " << grid_total_size << std::endl;
         md_.occupancy_buffer_inflate_ = vector<char>(grid_total_size, 0);
 
         md_.grid_size_x_  = grid_size(0); 
@@ -131,24 +132,24 @@ public:
         float raycast_step_ = mp_.resolution_;
 
         // 点云转占据栅格地图
-        // std::vector<int> h_map(grid_total_size, 0);
-        // for(size_t i = 0; i < cloud->points.size(); i++)
-        // {
-        //     // 每个点云转换为栅格地图索引
-        //     Eigen::Vector3d point(cloud->points[i].x + epsilon, cloud->points[i].y + epsilon, cloud->points[i].z + epsilon);
-        //     int idx = Vox2Idx(Pos2Vox(point));
-        //     // std::cout << "idx: " << idx << std::endl;
-        //     if(idx < grid_total_size)
-        //     {
-        //         md_.occupancy_buffer_inflate_[idx] = 1;
-        //     }
-        // }
-        // MapData_Init_flag = true;
+        std::vector<int> h_map(grid_total_size, 0);
+        for(size_t i = 0; i < cloud->points.size(); i++)
+        {
+            // 每个点云转换为栅格地图索引
+            Eigen::Vector3d point(cloud->points[i].x + epsilon, cloud->points[i].y + epsilon, cloud->points[i].z + epsilon);
+            int idx = Vox2Idx(Pos2Vox(point));
+            // std::cout << "idx: " << idx << std::endl;
+            if(idx < grid_total_size)
+            {
+                md_.occupancy_buffer_inflate_[idx] = 1;
+            }
+        }
+        MapData_Init_flag = true;
 
-        cloud_sub_ =
-            nh_.subscribe<sensor_msgs::PointCloud2>("/Simulidar_points", 10, &GridMap::cloudCallback, this);
-        odom_sub_  =
-            nh_.subscribe<nav_msgs::Odometry>("/sim/odom", 10, &GridMap::odomCallback, this);
+        // cloud_sub_ =
+        //     nh_.subscribe<sensor_msgs::PointCloud2>("/Simulidar_points", 10, &GridMap::cloudCallback, this);
+        // odom_sub_  =
+        //     nh_.subscribe<nav_msgs::Odometry>("/sim/odom", 10, &GridMap::odomCallback, this);
         std::cout << "\033[42m" << "---- gloabl vox init completed----" << "\033[0m" << "\n" << std::endl;
     }
     ~GridMap(){}
@@ -204,7 +205,7 @@ private:
 
 
 };
-
+// 0 0 0.999999
 inline Eigen::Vector3i GridMap::Pos2Vox(const Eigen::Vector3d &pos)
 {
     Eigen::Vector3i vox;
@@ -307,6 +308,8 @@ inline int GridMap::mapQuery(const Eigen::Vector3d &pos)
   if (!isInMap(pos))
     return -1;
   int idx = Vox2Idx(Pos2Vox(pos));
+  // if(MapData_Init_flag)
+  //   std::cout << "idx: " << idx << std::endl;
   return int(md_.occupancy_buffer_inflate_[idx]);
 }
 

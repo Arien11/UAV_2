@@ -12,7 +12,7 @@
 
 #include <simulator/grid_map.h>
 
-namespace path_searching
+namespace plan_search
 {
 
 typedef pcl::PointXYZ PCLPoint;

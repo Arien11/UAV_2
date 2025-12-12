@@ -1,6 +1,6 @@
 #include "plan_search/kino_astar.h"
 
-namespace path_searching
+namespace plan_search
 {
 
 void KinoAstar::setParam(ros::NodeHandle& nh)
@@ -88,17 +88,22 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
   start_node->position = start_pt;
   start_node->velocity = start_vel;
   start_node->index = posToIndex(start_pt);
+  // g_cost = 时间T内对u^2 + rou_的积分
   start_node->g_cost = 0.0;
+  // 计算启发函数值(最优时间下的控制代价)，并给出当前节点的最优时间
   start_node->f_cost = lambda_heu_ * getHeuristicCost(start_pt, start_vel, end_pt, end_vel, optimal_time);
   use_node_num_++;
 
+  // open_list_ 用于存储待扩展的节点，按照f_cost排序;
+  // close_list_ 用于存储已走过的节点
+  // expanded_list_ 用于存储当前位置邻域的节点
   open_list_.push(start_node);
   expanded_list_.insert(start_node->index, start_node);
   start_node->node_state = IN_OPEN_LIST_;
 
   std::vector<Eigen::Vector3d> path_nodes_list;
 
-  while (!open_list_.empty())
+  while (!open_list_.empty())       // 原本是只有闭集和开集，现在加入了扩展集并引入剪枝操作，扩展集主要用于
   {
     KinoAstarNodePtr current_node = open_list_.top();
     open_list_.pop();
@@ -106,15 +111,18 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
     current_node->node_state = IN_CLOSE_LIST_;
     current_node->duration = sample_tau_;
     // debug
-    // std::cout << "current_node: " << current_node->position.transpose() << std::endl;
+    // std::cout << "current_node_pos: " << current_node->position.transpose() << std::endl;
 
     // check if near goal
     if ((current_node->position - end_pt).norm() < goal_tolerance_)
     {
       double tmp_cost = lambda_heu_ * (current_node->position, current_node->velocity, end_pt, end_vel, optimal_time);
+      
+      // 检查当前节点到目标点的轨迹是否安全
       bool shot_path_found =
           computeShotTraj(current_node->position, current_node->velocity, end_pt, end_vel, optimal_time); 
       // std::cout << "optimal_time: " << optimal_time << std::endl;
+
       if (shot_path_found)
       {
         ros::Time end_time = ros::Time::now();
@@ -124,7 +132,9 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
         current_node->duration = optimal_time;
         std::vector<KinoAstarNodePtr> path_pool = retrievePath(current_node, path_nodes_list);
         path_nodes_list.push_back(end_pt);
-        visPathNodes(path_nodes_list);
+        // visPathNodes(path_nodes_list);
+
+        // 对路径节点进行采样，得到轨迹(数据采集)(1.不带有旋转矩阵 2.带有旋转矩阵)
         switch (collision_check_type_)
         {
           case 1:  // grid map check
@@ -152,31 +162,34 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
       }
       // else continue;
     }
-
-    // expand current node
-    // (2r+1)^3 sample
+    // failted to reach the goal then expand current node    [-7, 7]     3.5
     for (double ax = -max_accel_; ax <= max_accel_ + 1e-3; ax += inv_acc_res_ * max_accel_)
       for (double ay = -max_accel_; ay <= max_accel_ + 1e-3; ay += inv_acc_res_ * max_accel_)
         for (double az = -max_accel_; az <= max_accel_ + 1e-3; az += inv_acc_res_ * max_accel_)
         {
           Eigen::Vector3d ut;
           ut << ax, ay, az;
-          Eigen::Matrix<double, 6, 1> x0;
+          // std::cout << "ut: " << ut.transpose() << std::endl;
+          Eigen::Matrix<double, 6, 1> x0; 
           x0.head(3) = current_node->position;
           x0.tail(3) = current_node->velocity;
           Eigen::Matrix<double, 6, 1> xt;
 
-          int segment_num = std::floor(sample_tau_ / step_size_);
+          int segment_num = std::floor(sample_tau_ / step_size_);    
           bool flag = false;
           bool collision_flag = false;
+          
+          // 检查当前位置下时间分段中各个时间段内的状态转移是否安全 ========================================= 
           for (int i = 0; i <= segment_num; i++)
           {
-            double t = i * step_size_;
-            StateTransit(x0, xt, ut, t);
-            Eigen::Vector3d tmp_pos = xt.head(3);
+            double t = i * step_size_;                  // 第i个时间段的时间点
+            StateTransit(x0, xt, ut, t);                // 时间段内的状态转移
+            // std::cout << "xt: " << xt.head(3).transpose() << std::endl;
+            Eigen::Vector3d tmp_pos = xt.head(3);       
             // check collision and if out of map
             if (grid_map_->isInMap(tmp_pos) == false)
             {
+              // std::cout << "out of map, now tmp_pos: " << tmp_pos.transpose() << std::endl;
               flag = true;
               break;
             }
@@ -186,16 +199,18 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
               case 1:  // grid map check
                 if (grid_map_->mapQuery(tmp_pos) == 1)
                 {
+                  // std::cout << "Im here, collision_occur " << std::endl;
                   collision_flag = true;
                   break;
                 }
-
+                break;
               case 2:  // local cloud check
                 if (isCollisionFree(tmp_pos, ut) == false)
                 {
                   collision_flag = true;
                   break;
                 }
+                break;
             }
             if (collision_flag)
             {
@@ -206,29 +221,36 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
             if (xt.tail(3)(0) < -max_vel_ || xt.tail(3)(0) > max_vel_ || xt.tail(3)(1) < -max_vel_ ||
                 xt.tail(3)(1) > max_vel_ || xt.tail(3)(2) < -max_vel_ || xt.tail(3)(2) > max_vel_)
             {
+              // std::cout << "Im here, over max_vel occur "  << std::endl;
               flag = true;
               break;
             }
           }
           if (flag)
-            continue;
+          {
+              continue;
+          }
+            
 
+          // 在状态转移安全的情况下，计算新节点的g_cost和f_cost ========================================= 
           StateTransit(x0, xt, ut, sample_tau_);
           // std::cout << "xt: " << xt.head(3).transpose() << std::endl;
           // std::cout << "index: " << posToIndex(xt.head(3)).transpose() << std::endl;
-          // check if in close_list_
+
+          // check if in close_list_     如果在close_list_中，则跳过
           if (close_list_.find(posToIndex(xt.head(3))) != NULL)
           {
             continue;
           }
-          // check if in expanded_list_
+          // check if in expanded_list_  如果不在expanded_list_中，则加入open_list_并加入expanded_list_
           else if (expanded_list_.find(posToIndex(xt.head(3))) == NULL)
           {
-            KinoAstarNodePtr pro_node = path_node_pool_[use_node_num_];
+            // 初始化新节点(其实就是邻域节点neighbor_node)
+            KinoAstarNodePtr pro_node = path_node_pool_[use_node_num_];      // 从节点池中初始化一个未使用的节点
             pro_node->position = xt.head(3);
             pro_node->velocity = xt.tail(3);
             pro_node->index = posToIndex(xt.head(3));
-            pro_node->g_cost = current_node->g_cost + (ut.dot(ut) + rou_) * sample_tau_;
+            pro_node->g_cost = current_node->g_cost + (ut.dot(ut) + rou_) * sample_tau_;      // g_cost_pre + T * (u^2 + rou) 即计算能量代价函数 
             pro_node->f_cost = pro_node->g_cost + lambda_heu_ * getHeuristicCost(pro_node->position, pro_node->velocity,
                                                                                  end_pt, end_vel, optimal_time);
             pro_node->parent = current_node;
@@ -236,6 +258,8 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
             pro_node->duration = sample_tau_;
             pro_node->node_state = IN_OPEN_LIST_;
             use_node_num_++;
+
+            // 将新节点加入open_list_并加入expanded_list_
             open_list_.push(pro_node);
             expanded_list_.insert(pro_node->index, pro_node);
 
@@ -246,9 +270,9 @@ int KinoAstar::search(Eigen::Vector3d start_pt, Eigen::Vector3d start_vel, Eigen
               return NO_PATH_FOUND;
             }
           }
-          else
+          else    // 若遍历到的节点在expanded_list_中，检查是否进行剪枝，其实就是检查是否有更优的路径(跟a*类似的)
           {
-            // pruning, if in same grid, check if g_cost is smaller and update
+            // pruning, if in same grid, check if g_cost is smaller and update 
             double tmp_g_cost = current_node->g_cost + (ut.dot(ut) + rou_) * sample_tau_;
             KinoAstarNodePtr old_node = expanded_list_.find(posToIndex(xt.head(3)));
             if (tmp_g_cost < old_node->g_cost)
@@ -317,7 +341,7 @@ Eigen::Vector3i KinoAstar::posToIndex(Eigen::Vector3d pos)
 * @param x2 目标点位置
 * @param v2 目标点速度
 * @param optimal_time 最优时间
-* @return double 启发函数值
+* @return double 启发函数值(最优时间下的控制代价)
 */
 double KinoAstar::getHeuristicCost(Eigen::Vector3d x1, Eigen::Vector3d v1, Eigen::Vector3d x2, Eigen::Vector3d v2,
                                    double& optimal_time)
@@ -350,7 +374,14 @@ double KinoAstar::getHeuristicCost(Eigen::Vector3d x1, Eigen::Vector3d v1, Eigen
   }
   return tie_breaker_ * optimal_cost;
 }
-
+/**
+* @brief 求解立方根方程，返回所有实数解
+* @param a 系数a
+* @param b 系数b
+* @param c 系数c
+* @param d 系数d
+* @return std::vector<double> 所有实数解
+*/
 std::vector<double> KinoAstar::cubic(double a, double b, double c, double d)
 {
   std::vector<double> dts;
@@ -386,6 +417,15 @@ std::vector<double> KinoAstar::cubic(double a, double b, double c, double d)
   }
 }
 
+/**
+* @brief 求解一次四元方程，返回所有实数解
+* @param a 系数a
+* @param b 系数b
+* @param c 系数c
+* @param d 系数d
+* @param e 系数e
+* @return std::vector<double> 所有实数解
+*/
 std::vector<double> KinoAstar::quartic(double a, double b, double c, double d, double e)
 {
   std::vector<double> dts;
@@ -428,36 +468,56 @@ std::vector<double> KinoAstar::quartic(double a, double b, double c, double d, d
   return dts;
 }
 
+/**
+* @brief 利用庞特里亚金原理解一个两点边值问题
+*        验证该轨迹是安全的，即不发生碰撞，速度、加速度不超限
+* @param x1 起始点位置
+* @param v1 起始点速度
+* @param x2 目标点位置
+* @param v2 目标点速度
+* @param optimal_time 最优时间
+* @return true 轨迹安全
+* @return false 轨迹不安全
+*/
 bool KinoAstar::computeShotTraj(Eigen::Vector3d x1, Eigen::Vector3d v1, Eigen::Vector3d x2, Eigen::Vector3d v2,
                                 double optimal_time)
 {
   double td = optimal_time;
   Eigen::Vector3d dp = x2 - x1;
   Eigen::Vector3d dv = v2 - v1;
+
+  // 设置轨迹多项式的系数矩阵，起终点约束对应三次多项式
+  // p(t) = c0 + c1*t + c2*t^2 + c3*t^3
   shot_coef_.col(0) = x1;
   shot_coef_.col(1) = v1;
+
   shot_coef_.col(2) = 0.5 * (6 / (td * td) * (dp - v1 * td) - 2 * dv / td);
   shot_coef_.col(3) = 1.0 / 6.0 * (-12 / (td * td * td) * (dp - v1 * td) + 6 * dv / (td * td));
 
+  // 速度多项式转换矩阵
   Eigen::Matrix<double, 4, 4> Transit_v;
   Transit_v << 0, 0, 0, 0, 1, 0, 0, 0, 0, 2, 0, 0, 0, 0, 3, 0;
+  // 加速度多项式转换矩阵
   Eigen::Matrix<double, 4, 4> Transit_a;
   Transit_a << 0, 0, 0, 0, 1, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0;
-  vel_coef_ = shot_coef_ * Transit_v;
-  acc_coef_ = vel_coef_ * Transit_a;
+
+  // 计算速度和加速度系数矩阵
+  vel_coef_ = shot_coef_ * Transit_v;       // v(t) = c1 + 2*c2*t + 3*c3*t^2
+  acc_coef_ = vel_coef_ * Transit_a;        // a(t) = 2*c2 + 6*c3*t
 
   Eigen::Matrix<double, 4, 1> t_vector;
 
+  // 时间分段，检查每个时间点是否安全
   int segment_num = std::floor(td / step_size_);
   double curr_t = 0.0;
-  for (int j = 0; j <= segment_num; j++)
+  for (int j = 0; j <= segment_num; j++)      // 每个时间段的轨迹
   {
     curr_t = j * step_size_;
-    for (int i = 0; i < 4; i++)
+    for (int i = 0; i < 4; i++)               // t^i
     {
       t_vector(i) = pow(curr_t, i);
     }
-
+    // 计算当前时间点的位置、速度、加速度
     Eigen::Vector3d shot_pos = shot_coef_ * t_vector;
     Eigen::Vector3d shot_vel = vel_coef_ * t_vector;
     Eigen::Vector3d shot_acc = acc_coef_ * t_vector;
@@ -504,6 +564,11 @@ std::vector<KinoAstarNodePtr> KinoAstar::retrievePath(KinoAstarNodePtr end_node,
   return path_nodes;
 }
 
+/**
+* @brief 对路径节点进行采样，得到轨迹(数据采集)
+* @param path_pool 路径节点池
+* @param path 轨迹
+*/
 void KinoAstar::samplePath(std::vector<KinoAstarNodePtr> path_pool, std::vector<Eigen::Vector3d>& path)
 {
   if (path_pool.size() != 1)
@@ -571,11 +636,18 @@ void KinoAstar::samplePath(std::vector<KinoAstarNodePtr> path_pool, std::vector<
   }
 }
 
+/**
+* @brief 对路径节点进行采样，得到轨迹(数据采集)，并计算旋转矩阵
+* @param path_pool 路径节点池
+* @param path 轨迹
+* @param rot_list 旋转矩阵列表
+*/
 void KinoAstar::sampleEllipsoid(std::vector<KinoAstarNodePtr> path_pool, std::vector<Eigen::Vector3d>& path,
                                 std::vector<Eigen::Matrix3d>& rot_list)
 {
   if (path_pool.size() != 1)
   {
+    // 遍历路径节点池，对每个路径段进行采样
     for (int i = 0; i < path_pool.size() - 1; i++)
     {
       KinoAstarNodePtr curr_node = path_pool[i];
@@ -602,6 +674,7 @@ void KinoAstar::sampleEllipsoid(std::vector<KinoAstarNodePtr> path_pool, std::ve
       }
     }
 
+    // 最后一个节点
     KinoAstarNodePtr last_node = path_pool.back();
     double td = last_node->duration;
 
@@ -663,9 +736,19 @@ void KinoAstar::sampleEllipsoid(std::vector<KinoAstarNodePtr> path_pool, std::ve
   }
 }
 
+/**
+* @brief 状态转换函数，根据当前状态和输入控制量，计算下一个状态
+*        x = [-p- -v-], p = p0 + v0t + 1/2 a*t^2, v = v0 + a*t
+
+o25* @param x0:[-p0- -v0-] 当前状态
+* @param xt:[-pt- -vt-] 下一个状态
+* @param ut:[-a-]       输入控制量
+* @param t              时间步长
+*/
 void KinoAstar::StateTransit(Eigen::Matrix<double, 6, 1>& x0, Eigen::Matrix<double, 6, 1>& xt, Eigen::Vector3d ut,
                              double t)
 {
+  
   Eigen::Matrix<double, 6, 6> e_At = Eigen::Matrix<double, 6, 6>::Identity();
   for (int i = 0; i < 3; i++)
   {
@@ -680,8 +763,8 @@ void KinoAstar::StateTransit(Eigen::Matrix<double, 6, 1>& x0, Eigen::Matrix<doub
     else
       Integral(i, i - 3) = t;
   }
+  xt = e_At * x0 + Integral * ut;     // 状态转换方程: xt = e_At * x0 + Integral * ut
 
-  xt = e_At * x0 + Integral * ut;
 }
 
 void KinoAstar::visPathNodes(std::vector<Eigen::Vector3d>& path_nodes_list)

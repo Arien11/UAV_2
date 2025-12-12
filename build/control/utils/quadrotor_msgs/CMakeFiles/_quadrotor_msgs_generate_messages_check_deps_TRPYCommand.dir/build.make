@@ -67,7 +67,7 @@ include control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_message
 include control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_TRPYCommand.dir/progress.make
 
 control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_TRPYCommand:
-	cd /home/arie/map_generator/build/control/utils/quadrotor_msgs && ../../../catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py quadrotor_msgs /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/TRPYCommand.msg quadrotor_msgs/AuxCommand:std_msgs/Header
+	cd /home/arie/map_generator/build/control/utils/quadrotor_msgs && ../../../catkin_generated/env_cached.sh /home/arie/miniconda3/envs/NavRL/bin/python3 /opt/ros/noetic/share/genmsg/cmake/../../../lib/genmsg/genmsg_check_deps.py quadrotor_msgs /home/arie/map_generator/src/control/utils/quadrotor_msgs/msg/TRPYCommand.msg std_msgs/Header:quadrotor_msgs/AuxCommand
 
 control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_TRPYCommand.dir/codegen:
 .PHONY : control/utils/quadrotor_msgs/CMakeFiles/_quadrotor_msgs_generate_messages_check_deps_TRPYCommand.dir/codegen
